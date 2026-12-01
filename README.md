@@ -21,15 +21,42 @@ See data/ATTRIBUTION.md and data/DATA_CARD.md for modifications and provenance.
 
 Use Python 3.12. The exact observed Windows/CUDA dependency closure is in
 `results/execution_logs/requirements_actual_complete.txt`. Install it into a
-virtual environment, then run:
+virtual environment. Keep an untouched copy of this release for the archived
+evidence checks. There are two separate workflows.
+
+### Audit the archived experiment
+
+On a checkout containing the original published data, scores, timings and
+metadata, first verify the retained data, then recompute the post-hoc analyses
+from the archived score matrices:
 
 ```text
-python run_all.py
+python run_all.py --stage verify
 python src/run_exploratory_rrf.py
 python src/statistical_revision3.py --stage pvalues
 python src/statistical_revision3.py --stage ablation
 python src/statistical_revision3.py --stage figures
 ```
+
+The revision3 stages enforce all 43 original primary byte identities. They do
+not rerun inference or latency measurements. Recomputed execution manifests and
+figure export metadata may contain new timestamps; the frozen primary evidence
+must remain unchanged. Check the public SHA256 manifest before modifying files.
+
+### Run a fresh benchmark
+
+Use a separate copy of the checkout, then run:
+
+```text
+python run_all.py
+```
+
+This reruns primary retrieval, timings and the original analysis. Fresh timings
+and execution metadata are new observations and will not match the archived
+byte hashes. Do not subsequently run the original-byte-guarded revision3 stages
+on these new primary outputs or replace their preservation manifest to make the
+guard pass. The archived-result workflow above reproduces the reported post-hoc
+analyses; a new benchmark requires separately versioned inputs and analysis.
 
 Use `python run_all.py --help` for stage selection. Public model weights are
 downloaded at pinned revisions and verified against upstream hashes; they and
