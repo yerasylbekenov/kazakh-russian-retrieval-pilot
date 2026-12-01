@@ -1,0 +1,25 @@
+model,condition,reference_condition,metric,absolute_change,ci_low,ci_high,source_groups,testing
+bm25,ru,kk,mrr_at_10,-0.21750048990789733,-0.2596078287281991,-0.1767266558886929,405,descriptive; outside primary15testfamily
+bm25,code_switched,kk,mrr_at_10,-0.1141867528904566,-0.1437246717617088,-0.08566786694101514,405,descriptive; outside primary15testfamily
+bm25,letter_fold,kk,mrr_at_10,-0.16698608661571623,-0.2016933176562806,-0.13334830001959633,405,descriptive; outside primary15testfamily
+bm25,typo,kk,mrr_at_10,-0.05325102880658436,-0.07476114540466393,-0.032634749167156585,405,descriptive; outside primary15testfamily
+word_tfidf,ru,kk,mrr_at_10,-0.21285322359396433,-0.2551912600431119,-0.17164986282578878,405,descriptive; outside primary15testfamily
+word_tfidf,code_switched,kk,mrr_at_10,-0.11297961983147169,-0.1415996472663139,-0.0849548549872624,405,descriptive; outside primary15testfamily
+word_tfidf,letter_fold,kk,mrr_at_10,-0.16509112286890062,-0.20000421320791692,-0.13129747207524986,405,descriptive; outside primary15testfamily
+word_tfidf,typo,kk,mrr_at_10,-0.047336860670194,-0.06901371742112483,-0.026716098373505786,405,descriptive; outside primary15testfamily
+char_tfidf,ru,kk,mrr_at_10,-0.2862257495590829,-0.3293003625318441,-0.2449825592788556,405,descriptive; outside primary15testfamily
+char_tfidf,code_switched,kk,mrr_at_10,-0.1222153635116598,-0.1534864050558495,-0.09178223593964338,405,descriptive; outside primary15testfamily
+char_tfidf,letter_fold,kk,mrr_at_10,-0.09973642955124437,-0.12646386929257297,-0.07451646090534982,405,descriptive; outside primary15testfamily
+char_tfidf,typo,kk,mrr_at_10,-0.021363903586125808,-0.04153164805016656,-0.001746840094062316,405,descriptive; outside primary15testfamily
+e5_small,ru,kk,mrr_at_10,0.0017607289829512033,-0.03625921026846953,0.039106946893983904,405,descriptive; outside primary15testfamily
+e5_small,code_switched,kk,mrr_at_10,-0.07236625514403293,-0.09923897707231039,-0.045287404467960035,405,descriptive; outside primary15testfamily
+e5_small,letter_fold,kk,mrr_at_10,-0.12357730746619636,-0.15370372819909858,-0.09505873995688814,405,descriptive; outside primary15testfamily
+e5_small,typo,kk,mrr_at_10,-0.057708210856359014,-0.07736870468351952,-0.038492577895355685,405,descriptive; outside primary15testfamily
+bge_m3,ru,kk,mrr_at_10,-0.009417989417989419,-0.035187610229276904,0.01680548206937092,405,descriptive; outside primary15testfamily
+bge_m3,code_switched,kk,mrr_at_10,-0.011077797374093671,-0.034634577699392516,0.012426048402900257,405,descriptive; outside primary15testfamily
+bge_m3,letter_fold,kk,mrr_at_10,-0.1526944934352342,-0.18598224083872233,-0.11888981971389385,405,descriptive; outside primary15testfamily
+bge_m3,typo,kk,mrr_at_10,-0.05637076229668822,-0.07822205075445815,-0.035462179110327265,405,descriptive; outside primary15testfamily
+hybrid_rrf,ru,kk,mrr_at_10,-0.23462766999804033,-0.28023758083480305,-0.1901108416617676,405,descriptive; outside primary15testfamily
+hybrid_rrf,code_switched,kk,mrr_at_10,-0.11611307074270039,-0.14832823829120126,-0.08552579365079366,405,descriptive; outside primary15testfamily
+hybrid_rrf,letter_fold,kk,mrr_at_10,-0.1770615324319028,-0.21323716441309037,-0.14175965118557712,405,descriptive; outside primary15testfamily
+hybrid_rrf,typo,kk,mrr_at_10,-0.05074661963550852,-0.07178755144032922,-0.02964778071722517,405,descriptive; outside primary15testfamily

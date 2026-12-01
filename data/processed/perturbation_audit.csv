@@ -1,0 +1,2026 @@
+query_id,source_id,condition,changed,char_change_fraction,edit
+kk-000001__kk,kk-000001,kk,False,0.0,{}
+kk-000001__ru,kk-000001,ru,True,0.8421052631578947,{}
+kk-000001__code_switched,kk-000001,code_switched,True,0.34285714285714286,{}
+kk-000001__letter_fold,kk-000001,letter_fold,True,0.1428571428571429,{}
+kk-000001__typo,kk-000001,typo,True,0.02857142857142858,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 10, ""before"": ""ін"", ""after"": ""ні"", ""per_source_seed"": 6407707685458116479}"
+kk-000002__kk,kk-000002,kk,False,0.0,{}
+kk-000002__ru,kk-000002,ru,True,0.8024691358024691,{}
+kk-000002__code_switched,kk-000002,code_switched,True,0.07042253521126762,{}
+kk-000002__letter_fold,kk-000002,letter_fold,True,0.08571428571428574,{}
+kk-000002__typo,kk-000002,typo,True,0.02857142857142858,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 11, ""before"": ""ар"", ""after"": ""ра"", ""per_source_seed"": 10492495964060017107}"
+kk-000003__kk,kk-000003,kk,False,0.0,{}
+kk-000003__ru,kk-000003,ru,True,0.8378378378378378,{}
+kk-000003__code_switched,kk-000003,code_switched,True,0.12195121951219512,{}
+kk-000003__letter_fold,kk-000003,letter_fold,True,0.050000000000000044,{}
+kk-000003__typo,kk-000003,typo,True,0.050000000000000044,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 8, ""before"": ""ла"", ""after"": ""ал"", ""per_source_seed"": 12800004443387024496}"
+kk-000004__kk,kk-000004,kk,False,0.0,{}
+kk-000004__ru,kk-000004,ru,True,0.540983606557377,{}
+kk-000004__code_switched,kk-000004,code_switched,True,0.1428571428571429,{}
+kk-000004__letter_fold,kk-000004,letter_fold,True,0.0625,{}
+kk-000004__typo,kk-000004,typo,True,0.03125,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 27, ""before"": ""ам"", ""after"": ""ма"", ""per_source_seed"": 38642554607185359}"
+kk-000005__kk,kk-000005,kk,False,0.0,{}
+kk-000005__ru,kk-000005,ru,True,0.7931034482758621,{}
+kk-000005__code_switched,kk-000005,code_switched,True,0.2183908045977011,{}
+kk-000005__letter_fold,kk-000005,letter_fold,True,0.12765957446808507,{}
+kk-000005__typo,kk-000005,typo,True,0.021276595744680882,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 41, ""before"": ""ла"", ""after"": ""ал"", ""per_source_seed"": 16926616791097116525}"
+kk-000006__kk,kk-000006,kk,False,0.0,{}
+kk-000006__ru,kk-000006,ru,True,0.6521739130434783,{}
+kk-000006__code_switched,kk-000006,code_switched,True,0.1685393258426966,{}
+kk-000006__letter_fold,kk-000006,letter_fold,True,0.13636363636363635,{}
+kk-000006__typo,kk-000006,typo,True,0.022727272727272707,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 31, ""before"": ""бо"", ""after"": ""об"", ""per_source_seed"": 9158220770434277838}"
+kk-000007__kk,kk-000007,kk,False,0.0,{}
+kk-000007__ru,kk-000007,ru,True,0.7974683544303798,{}
+kk-000007__code_switched,kk-000007,code_switched,True,0.22666666666666668,{}
+kk-000007__letter_fold,kk-000007,letter_fold,True,0.02777777777777779,{}
+kk-000007__typo,kk-000007,typo,True,0.02777777777777779,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 15, ""before"": ""да"", ""after"": ""ад"", ""per_source_seed"": 6195167680268395637}"
+kk-000008__kk,kk-000008,kk,False,0.0,{}
+kk-000008__ru,kk-000008,ru,True,0.6986301369863014,{}
+kk-000008__code_switched,kk-000008,code_switched,True,0.32352941176470584,{}
+kk-000008__letter_fold,kk-000008,letter_fold,True,0.0625,{}
+kk-000008__typo,kk-000008,typo,True,0.03125,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 19, ""before"": ""сқ"", ""after"": ""қс"", ""per_source_seed"": 14000476460572086507}"
+kk-000009__kk,kk-000009,kk,False,0.0,{}
+kk-000009__ru,kk-000009,ru,True,0.7454545454545455,{}
+kk-000009__code_switched,kk-000009,code_switched,True,0.0980392156862745,{}
+kk-000009__letter_fold,kk-000009,letter_fold,True,0.07999999999999996,{}
+kk-000009__typo,kk-000009,typo,True,0.040000000000000036,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 12, ""before"": ""шу"", ""after"": ""уш"", ""per_source_seed"": 4706068145072275883}"
+kk-000010__kk,kk-000010,kk,False,0.0,{}
+kk-000010__ru,kk-000010,ru,True,0.875,{}
+kk-000010__code_switched,kk-000010,code_switched,True,0.5686274509803921,{}
+kk-000010__letter_fold,kk-000010,letter_fold,True,0.13043478260869568,{}
+kk-000010__typo,kk-000010,typo,True,0.04347826086956519,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 3, ""before"": ""ты"", ""after"": ""ыт"", ""per_source_seed"": 17691322156702214435}"
+kk-000011__kk,kk-000011,kk,False,0.0,{}
+kk-000011__ru,kk-000011,ru,True,0.6739130434782609,{}
+kk-000011__code_switched,kk-000011,code_switched,True,0.09999999999999998,{}
+kk-000011__letter_fold,kk-000011,letter_fold,True,0.125,{}
+kk-000011__typo,kk-000011,typo,True,0.025000000000000022,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 8, ""before"": ""ыт"", ""after"": ""ты"", ""per_source_seed"": 12984557002688731584}"
+kk-000012__kk,kk-000012,kk,False,0.0,{}
+kk-000012__ru,kk-000012,ru,True,0.8378378378378378,{}
+kk-000012__code_switched,kk-000012,code_switched,True,0.12195121951219512,{}
+kk-000012__letter_fold,kk-000012,letter_fold,True,0.09999999999999998,{}
+kk-000012__typo,kk-000012,typo,True,0.01666666666666672,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 50, ""before"": ""кш"", ""after"": ""шк"", ""per_source_seed"": 17661256879266333006}"
+kk-000013__kk,kk-000013,kk,False,0.0,{}
+kk-000013__ru,kk-000013,ru,True,0.7916666666666666,{}
+kk-000013__code_switched,kk-000013,code_switched,True,0.3220338983050848,{}
+kk-000013__letter_fold,kk-000013,letter_fold,True,0.06896551724137934,{}
+kk-000013__typo,kk-000013,typo,True,0.03448275862068961,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 22, ""before"": ""ер"", ""after"": ""ре"", ""per_source_seed"": 10914143594744482999}"
+kk-000014__kk,kk-000014,kk,False,0.0,{}
+kk-000014__ru,kk-000014,ru,True,0.8588235294117648,{}
+kk-000014__code_switched,kk-000014,code_switched,True,0.23809523809523814,{}
+kk-000014__letter_fold,kk-000014,letter_fold,True,0.09090909090909094,{}
+kk-000014__typo,kk-000014,typo,True,0.022727272727272707,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 21, ""before"": ""ла"", ""after"": ""ал"", ""per_source_seed"": 3610421874224244285}"
+kk-000015__kk,kk-000015,kk,False,0.0,{}
+kk-000015__ru,kk-000015,ru,True,0.7377049180327868,{}
+kk-000015__code_switched,kk-000015,code_switched,True,0.3802816901408451,{}
+kk-000015__letter_fold,kk-000015,letter_fold,True,0.125,{}
+kk-000015__typo,kk-000015,typo,True,0.03125,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 19, ""before"": ""іс"", ""after"": ""сі"", ""per_source_seed"": 3231795926577128104}"
+kk-000016__kk,kk-000016,kk,False,0.0,{}
+kk-000016__ru,kk-000016,ru,True,0.6307692307692307,{}
+kk-000016__code_switched,kk-000016,code_switched,True,0.23287671232876717,{}
+kk-000016__letter_fold,kk-000016,letter_fold,True,0.10810810810810811,{}
+kk-000016__typo,kk-000016,typo,True,0.027027027027026973,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 18, ""before"": ""ал"", ""after"": ""ла"", ""per_source_seed"": 16014030008054693609}"
+kk-000017__kk,kk-000017,kk,False,0.0,{}
+kk-000017__ru,kk-000017,ru,True,0.7727272727272727,{}
+kk-000017__code_switched,kk-000017,code_switched,True,0.11827956989247312,{}
+kk-000017__letter_fold,kk-000017,letter_fold,True,0.08695652173913049,{}
+kk-000017__typo,kk-000017,typo,True,0.021739130434782594,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 26, ""before"": ""ұғ"", ""after"": ""ғұ"", ""per_source_seed"": 1864342556716137364}"
+kk-000018__kk,kk-000018,kk,False,0.0,{}
+kk-000018__ru,kk-000018,ru,True,0.8214285714285714,{}
+kk-000018__code_switched,kk-000018,code_switched,True,0.17647058823529416,{}
+kk-000018__letter_fold,kk-000018,letter_fold,True,0.16129032258064513,{}
+kk-000018__typo,kk-000018,typo,True,0.032258064516129004,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 3, ""before"": ""та"", ""after"": ""ат"", ""per_source_seed"": 94395123494207283}"
+kk-000019__kk,kk-000019,kk,False,0.0,{}
+kk-000019__ru,kk-000019,ru,True,0.7922077922077921,{}
+kk-000019__code_switched,kk-000019,code_switched,True,0.25,{}
+kk-000019__letter_fold,kk-000019,letter_fold,True,0.12121212121212122,{}
+kk-000019__typo,kk-000019,typo,True,0.030303030303030276,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 2, ""before"": ""рт"", ""after"": ""тр"", ""per_source_seed"": 11518633742059122511}"
+kk-000020__kk,kk-000020,kk,False,0.0,{}
+kk-000020__ru,kk-000020,ru,True,0.7402597402597403,{}
+kk-000020__code_switched,kk-000020,code_switched,True,0.1208791208791209,{}
+kk-000020__letter_fold,kk-000020,letter_fold,True,0.046511627906976716,{}
+kk-000020__typo,kk-000020,typo,True,0.023255813953488413,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 19, ""before"": ""те"", ""after"": ""ет"", ""per_source_seed"": 4413998527198845876}"
+kk-000021__kk,kk-000021,kk,False,0.0,{}
+kk-000021__ru,kk-000021,ru,True,0.6734693877551021,{}
+kk-000021__code_switched,kk-000021,code_switched,True,0.19148936170212771,{}
+kk-000021__letter_fold,kk-000021,letter_fold,True,0.08695652173913049,{}
+kk-000021__typo,kk-000021,typo,True,0.04347826086956519,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 19, ""before"": ""ты"", ""after"": ""ыт"", ""per_source_seed"": 13137428373520587895}"
+kk-000022__kk,kk-000022,kk,False,0.0,{}
+kk-000022__ru,kk-000022,ru,True,0.5094339622641509,{}
+kk-000022__code_switched,kk-000022,code_switched,True,0.11538461538461542,{}
+kk-000022__letter_fold,kk-000022,letter_fold,False,0.0,{}
+kk-000022__typo,kk-000022,typo,True,0.040000000000000036,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 19, ""before"": ""ен"", ""after"": ""не"", ""per_source_seed"": 3730877104606071605}"
+kk-000023__kk,kk-000023,kk,False,0.0,{}
+kk-000023__ru,kk-000023,ru,True,0.7446808510638299,{}
+kk-000023__code_switched,kk-000023,code_switched,True,0.13043478260869568,{}
+kk-000023__letter_fold,kk-000023,letter_fold,True,0.08333333333333337,{}
+kk-000023__typo,kk-000023,typo,True,0.04166666666666663,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 17, ""before"": ""те"", ""after"": ""ет"", ""per_source_seed"": 17354820882743298376}"
+kk-000024__kk,kk-000024,kk,False,0.0,{}
+kk-000024__ru,kk-000024,ru,True,0.8133333333333334,{}
+kk-000024__code_switched,kk-000024,code_switched,True,0.2222222222222222,{}
+kk-000024__letter_fold,kk-000024,letter_fold,True,0.05882352941176472,{}
+kk-000024__typo,kk-000024,typo,True,0.02941176470588236,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 10, ""before"": ""те"", ""after"": ""ет"", ""per_source_seed"": 10825290495292416513}"
+kk-000025__kk,kk-000025,kk,False,0.0,{}
+kk-000025__ru,kk-000025,ru,True,0.8202247191011236,{}
+kk-000025__code_switched,kk-000025,code_switched,True,0.11111111111111116,{}
+kk-000025__letter_fold,kk-000025,letter_fold,True,0.13636363636363635,{}
+kk-000025__typo,kk-000025,typo,True,0.022727272727272707,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 24, ""before"": ""ша"", ""after"": ""аш"", ""per_source_seed"": 6361060919116353029}"
+kk-000026__kk,kk-000026,kk,False,0.0,{}
+kk-000026__ru,kk-000026,ru,True,0.53125,{}
+kk-000026__code_switched,kk-000026,code_switched,True,0.19354838709677424,{}
+kk-000026__letter_fold,kk-000026,letter_fold,True,0.06451612903225812,{}
+kk-000026__typo,kk-000026,typo,True,0.032258064516129004,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 15, ""before"": ""ми"", ""after"": ""им"", ""per_source_seed"": 7632867468453410911}"
+kk-000027__kk,kk-000027,kk,False,0.0,{}
+kk-000027__ru,kk-000027,ru,True,0.7777777777777778,{}
+kk-000027__code_switched,kk-000027,code_switched,True,0.16666666666666663,{}
+kk-000027__letter_fold,kk-000027,letter_fold,True,0.13461538461538458,{}
+kk-000027__typo,kk-000027,typo,True,0.019230769230769273,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 45, ""before"": ""ол"", ""after"": ""ло"", ""per_source_seed"": 15880155527072031947}"
+kk-000028__kk,kk-000028,kk,False,0.0,{}
+kk-000028__ru,kk-000028,ru,True,0.6470588235294117,{}
+kk-000028__code_switched,kk-000028,code_switched,True,0.17647058823529416,{}
+kk-000028__letter_fold,kk-000028,letter_fold,True,0.05882352941176472,{}
+kk-000028__typo,kk-000028,typo,True,0.02941176470588236,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 4, ""before"": ""ры"", ""after"": ""ыр"", ""per_source_seed"": 14762152715390691694}"
+kk-000029__kk,kk-000029,kk,False,0.0,{}
+kk-000029__ru,kk-000029,ru,True,0.7948717948717949,{}
+kk-000029__code_switched,kk-000029,code_switched,True,0.36585365853658536,{}
+kk-000029__letter_fold,kk-000029,letter_fold,True,0.09999999999999998,{}
+kk-000029__typo,kk-000029,typo,True,0.025000000000000022,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 34, ""before"": ""ке"", ""after"": ""ек"", ""per_source_seed"": 1588206102089780162}"
+kk-000030__kk,kk-000030,kk,False,0.0,{}
+kk-000030__ru,kk-000030,ru,True,0.75,{}
+kk-000030__code_switched,kk-000030,code_switched,True,0.2222222222222222,{}
+kk-000030__letter_fold,kk-000030,letter_fold,True,0.07407407407407407,{}
+kk-000030__typo,kk-000030,typo,True,0.03703703703703709,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 1, ""before"": ""уд"", ""after"": ""ду"", ""per_source_seed"": 12920843450243672418}"
+kk-000031__kk,kk-000031,kk,False,0.0,{}
+kk-000031__ru,kk-000031,ru,True,0.6043956043956045,{}
+kk-000031__code_switched,kk-000031,code_switched,True,0.19999999999999996,{}
+kk-000031__letter_fold,kk-000031,letter_fold,True,0.08695652173913049,{}
+kk-000031__typo,kk-000031,typo,True,0.021739130434782594,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 7, ""before"": ""лд"", ""after"": ""дл"", ""per_source_seed"": 17767750940972702612}"
+kk-000032__kk,kk-000032,kk,False,0.0,{}
+kk-000032__ru,kk-000032,ru,True,0.7692307692307692,{}
+kk-000032__code_switched,kk-000032,code_switched,True,0.1636363636363637,{}
+kk-000032__letter_fold,kk-000032,letter_fold,True,0.2222222222222222,{}
+kk-000032__typo,kk-000032,typo,True,0.03703703703703709,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 21, ""before"": ""ре"", ""after"": ""ер"", ""per_source_seed"": 5216470829275822265}"
+kk-000033__kk,kk-000033,kk,False,0.0,{}
+kk-000033__ru,kk-000033,ru,True,0.6875,{}
+kk-000033__code_switched,kk-000033,code_switched,True,0.10869565217391308,{}
+kk-000033__letter_fold,kk-000033,letter_fold,True,0.13043478260869568,{}
+kk-000033__typo,kk-000033,typo,True,0.021739130434782594,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 1, ""before"": ""үк"", ""after"": ""кү"", ""per_source_seed"": 15865071886510358975}"
+kk-000034__kk,kk-000034,kk,False,0.0,{}
+kk-000034__ru,kk-000034,ru,True,0.7377049180327868,{}
+kk-000034__code_switched,kk-000034,code_switched,True,0.32258064516129037,{}
+kk-000034__letter_fold,kk-000034,letter_fold,True,0.1515151515151515,{}
+kk-000034__typo,kk-000034,typo,True,0.030303030303030276,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 30, ""before"": ""ды"", ""after"": ""ыд"", ""per_source_seed"": 1168573787380877456}"
+kk-000035__kk,kk-000035,kk,False,0.0,{}
+kk-000035__ru,kk-000035,ru,True,0.8292682926829268,{}
+kk-000035__code_switched,kk-000035,code_switched,True,0.2093023255813954,{}
+kk-000035__letter_fold,kk-000035,letter_fold,True,0.02564102564102566,{}
+kk-000035__typo,kk-000035,typo,True,0.02564102564102566,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 10, ""before"": ""йы"", ""after"": ""ый"", ""per_source_seed"": 8015180152874082652}"
+kk-000036__kk,kk-000036,kk,False,0.0,{}
+kk-000036__ru,kk-000036,ru,True,0.8181818181818181,{}
+kk-000036__code_switched,kk-000036,code_switched,True,0.2564102564102564,{}
+kk-000036__letter_fold,kk-000036,letter_fold,True,0.09302325581395354,{}
+kk-000036__typo,kk-000036,typo,True,0.023255813953488413,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 27, ""before"": ""ал"", ""after"": ""ла"", ""per_source_seed"": 8783242788833731776}"
+kk-000037__kk,kk-000037,kk,False,0.0,{}
+kk-000037__ru,kk-000037,ru,True,0.7543859649122807,{}
+kk-000037__code_switched,kk-000037,code_switched,True,0.28125,{}
+kk-000037__letter_fold,kk-000037,letter_fold,True,0.09999999999999998,{}
+kk-000037__typo,kk-000037,typo,True,0.033333333333333326,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 2, ""before"": ""по"", ""after"": ""оп"", ""per_source_seed"": 3983192641638431122}"
+kk-000038__kk,kk-000038,kk,False,0.0,{}
+kk-000038__ru,kk-000038,ru,True,0.4883720930232558,{}
+kk-000038__code_switched,kk-000038,code_switched,True,0.2222222222222222,{}
+kk-000038__letter_fold,kk-000038,letter_fold,False,0.0,{}
+kk-000038__typo,kk-000038,typo,True,0.04761904761904767,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 1, ""before"": ""ро"", ""after"": ""ор"", ""per_source_seed"": 3254838860119288678}"
+kk-000039__kk,kk-000039,kk,False,0.0,{}
+kk-000039__ru,kk-000039,ru,True,0.8333333333333334,{}
+kk-000039__code_switched,kk-000039,code_switched,True,0.13043478260869568,{}
+kk-000039__letter_fold,kk-000039,letter_fold,True,0.17647058823529416,{}
+kk-000039__typo,kk-000039,typo,True,0.02941176470588236,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 31, ""before"": ""ет"", ""after"": ""те"", ""per_source_seed"": 521132905892960899}"
+kk-000040__kk,kk-000040,kk,False,0.0,{}
+kk-000040__ru,kk-000040,ru,True,0.8709677419354839,{}
+kk-000040__code_switched,kk-000040,code_switched,True,0.1428571428571429,{}
+kk-000040__letter_fold,kk-000040,letter_fold,True,0.14814814814814814,{}
+kk-000040__typo,kk-000040,typo,True,0.03703703703703709,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 20, ""before"": ""шы"", ""after"": ""ыш"", ""per_source_seed"": 8850540325331721880}"
+kk-000041__kk,kk-000041,kk,False,0.0,{}
+kk-000041__ru,kk-000041,ru,True,0.6470588235294117,{}
+kk-000041__code_switched,kk-000041,code_switched,True,0.45945945945945943,{}
+kk-000041__letter_fold,kk-000041,letter_fold,False,0.0,{}
+kk-000041__typo,kk-000041,typo,True,0.05555555555555558,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 1, ""before"": ""ег"", ""after"": ""ге"", ""per_source_seed"": 16827722640634464418}"
+kk-000042__kk,kk-000042,kk,False,0.0,{}
+kk-000042__ru,kk-000042,ru,True,0.8709677419354839,{}
+kk-000042__code_switched,kk-000042,code_switched,True,0.2272727272727273,{}
+kk-000042__letter_fold,kk-000042,letter_fold,True,0.10416666666666663,{}
+kk-000042__typo,kk-000042,typo,True,0.02083333333333337,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 13, ""before"": ""мі"", ""after"": ""ім"", ""per_source_seed"": 16467470403378938312}"
+kk-000043__kk,kk-000043,kk,False,0.0,{}
+kk-000043__ru,kk-000043,ru,True,0.8360655737704918,{}
+kk-000043__code_switched,kk-000043,code_switched,True,0.4098360655737705,{}
+kk-000043__letter_fold,kk-000043,letter_fold,True,0.1724137931034483,{}
+kk-000043__typo,kk-000043,typo,True,0.03448275862068961,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 15, ""before"": ""ай"", ""after"": ""йа"", ""per_source_seed"": 9049050111472269211}"
+kk-000044__kk,kk-000044,kk,False,0.0,{}
+kk-000044__ru,kk-000044,ru,True,0.7402597402597403,{}
+kk-000044__code_switched,kk-000044,code_switched,True,0.32499999999999996,{}
+kk-000044__letter_fold,kk-000044,letter_fold,True,0.050000000000000044,{}
+kk-000044__typo,kk-000044,typo,True,0.025000000000000022,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 33, ""before"": ""бо"", ""after"": ""об"", ""per_source_seed"": 13462035815288715057}"
+kk-000045__kk,kk-000045,kk,False,0.0,{}
+kk-000045__ru,kk-000045,ru,True,0.39622641509433965,{}
+kk-000045__code_switched,kk-000045,code_switched,True,0.1875,{}
+kk-000045__letter_fold,kk-000045,letter_fold,False,0.0,{}
+kk-000045__typo,kk-000045,typo,True,0.038461538461538436,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 18, ""before"": ""ег"", ""after"": ""ге"", ""per_source_seed"": 4688538074410147399}"
+kk-000046__kk,kk-000046,kk,False,0.0,{}
+kk-000046__ru,kk-000046,ru,True,0.7866666666666666,{}
+kk-000046__code_switched,kk-000046,code_switched,True,0.2533333333333333,{}
+kk-000046__letter_fold,kk-000046,letter_fold,True,0.1842105263157895,{}
+kk-000046__typo,kk-000046,typo,True,0.02631578947368418,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 33, ""before"": ""нд"", ""after"": ""дн"", ""per_source_seed"": 14399419019286464501}"
+kk-000047__kk,kk-000047,kk,False,0.0,{}
+kk-000047__ru,kk-000047,ru,True,0.864406779661017,{}
+kk-000047__code_switched,kk-000047,code_switched,True,0.18644067796610164,{}
+kk-000047__letter_fold,kk-000047,letter_fold,True,0.09677419354838712,{}
+kk-000047__typo,kk-000047,typo,True,0.032258064516129004,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 26, ""before"": ""ер"", ""after"": ""ре"", ""per_source_seed"": 17186371038256008312}"
+kk-000048__kk,kk-000048,kk,False,0.0,{}
+kk-000048__ru,kk-000048,ru,True,0.76,{}
+kk-000048__code_switched,kk-000048,code_switched,True,0.276595744680851,{}
+kk-000048__letter_fold,kk-000048,letter_fold,True,0.13043478260869568,{}
+kk-000048__typo,kk-000048,typo,True,0.04347826086956519,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 8, ""before"": ""ру"", ""after"": ""ур"", ""per_source_seed"": 5411304461129210237}"
+kk-000049__kk,kk-000049,kk,False,0.0,{}
+kk-000049__ru,kk-000049,ru,True,0.7264957264957265,{}
+kk-000049__code_switched,kk-000049,code_switched,True,0.1694915254237288,{}
+kk-000049__letter_fold,kk-000049,letter_fold,True,0.12727272727272732,{}
+kk-000049__typo,kk-000049,typo,True,0.018181818181818188,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 40, ""before"": ""рм"", ""after"": ""мр"", ""per_source_seed"": 914303236046436643}"
+kk-000050__kk,kk-000050,kk,False,0.0,{}
+kk-000050__ru,kk-000050,ru,True,0.7473684210526316,{}
+kk-000050__code_switched,kk-000050,code_switched,True,0.5696202531645569,{}
+kk-000050__letter_fold,kk-000050,letter_fold,True,0.13953488372093026,{}
+kk-000050__typo,kk-000050,typo,True,0.023255813953488413,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 26, ""before"": ""рл"", ""after"": ""лр"", ""per_source_seed"": 4018487408491896732}"
+kk-000051__kk,kk-000051,kk,False,0.0,{}
+kk-000051__ru,kk-000051,ru,True,0.5813953488372092,{}
+kk-000051__code_switched,kk-000051,code_switched,True,0.2068965517241379,{}
+kk-000051__letter_fold,kk-000051,letter_fold,True,0.08695652173913049,{}
+kk-000051__typo,kk-000051,typo,True,0.04347826086956519,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 15, ""before"": ""ім"", ""after"": ""мі"", ""per_source_seed"": 1690321240758025320}"
+kk-000052__kk,kk-000052,kk,False,0.0,{}
+kk-000052__ru,kk-000052,ru,True,0.5384615384615384,{}
+kk-000052__code_switched,kk-000052,code_switched,True,0.24,{}
+kk-000052__letter_fold,kk-000052,letter_fold,False,0.0,{}
+kk-000052__typo,kk-000052,typo,True,0.052631578947368474,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 4, ""before"": ""йр"", ""after"": ""рй"", ""per_source_seed"": 12282314978001006245}"
+kk-000053__kk,kk-000053,kk,False,0.0,{}
+kk-000053__ru,kk-000053,ru,True,0.6551724137931034,{}
+kk-000053__code_switched,kk-000053,code_switched,True,0.30000000000000004,{}
+kk-000053__letter_fold,kk-000053,letter_fold,False,0.0,{}
+kk-000053__typo,kk-000053,typo,True,0.0714285714285714,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 6, ""before"": ""ег"", ""after"": ""ге"", ""per_source_seed"": 4210005270209382061}"
+kk-000054__kk,kk-000054,kk,False,0.0,{}
+kk-000054__ru,kk-000054,ru,True,0.6551724137931034,{}
+kk-000054__code_switched,kk-000054,code_switched,True,0.22033898305084743,{}
+kk-000054__letter_fold,kk-000054,letter_fold,True,0.06896551724137934,{}
+kk-000054__typo,kk-000054,typo,True,0.03448275862068961,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 11, ""before"": ""од"", ""after"": ""до"", ""per_source_seed"": 2880193802517064233}"
+kk-000055__kk,kk-000055,kk,False,0.0,{}
+kk-000055__ru,kk-000055,ru,True,0.6363636363636364,{}
+kk-000055__code_switched,kk-000055,code_switched,True,0.34090909090909094,{}
+kk-000055__letter_fold,kk-000055,letter_fold,True,0.17307692307692313,{}
+kk-000055__typo,kk-000055,typo,True,0.019230769230769273,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 48, ""before"": ""йд"", ""after"": ""дй"", ""per_source_seed"": 5721906717233919782}"
+kk-000056__kk,kk-000056,kk,False,0.0,{}
+kk-000056__ru,kk-000056,ru,True,0.7692307692307692,{}
+kk-000056__code_switched,kk-000056,code_switched,True,0.4117647058823529,{}
+kk-000056__letter_fold,kk-000056,letter_fold,True,0.04166666666666663,{}
+kk-000056__typo,kk-000056,typo,True,0.04166666666666663,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 4, ""before"": ""ел"", ""after"": ""ле"", ""per_source_seed"": 14936885199810821006}"
+kk-000057__kk,kk-000057,kk,False,0.0,{}
+kk-000057__ru,kk-000057,ru,True,0.8518518518518519,{}
+kk-000057__code_switched,kk-000057,code_switched,True,0.23636363636363633,{}
+kk-000057__letter_fold,kk-000057,letter_fold,True,0.19999999999999996,{}
+kk-000057__typo,kk-000057,typo,True,0.040000000000000036,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 21, ""before"": ""ре"", ""after"": ""ер"", ""per_source_seed"": 6487019801878367488}"
+kk-000058__kk,kk-000058,kk,False,0.0,{}
+kk-000058__ru,kk-000058,ru,True,0.46341463414634143,{}
+kk-000058__code_switched,kk-000058,code_switched,True,0.23076923076923073,{}
+kk-000058__letter_fold,kk-000058,letter_fold,False,0.0,{}
+kk-000058__typo,kk-000058,typo,True,0.050000000000000044,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 13, ""before"": ""ге"", ""after"": ""ег"", ""per_source_seed"": 1870468172013045452}"
+kk-000059__kk,kk-000059,kk,False,0.0,{}
+kk-000059__ru,kk-000059,ru,True,0.5774647887323944,{}
+kk-000059__code_switched,kk-000059,code_switched,True,0.2777777777777778,{}
+kk-000059__letter_fold,kk-000059,letter_fold,True,0.0625,{}
+kk-000059__typo,kk-000059,typo,True,0.03125,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 20, ""before"": ""уы"", ""after"": ""ыу"", ""per_source_seed"": 4749952954061133740}"
+kk-000060__kk,kk-000060,kk,False,0.0,{}
+kk-000060__ru,kk-000060,ru,True,0.6470588235294117,{}
+kk-000060__code_switched,kk-000060,code_switched,True,0.16666666666666663,{}
+kk-000060__letter_fold,kk-000060,letter_fold,True,0.08064516129032262,{}
+kk-000060__typo,kk-000060,typo,True,0.016129032258064502,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 56, ""before"": ""ке"", ""after"": ""ек"", ""per_source_seed"": 2971791151782534248}"
+kk-000061__kk,kk-000061,kk,False,0.0,{}
+kk-000061__ru,kk-000061,ru,True,0.7727272727272727,{}
+kk-000061__code_switched,kk-000061,code_switched,True,0.3571428571428571,{}
+kk-000061__letter_fold,kk-000061,letter_fold,True,0.07692307692307687,{}
+kk-000061__typo,kk-000061,typo,True,0.038461538461538436,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 16, ""before"": ""ыс"", ""after"": ""сы"", ""per_source_seed"": 16309002149388552502}"
+kk-000062__kk,kk-000062,kk,False,0.0,{}
+kk-000062__ru,kk-000062,ru,True,0.7906976744186046,{}
+kk-000062__code_switched,kk-000062,code_switched,True,0.2222222222222222,{}
+kk-000062__letter_fold,kk-000062,letter_fold,True,0.15555555555555556,{}
+kk-000062__typo,kk-000062,typo,True,0.022222222222222254,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 38, ""before"": ""өр"", ""after"": ""рө"", ""per_source_seed"": 14242900484982779718}"
+kk-000063__kk,kk-000063,kk,False,0.0,{}
+kk-000063__ru,kk-000063,ru,True,0.7662337662337663,{}
+kk-000063__code_switched,kk-000063,code_switched,True,0.24637681159420288,{}
+kk-000063__letter_fold,kk-000063,letter_fold,True,0.1470588235294118,{}
+kk-000063__typo,kk-000063,typo,True,0.02941176470588236,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 11, ""before"": ""тө"", ""after"": ""өт"", ""per_source_seed"": 16242436113945731160}"
+kk-000064__kk,kk-000064,kk,False,0.0,{}
+kk-000064__ru,kk-000064,ru,True,0.6274509803921569,{}
+kk-000064__code_switched,kk-000064,code_switched,True,0.2584269662921348,{}
+kk-000064__letter_fold,kk-000064,letter_fold,True,0.06818181818181823,{}
+kk-000064__typo,kk-000064,typo,True,0.022727272727272707,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 12, ""before"": ""ға"", ""after"": ""ағ"", ""per_source_seed"": 5864222783601770862}"
+kk-000065__kk,kk-000065,kk,False,0.0,{}
+kk-000065__ru,kk-000065,ru,True,0.5,{}
+kk-000065__code_switched,kk-000065,code_switched,True,0.25,{}
+kk-000065__letter_fold,kk-000065,letter_fold,True,0.17391304347826086,{}
+kk-000065__typo,kk-000065,typo,True,0.04347826086956519,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 3, ""before"": ""ан"", ""after"": ""на"", ""per_source_seed"": 6456835508238294106}"
+kk-000066__kk,kk-000066,kk,False,0.0,{}
+kk-000066__ru,kk-000066,ru,True,0.6976744186046512,{}
+kk-000066__code_switched,kk-000066,code_switched,True,0.21739130434782605,{}
+kk-000066__letter_fold,kk-000066,letter_fold,True,0.17647058823529416,{}
+kk-000066__typo,kk-000066,typo,True,0.02941176470588236,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 0, ""before"": ""Нө"", ""after"": ""өН"", ""per_source_seed"": 5234403101132935570}"
+kk-000067__kk,kk-000067,kk,False,0.0,{}
+kk-000067__ru,kk-000067,ru,True,0.8105263157894737,{}
+kk-000067__code_switched,kk-000067,code_switched,True,0.2093023255813954,{}
+kk-000067__letter_fold,kk-000067,letter_fold,True,0.14634146341463417,{}
+kk-000067__typo,kk-000067,typo,True,0.024390243902439046,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 9, ""before"": ""ке"", ""after"": ""ек"", ""per_source_seed"": 16218598455969714635}"
+kk-000068__kk,kk-000068,kk,False,0.0,{}
+kk-000068__ru,kk-000068,ru,True,0.8333333333333334,{}
+kk-000068__code_switched,kk-000068,code_switched,True,0.16883116883116878,{}
+kk-000068__letter_fold,kk-000068,letter_fold,True,0.13157894736842102,{}
+kk-000068__typo,kk-000068,typo,True,0.02631578947368418,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 33, ""before"": ""ла"", ""after"": ""ал"", ""per_source_seed"": 12208174615369064422}"
+kk-000069__kk,kk-000069,kk,False,0.0,{}
+kk-000069__ru,kk-000069,ru,True,0.5,{}
+kk-000069__code_switched,kk-000069,code_switched,True,0.13953488372093026,{}
+kk-000069__letter_fold,kk-000069,letter_fold,True,0.12195121951219512,{}
+kk-000069__typo,kk-000069,typo,True,0.024390243902439046,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 9, ""before"": ""ба"", ""after"": ""аб"", ""per_source_seed"": 11214501686539155746}"
+kk-000070__kk,kk-000070,kk,False,0.0,{}
+kk-000070__ru,kk-000070,ru,True,0.6507936507936508,{}
+kk-000070__code_switched,kk-000070,code_switched,True,0.21212121212121215,{}
+kk-000070__letter_fold,kk-000070,letter_fold,True,0.1515151515151515,{}
+kk-000070__typo,kk-000070,typo,True,0.030303030303030276,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 26, ""before"": ""ер"", ""after"": ""ре"", ""per_source_seed"": 7835249248341795664}"
+kk-000071__kk,kk-000071,kk,False,0.0,{}
+kk-000071__ru,kk-000071,ru,True,0.7142857142857143,{}
+kk-000071__code_switched,kk-000071,code_switched,True,0.3015873015873016,{}
+kk-000071__letter_fold,kk-000071,letter_fold,True,0.10344827586206895,{}
+kk-000071__typo,kk-000071,typo,True,0.03448275862068961,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 25, ""before"": ""ад"", ""after"": ""да"", ""per_source_seed"": 9945257639620402783}"
+kk-000072__kk,kk-000072,kk,False,0.0,{}
+kk-000072__ru,kk-000072,ru,True,0.6716417910447761,{}
+kk-000072__code_switched,kk-000072,code_switched,True,0.23076923076923073,{}
+kk-000072__letter_fold,kk-000072,letter_fold,True,0.11764705882352944,{}
+kk-000072__typo,kk-000072,typo,True,0.02941176470588236,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 14, ""before"": ""қа"", ""after"": ""ақ"", ""per_source_seed"": 12264426203476162923}"
+kk-000073__kk,kk-000073,kk,False,0.0,{}
+kk-000073__ru,kk-000073,ru,True,0.8356164383561644,{}
+kk-000073__code_switched,kk-000073,code_switched,True,0.2222222222222222,{}
+kk-000073__letter_fold,kk-000073,letter_fold,True,0.09677419354838712,{}
+kk-000073__typo,kk-000073,typo,True,0.032258064516129004,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 15, ""before"": ""ап"", ""after"": ""па"", ""per_source_seed"": 8956624774572068120}"
+kk-000074__kk,kk-000074,kk,False,0.0,{}
+kk-000074__ru,kk-000074,ru,True,0.7666666666666666,{}
+kk-000074__code_switched,kk-000074,code_switched,True,0.180327868852459,{}
+kk-000074__letter_fold,kk-000074,letter_fold,True,0.0625,{}
+kk-000074__typo,kk-000074,typo,True,0.03125,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 12, ""before"": ""мд"", ""after"": ""дм"", ""per_source_seed"": 8788985375897391158}"
+kk-000075__kk,kk-000075,kk,False,0.0,{}
+kk-000075__ru,kk-000075,ru,True,0.6666666666666667,{}
+kk-000075__code_switched,kk-000075,code_switched,True,0.19999999999999996,{}
+kk-000075__letter_fold,kk-000075,letter_fold,True,0.046511627906976716,{}
+kk-000075__typo,kk-000075,typo,True,0.023255813953488413,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 14, ""before"": ""уы"", ""after"": ""ыу"", ""per_source_seed"": 455998124490616665}"
+kk-000076__kk,kk-000076,kk,False,0.0,{}
+kk-000076__ru,kk-000076,ru,True,0.7959183673469388,{}
+kk-000076__code_switched,kk-000076,code_switched,True,0.4426229508196722,{}
+kk-000076__letter_fold,kk-000076,letter_fold,True,0.14814814814814814,{}
+kk-000076__typo,kk-000076,typo,True,0.03703703703703709,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 16, ""before"": ""ке"", ""after"": ""ек"", ""per_source_seed"": 14126911650633068395}"
+kk-000077__kk,kk-000077,kk,False,0.0,{}
+kk-000077__ru,kk-000077,ru,True,0.7222222222222222,{}
+kk-000077__code_switched,kk-000077,code_switched,True,0.1089108910891089,{}
+kk-000077__letter_fold,kk-000077,letter_fold,True,0.16000000000000003,{}
+kk-000077__typo,kk-000077,typo,True,0.020000000000000018,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 20, ""before"": ""сқ"", ""after"": ""қс"", ""per_source_seed"": 8138123236788783125}"
+kk-000078__kk,kk-000078,kk,False,0.0,{}
+kk-000078__ru,kk-000078,ru,True,0.7173913043478262,{}
+kk-000078__code_switched,kk-000078,code_switched,True,0.04081632653061229,{}
+kk-000078__letter_fold,kk-000078,letter_fold,True,0.1428571428571429,{}
+kk-000078__typo,kk-000078,typo,True,0.020408163265306145,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 1, ""before"": ""ел"", ""after"": ""ле"", ""per_source_seed"": 1674818355210700132}"
+kk-000079__kk,kk-000079,kk,False,0.0,{}
+kk-000079__ru,kk-000079,ru,True,0.883495145631068,{}
+kk-000079__code_switched,kk-000079,code_switched,True,0.0444444444444444,{}
+kk-000079__letter_fold,kk-000079,letter_fold,True,0.1777777777777778,{}
+kk-000079__typo,kk-000079,typo,True,0.022222222222222254,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 0, ""before"": ""Ұз"", ""after"": ""зҰ"", ""per_source_seed"": 8240197569656005604}"
+kk-000080__kk,kk-000080,kk,False,0.0,{}
+kk-000080__ru,kk-000080,ru,True,0.7234042553191489,{}
+kk-000080__code_switched,kk-000080,code_switched,True,0.27083333333333337,{}
+kk-000080__letter_fold,kk-000080,letter_fold,True,0.17391304347826086,{}
+kk-000080__typo,kk-000080,typo,True,0.021739130434782594,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 10, ""before"": ""сқ"", ""after"": ""қс"", ""per_source_seed"": 2892915694663325691}"
+kk-000081__kk,kk-000081,kk,False,0.0,{}
+kk-000081__ru,kk-000081,ru,True,0.7021276595744681,{}
+kk-000081__code_switched,kk-000081,code_switched,True,0.31034482758620685,{}
+kk-000081__letter_fold,kk-000081,letter_fold,True,0.125,{}
+kk-000081__typo,kk-000081,typo,True,0.04166666666666663,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 0, ""before"": ""Ро"", ""after"": ""оР"", ""per_source_seed"": 13466416132212537576}"
+kk-000082__kk,kk-000082,kk,False,0.0,{}
+kk-000082__ru,kk-000082,ru,True,0.5692307692307692,{}
+kk-000082__code_switched,kk-000082,code_switched,True,0.25,{}
+kk-000082__letter_fold,kk-000082,letter_fold,True,0.06666666666666665,{}
+kk-000082__typo,kk-000082,typo,True,0.033333333333333326,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 2, ""before"": ""те"", ""after"": ""ет"", ""per_source_seed"": 1991263974492544628}"
+kk-000083__kk,kk-000083,kk,False,0.0,{}
+kk-000083__ru,kk-000083,ru,True,0.8070175438596492,{}
+kk-000083__code_switched,kk-000083,code_switched,True,0.23809523809523814,{}
+kk-000083__letter_fold,kk-000083,letter_fold,True,0.09999999999999998,{}
+kk-000083__typo,kk-000083,typo,True,0.020000000000000018,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 9, ""before"": ""үт"", ""after"": ""тү"", ""per_source_seed"": 9877127210116258354}"
+kk-000084__kk,kk-000084,kk,False,0.0,{}
+kk-000084__ru,kk-000084,ru,True,0.7446808510638299,{}
+kk-000084__code_switched,kk-000084,code_switched,True,0.24137931034482762,{}
+kk-000084__letter_fold,kk-000084,letter_fold,True,0.07692307692307687,{}
+kk-000084__typo,kk-000084,typo,True,0.038461538461538436,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 0, ""before"": ""Ба"", ""after"": ""аБ"", ""per_source_seed"": 13701091140939916968}"
+kk-000085__kk,kk-000085,kk,False,0.0,{}
+kk-000085__ru,kk-000085,ru,True,0.7446808510638299,{}
+kk-000085__code_switched,kk-000085,code_switched,True,0.27586206896551724,{}
+kk-000085__letter_fold,kk-000085,letter_fold,True,0.038461538461538436,{}
+kk-000085__typo,kk-000085,typo,True,0.038461538461538436,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 20, ""before"": ""ра"", ""after"": ""ар"", ""per_source_seed"": 10566304568613696847}"
+kk-000086__kk,kk-000086,kk,False,0.0,{}
+kk-000086__ru,kk-000086,ru,True,0.7362637362637363,{}
+kk-000086__code_switched,kk-000086,code_switched,True,0.12765957446808507,{}
+kk-000086__letter_fold,kk-000086,letter_fold,True,0.0888888888888889,{}
+kk-000086__typo,kk-000086,typo,True,0.022222222222222254,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 5, ""before"": ""да"", ""after"": ""ад"", ""per_source_seed"": 3397684596529464969}"
+kk-000087__kk,kk-000087,kk,False,0.0,{}
+kk-000087__ru,kk-000087,ru,True,0.7333333333333334,{}
+kk-000087__code_switched,kk-000087,code_switched,True,0.2359550561797753,{}
+kk-000087__letter_fold,kk-000087,letter_fold,True,0.19565217391304346,{}
+kk-000087__typo,kk-000087,typo,True,0.021739130434782594,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 24, ""before"": ""мұ"", ""after"": ""ұм"", ""per_source_seed"": 10216869769031615168}"
+kk-000088__kk,kk-000088,kk,False,0.0,{}
+kk-000088__ru,kk-000088,ru,True,0.8064516129032258,{}
+kk-000088__code_switched,kk-000088,code_switched,True,0.3846153846153846,{}
+kk-000088__letter_fold,kk-000088,letter_fold,True,0.16129032258064513,{}
+kk-000088__typo,kk-000088,typo,True,0.032258064516129004,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 9, ""before"": ""ыл"", ""after"": ""лы"", ""per_source_seed"": 1125759041562511621}"
+kk-000089__kk,kk-000089,kk,False,0.0,{}
+kk-000089__ru,kk-000089,ru,True,0.7037037037037037,{}
+kk-000089__code_switched,kk-000089,code_switched,True,0.3157894736842105,{}
+kk-000089__letter_fold,kk-000089,letter_fold,False,0.0,{}
+kk-000089__typo,kk-000089,typo,True,0.07692307692307687,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 4, ""before"": ""де"", ""after"": ""ед"", ""per_source_seed"": 9066951493655779572}"
+kk-000090__kk,kk-000090,kk,False,0.0,{}
+kk-000090__ru,kk-000090,ru,True,0.6551724137931034,{}
+kk-000090__code_switched,kk-000090,code_switched,True,0.30000000000000004,{}
+kk-000090__letter_fold,kk-000090,letter_fold,False,0.0,{}
+kk-000090__typo,kk-000090,typo,True,0.0714285714285714,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 8, ""before"": ""ен"", ""after"": ""не"", ""per_source_seed"": 11582741385001405761}"
+kk-000091__kk,kk-000091,kk,False,0.0,{}
+kk-000091__ru,kk-000091,ru,True,0.6,{}
+kk-000091__code_switched,kk-000091,code_switched,True,0.26086956521739135,{}
+kk-000091__letter_fold,kk-000091,letter_fold,False,0.0,{}
+kk-000091__typo,kk-000091,typo,True,0.05882352941176472,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 9, ""before"": ""ег"", ""after"": ""ге"", ""per_source_seed"": 2324669559212436920}"
+kk-000092__kk,kk-000092,kk,False,0.0,{}
+kk-000092__ru,kk-000092,ru,True,0.7037037037037037,{}
+kk-000092__code_switched,kk-000092,code_switched,True,0.3157894736842105,{}
+kk-000092__letter_fold,kk-000092,letter_fold,False,0.0,{}
+kk-000092__typo,kk-000092,typo,True,0.07692307692307687,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 7, ""before"": ""ен"", ""after"": ""не"", ""per_source_seed"": 15404989638929448712}"
+kk-000093__kk,kk-000093,kk,False,0.0,{}
+kk-000093__ru,kk-000093,ru,True,0.7391304347826086,{}
+kk-000093__code_switched,kk-000093,code_switched,True,0.5227272727272727,{}
+kk-000093__letter_fold,kk-000093,letter_fold,True,0.052631578947368474,{}
+kk-000093__typo,kk-000093,typo,True,0.02631578947368418,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 29, ""before"": ""де"", ""after"": ""ед"", ""per_source_seed"": 17931642411019402593}"
+kk-000094__kk,kk-000094,kk,False,0.0,{}
+kk-000094__ru,kk-000094,ru,True,0.711864406779661,{}
+kk-000094__code_switched,kk-000094,code_switched,True,0.31034482758620685,{}
+kk-000094__letter_fold,kk-000094,letter_fold,True,0.12903225806451613,{}
+kk-000094__typo,kk-000094,typo,True,0.016129032258064502,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 38, ""before"": ""фі"", ""after"": ""іф"", ""per_source_seed"": 7303604278537126612}"
+kk-000095__kk,kk-000095,kk,False,0.0,{}
+kk-000095__ru,kk-000095,ru,True,0.6363636363636364,{}
+kk-000095__code_switched,kk-000095,code_switched,True,0.2727272727272727,{}
+kk-000095__letter_fold,kk-000095,letter_fold,False,0.0,{}
+kk-000095__typo,kk-000095,typo,True,0.0625,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 4, ""before"": ""ик"", ""after"": ""ки"", ""per_source_seed"": 2606571019439552513}"
+kk-000096__kk,kk-000096,kk,False,0.0,{}
+kk-000096__ru,kk-000096,ru,True,0.8787878787878788,{}
+kk-000096__code_switched,kk-000096,code_switched,True,0.19444444444444442,{}
+kk-000096__letter_fold,kk-000096,letter_fold,True,0.13888888888888884,{}
+kk-000096__typo,kk-000096,typo,True,0.02777777777777779,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 10, ""before"": ""жө"", ""after"": ""өж"", ""per_source_seed"": 13020102209296513998}"
+kk-000097__kk,kk-000097,kk,False,0.0,{}
+kk-000097__ru,kk-000097,ru,True,0.7333333333333334,{}
+kk-000097__code_switched,kk-000097,code_switched,True,0.36363636363636365,{}
+kk-000097__letter_fold,kk-000097,letter_fold,True,0.18181818181818177,{}
+kk-000097__typo,kk-000097,typo,True,0.045454545454545414,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 3, ""before"": ""іл"", ""after"": ""лі"", ""per_source_seed"": 15858185796563867383}"
+kk-000098__kk,kk-000098,kk,False,0.0,{}
+kk-000098__ru,kk-000098,ru,True,0.2682926829268293,{}
+kk-000098__code_switched,kk-000098,code_switched,True,0.2272727272727273,{}
+kk-000098__letter_fold,kk-000098,letter_fold,True,0.04761904761904767,{}
+kk-000098__typo,kk-000098,typo,True,0.04761904761904767,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 1, ""before"": ""иа"", ""after"": ""аи"", ""per_source_seed"": 5216754774269344523}"
+kk-000099__kk,kk-000099,kk,False,0.0,{}
+kk-000099__ru,kk-000099,ru,True,0.7192982456140351,{}
+kk-000099__code_switched,kk-000099,code_switched,True,0.19999999999999996,{}
+kk-000099__letter_fold,kk-000099,letter_fold,True,0.12,{}
+kk-000099__typo,kk-000099,typo,True,0.040000000000000036,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 14, ""before"": ""ақ"", ""after"": ""қа"", ""per_source_seed"": 6838506239383084090}"
+kk-000100__kk,kk-000100,kk,False,0.0,{}
+kk-000100__ru,kk-000100,ru,True,0.6727272727272727,{}
+kk-000100__code_switched,kk-000100,code_switched,True,0.1724137931034483,{}
+kk-000100__letter_fold,kk-000100,letter_fold,True,0.13793103448275867,{}
+kk-000100__typo,kk-000100,typo,True,0.03448275862068961,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 8, ""before"": ""ар"", ""after"": ""ра"", ""per_source_seed"": 13016529160389817451}"
+kk-000101__kk,kk-000101,kk,False,0.0,{}
+kk-000101__ru,kk-000101,ru,True,0.7297297297297297,{}
+kk-000101__code_switched,kk-000101,code_switched,True,0.1351351351351351,{}
+kk-000101__letter_fold,kk-000101,letter_fold,True,0.10810810810810811,{}
+kk-000101__typo,kk-000101,typo,True,0.027027027027026973,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 11, ""before"": ""нд"", ""after"": ""дн"", ""per_source_seed"": 16221117561624338193}"
+kk-000102__kk,kk-000102,kk,False,0.0,{}
+kk-000102__ru,kk-000102,ru,True,0.7346938775510203,{}
+kk-000102__code_switched,kk-000102,code_switched,True,0.4482758620689655,{}
+kk-000102__letter_fold,kk-000102,letter_fold,True,0.1707317073170732,{}
+kk-000102__typo,kk-000102,typo,True,0.024390243902439046,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 7, ""before"": ""ке"", ""after"": ""ек"", ""per_source_seed"": 15324058726449821758}"
+kk-000103__kk,kk-000103,kk,False,0.0,{}
+kk-000103__ru,kk-000103,ru,True,0.7575757575757576,{}
+kk-000103__code_switched,kk-000103,code_switched,True,0.1515151515151515,{}
+kk-000103__letter_fold,kk-000103,letter_fold,True,0.1515151515151515,{}
+kk-000103__typo,kk-000103,typo,True,0.030303030303030276,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 23, ""before"": ""мү"", ""after"": ""үм"", ""per_source_seed"": 702187023492217842}"
+kk-000104__kk,kk-000104,kk,False,0.0,{}
+kk-000104__ru,kk-000104,ru,True,0.7567567567567568,{}
+kk-000104__code_switched,kk-000104,code_switched,True,0.2571428571428571,{}
+kk-000104__letter_fold,kk-000104,letter_fold,True,0.1428571428571429,{}
+kk-000104__typo,kk-000104,typo,True,0.02857142857142858,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 11, ""before"": ""ке"", ""after"": ""ек"", ""per_source_seed"": 3078418483234002796}"
+kk-000105__kk,kk-000105,kk,False,0.0,{}
+kk-000105__ru,kk-000105,ru,True,0.8529411764705882,{}
+kk-000105__code_switched,kk-000105,code_switched,True,0.24242424242424243,{}
+kk-000105__letter_fold,kk-000105,letter_fold,True,0.18181818181818177,{}
+kk-000105__typo,kk-000105,typo,True,0.030303030303030276,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 12, ""before"": ""ті"", ""after"": ""іт"", ""per_source_seed"": 17937301906194617421}"
+kk-000106__kk,kk-000106,kk,False,0.0,{}
+kk-000106__ru,kk-000106,ru,True,0.7473684210526316,{}
+kk-000106__code_switched,kk-000106,code_switched,True,0.0714285714285714,{}
+kk-000106__letter_fold,kk-000106,letter_fold,True,0.023809523809523836,{}
+kk-000106__typo,kk-000106,typo,True,0.023809523809523836,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 26, ""before"": ""тс"", ""after"": ""ст"", ""per_source_seed"": 11745811454000167999}"
+kk-000107__kk,kk-000107,kk,False,0.0,{}
+kk-000107__ru,kk-000107,ru,True,0.8117647058823529,{}
+kk-000107__code_switched,kk-000107,code_switched,True,0.1208791208791209,{}
+kk-000107__letter_fold,kk-000107,letter_fold,True,0.14893617021276595,{}
+kk-000107__typo,kk-000107,typo,True,0.021276595744680882,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 0, ""before"": ""Та"", ""after"": ""аТ"", ""per_source_seed"": 17432964804003606616}"
+kk-000108__kk,kk-000108,kk,False,0.0,{}
+kk-000108__ru,kk-000108,ru,True,0.8571428571428572,{}
+kk-000108__code_switched,kk-000108,code_switched,True,0.37142857142857144,{}
+kk-000108__letter_fold,kk-000108,letter_fold,True,0.05405405405405406,{}
+kk-000108__typo,kk-000108,typo,True,0.027027027027026973,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 29, ""before"": ""бо"", ""after"": ""об"", ""per_source_seed"": 16063052458469268321}"
+kk-000109__kk,kk-000109,kk,False,0.0,{}
+kk-000109__ru,kk-000109,ru,True,0.7446808510638299,{}
+kk-000109__code_switched,kk-000109,code_switched,True,0.24528301886792447,{}
+kk-000109__letter_fold,kk-000109,letter_fold,True,0.0714285714285714,{}
+kk-000109__typo,kk-000109,typo,True,0.0357142857142857,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 22, ""before"": ""та"", ""after"": ""ат"", ""per_source_seed"": 16980710496088888584}"
+kk-000110__kk,kk-000110,kk,False,0.0,{}
+kk-000110__ru,kk-000110,ru,True,0.8333333333333334,{}
+kk-000110__code_switched,kk-000110,code_switched,True,0.2075471698113207,{}
+kk-000110__letter_fold,kk-000110,letter_fold,True,0.11538461538461542,{}
+kk-000110__typo,kk-000110,typo,True,0.038461538461538436,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 20, ""before"": ""ал"", ""after"": ""ла"", ""per_source_seed"": 16552658358171591613}"
+kk-000111__kk,kk-000111,kk,False,0.0,{}
+kk-000111__ru,kk-000111,ru,True,0.8526315789473684,{}
+kk-000111__code_switched,kk-000111,code_switched,True,0.07499999999999996,{}
+kk-000111__letter_fold,kk-000111,letter_fold,True,0.025000000000000022,{}
+kk-000111__typo,kk-000111,typo,True,0.025000000000000022,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 1, ""before"": ""ур"", ""after"": ""ру"", ""per_source_seed"": 13356666369828913772}"
+kk-000112__kk,kk-000112,kk,False,0.0,{}
+kk-000112__ru,kk-000112,ru,True,0.8367346938775511,{}
+kk-000112__code_switched,kk-000112,code_switched,True,0.07692307692307687,{}
+kk-000112__letter_fold,kk-000112,letter_fold,True,0.07692307692307687,{}
+kk-000112__typo,kk-000112,typo,True,0.038461538461538436,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 3, ""before"": ""ар"", ""after"": ""ра"", ""per_source_seed"": 13443807561831475583}"
+kk-000113__kk,kk-000113,kk,False,0.0,{}
+kk-000113__ru,kk-000113,ru,True,0.8666666666666667,{}
+kk-000113__code_switched,kk-000113,code_switched,True,0.1785714285714286,{}
+kk-000113__letter_fold,kk-000113,letter_fold,True,0.25,{}
+kk-000113__typo,kk-000113,typo,True,0.0357142857142857,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 0, ""before"": ""Қа"", ""after"": ""аҚ"", ""per_source_seed"": 13085433400961906002}"
+kk-000114__kk,kk-000114,kk,False,0.0,{}
+kk-000114__ru,kk-000114,ru,True,0.7391304347826086,{}
+kk-000114__code_switched,kk-000114,code_switched,True,0.1594202898550725,{}
+kk-000114__letter_fold,kk-000114,letter_fold,True,0.05882352941176472,{}
+kk-000114__typo,kk-000114,typo,True,0.02941176470588236,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 2, ""before"": ""сқ"", ""after"": ""қс"", ""per_source_seed"": 13238171712964740956}"
+kk-000115__kk,kk-000115,kk,False,0.0,{}
+kk-000115__ru,kk-000115,ru,True,0.75,{}
+kk-000115__code_switched,kk-000115,code_switched,True,0.4098360655737705,{}
+kk-000115__letter_fold,kk-000115,letter_fold,True,0.1333333333333333,{}
+kk-000115__typo,kk-000115,typo,True,0.033333333333333326,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 27, ""before"": ""ді"", ""after"": ""ід"", ""per_source_seed"": 10903773526040325416}"
+kk-000116__kk,kk-000116,kk,False,0.0,{}
+kk-000116__ru,kk-000116,ru,True,0.5882352941176471,{}
+kk-000116__code_switched,kk-000116,code_switched,True,0.1333333333333333,{}
+kk-000116__letter_fold,kk-000116,letter_fold,False,0.0,{}
+kk-000116__typo,kk-000116,typo,True,0.033333333333333326,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 7, ""before"": ""кт"", ""after"": ""тк"", ""per_source_seed"": 11832609326648777302}"
+kk-000117__kk,kk-000117,kk,False,0.0,{}
+kk-000117__ru,kk-000117,ru,True,0.8245614035087719,{}
+kk-000117__code_switched,kk-000117,code_switched,True,0.37254901960784315,{}
+kk-000117__letter_fold,kk-000117,letter_fold,True,0.12,{}
+kk-000117__typo,kk-000117,typo,True,0.040000000000000036,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 0, ""before"": ""Өз"", ""after"": ""зӨ"", ""per_source_seed"": 4289947001403066326}"
+kk-000118__kk,kk-000118,kk,False,0.0,{}
+kk-000118__ru,kk-000118,ru,True,0.8103448275862069,{}
+kk-000118__code_switched,kk-000118,code_switched,True,0.2622950819672131,{}
+kk-000118__letter_fold,kk-000118,letter_fold,True,0.16393442622950816,{}
+kk-000118__typo,kk-000118,typo,True,0.016393442622950838,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 6, ""before"": ""ік"", ""after"": ""кі"", ""per_source_seed"": 9731908277287872557}"
+kk-000119__kk,kk-000119,kk,False,0.0,{}
+kk-000119__ru,kk-000119,ru,True,0.5238095238095238,{}
+kk-000119__code_switched,kk-000119,code_switched,True,0.3012048192771084,{}
+kk-000119__letter_fold,kk-000119,letter_fold,True,0.046511627906976716,{}
+kk-000119__typo,kk-000119,typo,True,0.023255813953488413,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 5, ""before"": ""из"", ""after"": ""зи"", ""per_source_seed"": 1415406095733378107}"
+kk-000120__kk,kk-000120,kk,False,0.0,{}
+kk-000120__ru,kk-000120,ru,True,0.7037037037037037,{}
+kk-000120__code_switched,kk-000120,code_switched,True,0.3157894736842105,{}
+kk-000120__letter_fold,kk-000120,letter_fold,False,0.0,{}
+kk-000120__typo,kk-000120,typo,True,0.07692307692307687,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 7, ""before"": ""ен"", ""after"": ""не"", ""per_source_seed"": 7827734314669585219}"
+kk-000121__kk,kk-000121,kk,False,0.0,{}
+kk-000121__ru,kk-000121,ru,True,0.7037037037037037,{}
+kk-000121__code_switched,kk-000121,code_switched,True,0.3157894736842105,{}
+kk-000121__letter_fold,kk-000121,letter_fold,False,0.0,{}
+kk-000121__typo,kk-000121,typo,True,0.07692307692307687,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 7, ""before"": ""ен"", ""after"": ""не"", ""per_source_seed"": 1683879405875220203}"
+kk-000122__kk,kk-000122,kk,False,0.0,{}
+kk-000122__ru,kk-000122,ru,True,0.5675675675675675,{}
+kk-000122__code_switched,kk-000122,code_switched,True,0.25,{}
+kk-000122__letter_fold,kk-000122,letter_fold,False,0.0,{}
+kk-000122__typo,kk-000122,typo,True,0.05555555555555558,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 9, ""before"": ""де"", ""after"": ""ед"", ""per_source_seed"": 10251735025901762703}"
+kk-000123__kk,kk-000123,kk,False,0.0,{}
+kk-000123__ru,kk-000123,ru,True,0.49090909090909096,{}
+kk-000123__code_switched,kk-000123,code_switched,True,0.07407407407407407,{}
+kk-000123__letter_fold,kk-000123,letter_fold,False,0.0,{}
+kk-000123__typo,kk-000123,typo,True,0.03703703703703709,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 14, ""before"": ""уа"", ""after"": ""ау"", ""per_source_seed"": 2427645428967263532}"
+kk-000124__kk,kk-000124,kk,False,0.0,{}
+kk-000124__ru,kk-000124,ru,True,0.7446808510638299,{}
+kk-000124__code_switched,kk-000124,code_switched,True,0.20833333333333337,{}
+kk-000124__letter_fold,kk-000124,letter_fold,True,0.12,{}
+kk-000124__typo,kk-000124,typo,True,0.040000000000000036,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 17, ""before"": ""ас"", ""after"": ""са"", ""per_source_seed"": 3508147213699763545}"
+kk-000125__kk,kk-000125,kk,False,0.0,{}
+kk-000125__ru,kk-000125,ru,True,0.8222222222222222,{}
+kk-000125__code_switched,kk-000125,code_switched,True,0.1428571428571429,{}
+kk-000125__letter_fold,kk-000125,letter_fold,True,0.09523809523809523,{}
+kk-000125__typo,kk-000125,typo,True,0.04761904761904767,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 6, ""before"": ""ағ"", ""after"": ""ға"", ""per_source_seed"": 9383403251449957807}"
+kk-000126__kk,kk-000126,kk,False,0.0,{}
+kk-000126__ru,kk-000126,ru,True,0.7741935483870968,{}
+kk-000126__code_switched,kk-000126,code_switched,True,0.1071428571428571,{}
+kk-000126__letter_fold,kk-000126,letter_fold,True,0.1071428571428571,{}
+kk-000126__typo,kk-000126,typo,True,0.0357142857142857,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 11, ""before"": ""ба"", ""after"": ""аб"", ""per_source_seed"": 14389259410339627175}"
+kk-000127__kk,kk-000127,kk,False,0.0,{}
+kk-000127__ru,kk-000127,ru,True,0.7254901960784313,{}
+kk-000127__code_switched,kk-000127,code_switched,True,0.33333333333333337,{}
+kk-000127__letter_fold,kk-000127,letter_fold,True,0.13636363636363635,{}
+kk-000127__typo,kk-000127,typo,True,0.045454545454545414,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 15, ""before"": ""ол"", ""after"": ""ло"", ""per_source_seed"": 3361236420181496641}"
+kk-000128__kk,kk-000128,kk,False,0.0,{}
+kk-000128__ru,kk-000128,ru,True,0.7777777777777778,{}
+kk-000128__code_switched,kk-000128,code_switched,True,0.33333333333333337,{}
+kk-000128__letter_fold,kk-000128,letter_fold,True,0.1071428571428571,{}
+kk-000128__typo,kk-000128,typo,True,0.0357142857142857,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 1, ""before"": ""лд"", ""after"": ""дл"", ""per_source_seed"": 789374009284246944}"
+kk-000129__kk,kk-000129,kk,False,0.0,{}
+kk-000129__ru,kk-000129,ru,True,0.7435897435897436,{}
+kk-000129__code_switched,kk-000129,code_switched,True,0.27710843373493976,{}
+kk-000129__letter_fold,kk-000129,letter_fold,True,0.16666666666666663,{}
+kk-000129__typo,kk-000129,typo,True,0.023809523809523836,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 8, ""before"": ""зі"", ""after"": ""із"", ""per_source_seed"": 10863964440720154831}"
+kk-000130__kk,kk-000130,kk,False,0.0,{}
+kk-000130__ru,kk-000130,ru,True,0.6551724137931034,{}
+kk-000130__code_switched,kk-000130,code_switched,True,0.3015873015873016,{}
+kk-000130__letter_fold,kk-000130,letter_fold,True,0.03448275862068961,{}
+kk-000130__typo,kk-000130,typo,True,0.03448275862068961,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 10, ""before"": ""на"", ""after"": ""ан"", ""per_source_seed"": 9812521882531087266}"
+kk-000131__kk,kk-000131,kk,False,0.0,{}
+kk-000131__ru,kk-000131,ru,True,0.7777777777777778,{}
+kk-000131__code_switched,kk-000131,code_switched,True,0.3529411764705882,{}
+kk-000131__letter_fold,kk-000131,letter_fold,True,0.17647058823529416,{}
+kk-000131__typo,kk-000131,typo,True,0.05882352941176472,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 14, ""before"": ""ат"", ""after"": ""та"", ""per_source_seed"": 8066931188828691671}"
+kk-000132__kk,kk-000132,kk,False,0.0,{}
+kk-000132__ru,kk-000132,ru,True,0.7872340425531915,{}
+kk-000132__code_switched,kk-000132,code_switched,True,0.33333333333333337,{}
+kk-000132__letter_fold,kk-000132,letter_fold,True,0.07999999999999996,{}
+kk-000132__typo,kk-000132,typo,True,0.040000000000000036,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 5, ""before"": ""ел"", ""after"": ""ле"", ""per_source_seed"": 5865766606008521029}"
+kk-000133__kk,kk-000133,kk,False,0.0,{}
+kk-000133__ru,kk-000133,ru,True,0.7575757575757576,{}
+kk-000133__code_switched,kk-000133,code_switched,True,0.2195121951219512,{}
+kk-000133__letter_fold,kk-000133,letter_fold,True,0.125,{}
+kk-000133__typo,kk-000133,typo,True,0.0625,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 1, ""before"": ""йл"", ""after"": ""лй"", ""per_source_seed"": 9064874137501153534}"
+kk-000134__kk,kk-000134,kk,False,0.0,{}
+kk-000134__ru,kk-000134,ru,True,0.5,{}
+kk-000134__code_switched,kk-000134,code_switched,True,0.15000000000000002,{}
+kk-000134__letter_fold,kk-000134,letter_fold,True,0.17647058823529416,{}
+kk-000134__typo,kk-000134,typo,True,0.05882352941176472,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 10, ""before"": ""ет"", ""after"": ""те"", ""per_source_seed"": 13619544922201949758}"
+kk-000135__kk,kk-000135,kk,False,0.0,{}
+kk-000135__ru,kk-000135,ru,True,0.9069767441860466,{}
+kk-000135__code_switched,kk-000135,code_switched,True,0.11111111111111116,{}
+kk-000135__letter_fold,kk-000135,letter_fold,True,0.1333333333333333,{}
+kk-000135__typo,kk-000135,typo,True,0.022222222222222254,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 17, ""before"": ""да"", ""after"": ""ад"", ""per_source_seed"": 15434862810666664227}"
+kk-000136__kk,kk-000136,kk,False,0.0,{}
+kk-000136__ru,kk-000136,ru,True,0.7037037037037037,{}
+kk-000136__code_switched,kk-000136,code_switched,True,0.13043478260869568,{}
+kk-000136__letter_fold,kk-000136,letter_fold,True,0.17391304347826086,{}
+kk-000136__typo,kk-000136,typo,True,0.04347826086956519,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 12, ""before"": ""ағ"", ""after"": ""ға"", ""per_source_seed"": 8977656492075527203}"
+kk-000137__kk,kk-000137,kk,False,0.0,{}
+kk-000137__ru,kk-000137,ru,True,0.8144329896907216,{}
+kk-000137__code_switched,kk-000137,code_switched,True,0.2272727272727273,{}
+kk-000137__letter_fold,kk-000137,letter_fold,True,0.14583333333333337,{}
+kk-000137__typo,kk-000137,typo,True,0.02083333333333337,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 11, ""before"": ""ты"", ""after"": ""ыт"", ""per_source_seed"": 10878126376054429719}"
+kk-000138__kk,kk-000138,kk,False,0.0,{}
+kk-000138__ru,kk-000138,ru,True,0.7627118644067796,{}
+kk-000138__code_switched,kk-000138,code_switched,True,0.3770491803278688,{}
+kk-000138__letter_fold,kk-000138,letter_fold,True,0.13793103448275867,{}
+kk-000138__typo,kk-000138,typo,True,0.03448275862068961,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 12, ""before"": ""йі"", ""after"": ""ій"", ""per_source_seed"": 4718324721724494715}"
+kk-000139__kk,kk-000139,kk,False,0.0,{}
+kk-000139__ru,kk-000139,ru,True,0.6097560975609756,{}
+kk-000139__code_switched,kk-000139,code_switched,True,0.13580246913580252,{}
+kk-000139__letter_fold,kk-000139,letter_fold,True,0.07894736842105265,{}
+kk-000139__typo,kk-000139,typo,True,0.02631578947368418,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 13, ""before"": ""фу"", ""after"": ""уф"", ""per_source_seed"": 17997602747695534795}"
+kk-000140__kk,kk-000140,kk,False,0.0,{}
+kk-000140__ru,kk-000140,ru,True,0.6811594202898551,{}
+kk-000140__code_switched,kk-000140,code_switched,True,0.1470588235294118,{}
+kk-000140__letter_fold,kk-000140,letter_fold,True,0.09375,{}
+kk-000140__typo,kk-000140,typo,True,0.03125,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 11, ""before"": ""те"", ""after"": ""ет"", ""per_source_seed"": 6838822893166730694}"
+kk-000141__kk,kk-000141,kk,False,0.0,{}
+kk-000141__ru,kk-000141,ru,True,0.8378378378378378,{}
+kk-000141__code_switched,kk-000141,code_switched,True,0.08823529411764708,{}
+kk-000141__letter_fold,kk-000141,letter_fold,True,0.05882352941176472,{}
+kk-000141__typo,kk-000141,typo,True,0.02941176470588236,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 19, ""before"": ""бе"", ""after"": ""еб"", ""per_source_seed"": 1677950536934895177}"
+kk-000142__kk,kk-000142,kk,False,0.0,{}
+kk-000142__ru,kk-000142,ru,True,0.7435897435897436,{}
+kk-000142__code_switched,kk-000142,code_switched,True,0.36708860759493667,{}
+kk-000142__letter_fold,kk-000142,letter_fold,True,0.08108108108108103,{}
+kk-000142__typo,kk-000142,typo,True,0.027027027027026973,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 31, ""before"": ""ыз"", ""after"": ""зы"", ""per_source_seed"": 8966491343037799891}"
+kk-000143__kk,kk-000143,kk,False,0.0,{}
+kk-000143__ru,kk-000143,ru,True,0.78125,{}
+kk-000143__code_switched,kk-000143,code_switched,True,0.59375,{}
+kk-000143__letter_fold,kk-000143,letter_fold,True,0.23076923076923073,{}
+kk-000143__typo,kk-000143,typo,True,0.038461538461538436,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 5, ""before"": ""лы"", ""after"": ""ыл"", ""per_source_seed"": 14528851952976324396}"
+kk-000144__kk,kk-000144,kk,False,0.0,{}
+kk-000144__ru,kk-000144,ru,True,0.6296296296296297,{}
+kk-000144__code_switched,kk-000144,code_switched,True,0.16666666666666663,{}
+kk-000144__letter_fold,kk-000144,letter_fold,True,0.18518518518518523,{}
+kk-000144__typo,kk-000144,typo,True,0.03703703703703709,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 1, ""before"": ""қс"", ""after"": ""сқ"", ""per_source_seed"": 10441782312410942633}"
+kk-000145__kk,kk-000145,kk,False,0.0,{}
+kk-000145__ru,kk-000145,ru,True,0.7666666666666666,{}
+kk-000145__code_switched,kk-000145,code_switched,True,0.1333333333333333,{}
+kk-000145__letter_fold,kk-000145,letter_fold,True,0.1333333333333333,{}
+kk-000145__typo,kk-000145,typo,True,0.033333333333333326,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 6, ""before"": ""те"", ""after"": ""ет"", ""per_source_seed"": 12017203118237656262}"
+kk-000147__kk,kk-000147,kk,False,0.0,{}
+kk-000147__ru,kk-000147,ru,True,0.6956521739130435,{}
+kk-000147__code_switched,kk-000147,code_switched,True,0.3176470588235294,{}
+kk-000147__letter_fold,kk-000147,letter_fold,True,0.050000000000000044,{}
+kk-000147__typo,kk-000147,typo,True,0.025000000000000022,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 32, ""before"": ""йс"", ""after"": ""сй"", ""per_source_seed"": 16105224036537684100}"
+kk-000148__kk,kk-000148,kk,False,0.0,{}
+kk-000148__ru,kk-000148,ru,True,0.7215189873417722,{}
+kk-000148__code_switched,kk-000148,code_switched,True,0.2790697674418605,{}
+kk-000148__letter_fold,kk-000148,letter_fold,True,0.12195121951219512,{}
+kk-000148__typo,kk-000148,typo,True,0.024390243902439046,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 1, ""before"": ""үт"", ""after"": ""тү"", ""per_source_seed"": 8390872333609891879}"
+kk-000149__kk,kk-000149,kk,False,0.0,{}
+kk-000149__ru,kk-000149,ru,True,0.825,{}
+kk-000149__code_switched,kk-000149,code_switched,True,0.2698412698412699,{}
+kk-000149__letter_fold,kk-000149,letter_fold,True,0.2068965517241379,{}
+kk-000149__typo,kk-000149,typo,True,0.03448275862068961,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 22, ""before"": ""ос"", ""after"": ""со"", ""per_source_seed"": 6554887440333951121}"
+kk-000150__kk,kk-000150,kk,False,0.0,{}
+kk-000150__ru,kk-000150,ru,True,0.8095238095238095,{}
+kk-000150__code_switched,kk-000150,code_switched,True,0.19148936170212771,{}
+kk-000150__letter_fold,kk-000150,letter_fold,True,0.21739130434782605,{}
+kk-000150__typo,kk-000150,typo,True,0.04347826086956519,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 17, ""before"": ""ел"", ""after"": ""ле"", ""per_source_seed"": 7350095161426260365}"
+kk-000151__kk,kk-000151,kk,False,0.0,{}
+kk-000151__ru,kk-000151,ru,True,0.7647058823529411,{}
+kk-000151__code_switched,kk-000151,code_switched,True,0.16129032258064513,{}
+kk-000151__letter_fold,kk-000151,letter_fold,True,0.12903225806451613,{}
+kk-000151__typo,kk-000151,typo,True,0.032258064516129004,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 26, ""before"": ""ла"", ""after"": ""ал"", ""per_source_seed"": 16930839757238679798}"
+kk-000152__kk,kk-000152,kk,False,0.0,{}
+kk-000152__ru,kk-000152,ru,True,0.8285714285714285,{}
+kk-000152__code_switched,kk-000152,code_switched,True,0.13888888888888884,{}
+kk-000152__letter_fold,kk-000152,letter_fold,True,0.13888888888888884,{}
+kk-000152__typo,kk-000152,typo,True,0.02777777777777779,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 26, ""before"": ""се"", ""after"": ""ес"", ""per_source_seed"": 8960207873449499842}"
+kk-000153__kk,kk-000153,kk,False,0.0,{}
+kk-000153__ru,kk-000153,ru,True,0.7313432835820896,{}
+kk-000153__code_switched,kk-000153,code_switched,True,0.2786885245901639,{}
+kk-000153__letter_fold,kk-000153,letter_fold,True,0.22580645161290325,{}
+kk-000153__typo,kk-000153,typo,True,0.032258064516129004,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 16, ""before"": ""кү"", ""after"": ""үк"", ""per_source_seed"": 10911897642011096180}"
+kk-000154__kk,kk-000154,kk,False,0.0,{}
+kk-000154__ru,kk-000154,ru,True,0.75,{}
+kk-000154__code_switched,kk-000154,code_switched,True,0.295774647887324,{}
+kk-000154__letter_fold,kk-000154,letter_fold,True,0.1470588235294118,{}
+kk-000154__typo,kk-000154,typo,True,0.02941176470588236,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 2, ""before"": ""ға"", ""after"": ""ағ"", ""per_source_seed"": 5466551935340132592}"
+kk-000155__kk,kk-000155,kk,False,0.0,{}
+kk-000155__ru,kk-000155,ru,True,0.75,{}
+kk-000155__code_switched,kk-000155,code_switched,True,0.5909090909090908,{}
+kk-000155__letter_fold,kk-000155,letter_fold,True,0.17391304347826086,{}
+kk-000155__typo,kk-000155,typo,True,0.04347826086956519,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 6, ""before"": ""уа"", ""after"": ""ау"", ""per_source_seed"": 14780601938195539728}"
+kk-000156__kk,kk-000156,kk,False,0.0,{}
+kk-000156__ru,kk-000156,ru,True,0.8490566037735849,{}
+kk-000156__code_switched,kk-000156,code_switched,True,0.5849056603773585,{}
+kk-000156__letter_fold,kk-000156,letter_fold,True,0.09375,{}
+kk-000156__typo,kk-000156,typo,True,0.03125,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 16, ""before"": ""ла"", ""after"": ""ал"", ""per_source_seed"": 14922867486227363886}"
+kk-000157__kk,kk-000157,kk,False,0.0,{}
+kk-000157__ru,kk-000157,ru,True,0.8260869565217391,{}
+kk-000157__code_switched,kk-000157,code_switched,True,0.23404255319148937,{}
+kk-000157__letter_fold,kk-000157,letter_fold,False,0.0,{}
+kk-000157__typo,kk-000157,typo,True,0.045454545454545414,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 4, ""before"": ""ша"", ""after"": ""аш"", ""per_source_seed"": 8711523141454554638}"
+kk-000158__kk,kk-000158,kk,False,0.0,{}
+kk-000158__ru,kk-000158,ru,True,0.7313432835820896,{}
+kk-000158__code_switched,kk-000158,code_switched,True,0.3548387096774194,{}
+kk-000158__letter_fold,kk-000158,letter_fold,True,0.13793103448275867,{}
+kk-000158__typo,kk-000158,typo,True,0.03448275862068961,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 9, ""before"": ""ен"", ""after"": ""не"", ""per_source_seed"": 12304243814169730663}"
+kk-000159__kk,kk-000159,kk,False,0.0,{}
+kk-000159__ru,kk-000159,ru,True,0.813953488372093,{}
+kk-000159__code_switched,kk-000159,code_switched,True,0.21739130434782605,{}
+kk-000159__letter_fold,kk-000159,letter_fold,True,0.21739130434782605,{}
+kk-000159__typo,kk-000159,typo,True,0.04347826086956519,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 0, ""before"": ""Пі"", ""after"": ""іП"", ""per_source_seed"": 16439105219573971893}"
+kk-000160__kk,kk-000160,kk,False,0.0,{}
+kk-000160__ru,kk-000160,ru,True,0.6818181818181819,{}
+kk-000160__code_switched,kk-000160,code_switched,True,0.23404255319148937,{}
+kk-000160__letter_fold,kk-000160,letter_fold,True,0.30434782608695654,{}
+kk-000160__typo,kk-000160,typo,True,0.04347826086956519,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 11, ""before"": ""кт"", ""after"": ""тк"", ""per_source_seed"": 15102697488849261802}"
+kk-000161__kk,kk-000161,kk,False,0.0,{}
+kk-000161__ru,kk-000161,ru,True,0.8571428571428572,{}
+kk-000161__code_switched,kk-000161,code_switched,True,0.20833333333333337,{}
+kk-000161__letter_fold,kk-000161,letter_fold,True,0.13043478260869568,{}
+kk-000161__typo,kk-000161,typo,True,0.04347826086956519,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 14, ""before"": ""ші"", ""after"": ""іш"", ""per_source_seed"": 11771030904518286038}"
+kk-000162__kk,kk-000162,kk,False,0.0,{}
+kk-000162__ru,kk-000162,ru,True,0.7619047619047619,{}
+kk-000162__code_switched,kk-000162,code_switched,True,0.2727272727272727,{}
+kk-000162__letter_fold,kk-000162,letter_fold,True,0.04347826086956519,{}
+kk-000162__typo,kk-000162,typo,True,0.04347826086956519,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 18, ""before"": ""ла"", ""after"": ""ал"", ""per_source_seed"": 13511950024747430822}"
+kk-000163__kk,kk-000163,kk,False,0.0,{}
+kk-000163__ru,kk-000163,ru,True,0.7183098591549295,{}
+kk-000163__code_switched,kk-000163,code_switched,True,0.19047619047619047,{}
+kk-000163__letter_fold,kk-000163,letter_fold,True,0.16666666666666663,{}
+kk-000163__typo,kk-000163,typo,True,0.02777777777777779,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 12, ""before"": ""мы"", ""after"": ""ым"", ""per_source_seed"": 10907634131876521139}"
+kk-000164__kk,kk-000164,kk,False,0.0,{}
+kk-000164__ru,kk-000164,ru,True,0.7846153846153846,{}
+kk-000164__code_switched,kk-000164,code_switched,True,0.1428571428571429,{}
+kk-000164__letter_fold,kk-000164,letter_fold,True,0.11764705882352944,{}
+kk-000164__typo,kk-000164,typo,True,0.02941176470588236,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 28, ""before"": ""жа"", ""after"": ""аж"", ""per_source_seed"": 16773447224151725655}"
+kk-000165__kk,kk-000165,kk,False,0.0,{}
+kk-000165__ru,kk-000165,ru,True,0.7313432835820896,{}
+kk-000165__code_switched,kk-000165,code_switched,True,0.295774647887324,{}
+kk-000165__letter_fold,kk-000165,letter_fold,True,0.05405405405405406,{}
+kk-000165__typo,kk-000165,typo,True,0.027027027027026973,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 15, ""before"": ""ай"", ""after"": ""йа"", ""per_source_seed"": 5751142862624637006}"
+kk-000166__kk,kk-000166,kk,False,0.0,{}
+kk-000166__ru,kk-000166,ru,True,0.7307692307692308,{}
+kk-000166__code_switched,kk-000166,code_switched,True,0.288135593220339,{}
+kk-000166__letter_fold,kk-000166,letter_fold,True,0.07692307692307687,{}
+kk-000166__typo,kk-000166,typo,True,0.038461538461538436,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 14, ""before"": ""йғ"", ""after"": ""ғй"", ""per_source_seed"": 6551479298235961408}"
+kk-000167__kk,kk-000167,kk,False,0.0,{}
+kk-000167__ru,kk-000167,ru,True,0.7471264367816092,{}
+kk-000167__code_switched,kk-000167,code_switched,True,0.0561797752808989,{}
+kk-000167__letter_fold,kk-000167,letter_fold,True,0.045454545454545414,{}
+kk-000167__typo,kk-000167,typo,True,0.022727272727272707,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 34, ""before"": ""ал"", ""after"": ""ла"", ""per_source_seed"": 285069351342299875}"
+kk-000168__kk,kk-000168,kk,False,0.0,{}
+kk-000168__ru,kk-000168,ru,True,0.8461538461538461,{}
+kk-000168__code_switched,kk-000168,code_switched,True,0.33333333333333337,{}
+kk-000168__letter_fold,kk-000168,letter_fold,True,0.06666666666666665,{}
+kk-000168__typo,kk-000168,typo,True,0.06666666666666665,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 4, ""before"": ""ад"", ""after"": ""да"", ""per_source_seed"": 589605191221277958}"
+kk-000169__kk,kk-000169,kk,False,0.0,{}
+kk-000169__ru,kk-000169,ru,True,0.71875,{}
+kk-000169__code_switched,kk-000169,code_switched,True,0.34375,{}
+kk-000169__letter_fold,kk-000169,letter_fold,True,0.16666666666666663,{}
+kk-000169__typo,kk-000169,typo,True,0.033333333333333326,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 14, ""before"": ""өй"", ""after"": ""йө"", ""per_source_seed"": 7172789858375346626}"
+kk-000170__kk,kk-000170,kk,False,0.0,{}
+kk-000170__ru,kk-000170,ru,True,0.92,{}
+kk-000170__code_switched,kk-000170,code_switched,True,0.28,{}
+kk-000170__letter_fold,kk-000170,letter_fold,True,0.12,{}
+kk-000170__typo,kk-000170,typo,True,0.040000000000000036,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 14, ""before"": ""қт"", ""after"": ""тқ"", ""per_source_seed"": 8577913770949853729}"
+kk-000171__kk,kk-000171,kk,False,0.0,{}
+kk-000171__ru,kk-000171,ru,True,0.7471264367816092,{}
+kk-000171__code_switched,kk-000171,code_switched,True,0.15463917525773196,{}
+kk-000171__letter_fold,kk-000171,letter_fold,True,0.125,{}
+kk-000171__typo,kk-000171,typo,True,0.02083333333333337,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 38, ""before"": ""ал"", ""after"": ""ла"", ""per_source_seed"": 10316102317950600536}"
+kk-000172__kk,kk-000172,kk,False,0.0,{}
+kk-000172__ru,kk-000172,ru,True,0.7534246575342466,{}
+kk-000172__code_switched,kk-000172,code_switched,True,0.4736842105263158,{}
+kk-000172__letter_fold,kk-000172,letter_fold,True,0.11111111111111116,{}
+kk-000172__typo,kk-000172,typo,True,0.02777777777777779,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 28, ""before"": ""ас"", ""after"": ""са"", ""per_source_seed"": 13575178503233294374}"
+kk-000173__kk,kk-000173,kk,False,0.0,{}
+kk-000173__ru,kk-000173,ru,True,0.5593220338983051,{}
+kk-000173__code_switched,kk-000173,code_switched,True,0.13043478260869568,{}
+kk-000173__letter_fold,kk-000173,letter_fold,True,0.05882352941176472,{}
+kk-000173__typo,kk-000173,typo,True,0.02941176470588236,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 27, ""before"": ""ма"", ""after"": ""ам"", ""per_source_seed"": 11046428717653812756}"
+kk-000174__kk,kk-000174,kk,False,0.0,{}
+kk-000174__ru,kk-000174,ru,True,0.9178082191780822,{}
+kk-000174__code_switched,kk-000174,code_switched,True,0.33333333333333337,{}
+kk-000174__letter_fold,kk-000174,letter_fold,True,0.29729729729729726,{}
+kk-000174__typo,kk-000174,typo,True,0.027027027027026973,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 34, ""before"": ""ші"", ""after"": ""іш"", ""per_source_seed"": 11355458221181000884}"
+kk-000175__kk,kk-000175,kk,False,0.0,{}
+kk-000175__ru,kk-000175,ru,True,0.7586206896551724,{}
+kk-000175__code_switched,kk-000175,code_switched,True,0.1333333333333333,{}
+kk-000175__letter_fold,kk-000175,letter_fold,True,0.16129032258064513,{}
+kk-000175__typo,kk-000175,typo,True,0.032258064516129004,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 26, ""before"": ""ре"", ""after"": ""ер"", ""per_source_seed"": 7929637816517147305}"
+kk-000176__kk,kk-000176,kk,False,0.0,{}
+kk-000176__ru,kk-000176,ru,True,0.6949152542372881,{}
+kk-000176__code_switched,kk-000176,code_switched,True,0.19298245614035092,{}
+kk-000176__letter_fold,kk-000176,letter_fold,True,0.1428571428571429,{}
+kk-000176__typo,kk-000176,typo,True,0.0357142857142857,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 14, ""before"": ""лы"", ""after"": ""ыл"", ""per_source_seed"": 8269272059877441674}"
+kk-000177__kk,kk-000177,kk,False,0.0,{}
+kk-000177__ru,kk-000177,ru,True,0.8222222222222222,{}
+kk-000177__code_switched,kk-000177,code_switched,True,0.2558139534883721,{}
+kk-000177__letter_fold,kk-000177,letter_fold,True,0.13636363636363635,{}
+kk-000177__typo,kk-000177,typo,True,0.045454545454545414,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 5, ""before"": ""ры"", ""after"": ""ыр"", ""per_source_seed"": 12247602063736324369}"
+kk-000178__kk,kk-000178,kk,False,0.0,{}
+kk-000178__ru,kk-000178,ru,True,0.7209302325581395,{}
+kk-000178__code_switched,kk-000178,code_switched,True,0.2195121951219512,{}
+kk-000178__letter_fold,kk-000178,letter_fold,True,0.15000000000000002,{}
+kk-000178__typo,kk-000178,typo,True,0.050000000000000044,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 2, ""before"": ""ле"", ""after"": ""ел"", ""per_source_seed"": 738862179960020777}"
+kk-000179__kk,kk-000179,kk,False,0.0,{}
+kk-000179__ru,kk-000179,ru,True,0.7692307692307692,{}
+kk-000179__code_switched,kk-000179,code_switched,True,0.16981132075471694,{}
+kk-000179__letter_fold,kk-000179,letter_fold,True,0.15384615384615385,{}
+kk-000179__typo,kk-000179,typo,True,0.038461538461538436,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 1, ""before"": ""вт"", ""after"": ""тв"", ""per_source_seed"": 16100619637400906594}"
+kk-000180__kk,kk-000180,kk,False,0.0,{}
+kk-000180__ru,kk-000180,ru,True,0.6811594202898551,{}
+kk-000180__code_switched,kk-000180,code_switched,True,0.26315789473684215,{}
+kk-000180__letter_fold,kk-000180,letter_fold,True,0.05555555555555558,{}
+kk-000180__typo,kk-000180,typo,True,0.02777777777777779,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 22, ""before"": ""ба"", ""after"": ""аб"", ""per_source_seed"": 8874196097115534090}"
+kk-000181__kk,kk-000181,kk,False,0.0,{}
+kk-000181__ru,kk-000181,ru,True,0.7971014492753623,{}
+kk-000181__code_switched,kk-000181,code_switched,True,0.4461538461538461,{}
+kk-000181__letter_fold,kk-000181,letter_fold,True,0.16129032258064513,{}
+kk-000181__typo,kk-000181,typo,True,0.032258064516129004,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 8, ""before"": ""бі"", ""after"": ""іб"", ""per_source_seed"": 16413366261909715026}"
+kk-000182__kk,kk-000182,kk,False,0.0,{}
+kk-000182__ru,kk-000182,ru,True,0.7627118644067796,{}
+kk-000182__code_switched,kk-000182,code_switched,True,0.23333333333333328,{}
+kk-000182__letter_fold,kk-000182,letter_fold,True,0.125,{}
+kk-000182__typo,kk-000182,typo,True,0.03125,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 27, ""before"": ""ле"", ""after"": ""ел"", ""per_source_seed"": 3341301743089692988}"
+kk-000183__kk,kk-000183,kk,False,0.0,{}
+kk-000183__ru,kk-000183,ru,True,0.8352941176470589,{}
+kk-000183__code_switched,kk-000183,code_switched,True,0.23456790123456794,{}
+kk-000183__letter_fold,kk-000183,letter_fold,True,0.04878048780487809,{}
+kk-000183__typo,kk-000183,typo,True,0.024390243902439046,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 2, ""before"": ""ңс"", ""after"": ""сң"", ""per_source_seed"": 10119611095917126641}"
+kk-000184__kk,kk-000184,kk,False,0.0,{}
+kk-000184__ru,kk-000184,ru,True,0.7,{}
+kk-000184__code_switched,kk-000184,code_switched,True,0.19298245614035092,{}
+kk-000184__letter_fold,kk-000184,letter_fold,True,0.06896551724137934,{}
+kk-000184__typo,kk-000184,typo,True,0.03448275862068961,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 4, ""before"": ""та"", ""after"": ""ат"", ""per_source_seed"": 2467821185006552100}"
+kk-000185__kk,kk-000185,kk,False,0.0,{}
+kk-000185__ru,kk-000185,ru,True,0.8556701030927836,{}
+kk-000185__code_switched,kk-000185,code_switched,True,0.10588235294117643,{}
+kk-000185__letter_fold,kk-000185,letter_fold,True,0.1428571428571429,{}
+kk-000185__typo,kk-000185,typo,True,0.023809523809523836,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 13, ""before"": ""де"", ""after"": ""ед"", ""per_source_seed"": 10922068633023305088}"
+kk-000186__kk,kk-000186,kk,False,0.0,{}
+kk-000186__ru,kk-000186,ru,True,0.6460176991150443,{}
+kk-000186__code_switched,kk-000186,code_switched,True,0.0980392156862745,{}
+kk-000186__letter_fold,kk-000186,letter_fold,True,0.09615384615384615,{}
+kk-000186__typo,kk-000186,typo,True,0.019230769230769273,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 24, ""before"": ""сы"", ""after"": ""ыс"", ""per_source_seed"": 18048683607801572545}"
+kk-000187__kk,kk-000187,kk,False,0.0,{}
+kk-000187__ru,kk-000187,ru,True,0.78125,{}
+kk-000187__code_switched,kk-000187,code_switched,True,0.4285714285714286,{}
+kk-000187__letter_fold,kk-000187,letter_fold,True,0.1333333333333333,{}
+kk-000187__typo,kk-000187,typo,True,0.033333333333333326,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 24, ""before"": ""із"", ""after"": ""зі"", ""per_source_seed"": 2013897232578698783}"
+kk-000188__kk,kk-000188,kk,False,0.0,{}
+kk-000188__ru,kk-000188,ru,True,0.6417910447761195,{}
+kk-000188__code_switched,kk-000188,code_switched,True,0.21621621621621623,{}
+kk-000188__letter_fold,kk-000188,letter_fold,True,0.09090909090909094,{}
+kk-000188__typo,kk-000188,typo,True,0.030303030303030276,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 12, ""before"": ""фо"", ""after"": ""оф"", ""per_source_seed"": 2747219804841280594}"
+kk-000189__kk,kk-000189,kk,False,0.0,{}
+kk-000189__ru,kk-000189,ru,True,0.62,{}
+kk-000189__code_switched,kk-000189,code_switched,True,0.12621359223300976,{}
+kk-000189__letter_fold,kk-000189,letter_fold,True,0.0980392156862745,{}
+kk-000189__typo,kk-000189,typo,True,0.019607843137254943,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 25, ""before"": ""ар"", ""after"": ""ра"", ""per_source_seed"": 11955886512049589649}"
+kk-000190__kk,kk-000190,kk,False,0.0,{}
+kk-000190__ru,kk-000190,ru,True,0.5,{}
+kk-000190__code_switched,kk-000190,code_switched,True,0.3090909090909091,{}
+kk-000190__letter_fold,kk-000190,letter_fold,True,0.06666666666666665,{}
+kk-000190__typo,kk-000190,typo,True,0.033333333333333326,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 9, ""before"": ""ка"", ""after"": ""ак"", ""per_source_seed"": 7208666538038446125}"
+kk-000191__kk,kk-000191,kk,False,0.0,{}
+kk-000191__ru,kk-000191,ru,True,0.7878787878787878,{}
+kk-000191__code_switched,kk-000191,code_switched,True,0.17647058823529416,{}
+kk-000191__letter_fold,kk-000191,letter_fold,True,0.08823529411764708,{}
+kk-000191__typo,kk-000191,typo,True,0.02941176470588236,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 19, ""before"": ""ла"", ""after"": ""ал"", ""per_source_seed"": 5859135916369321364}"
+kk-000192__kk,kk-000192,kk,False,0.0,{}
+kk-000192__ru,kk-000192,ru,True,0.8795180722891567,{}
+kk-000192__code_switched,kk-000192,code_switched,True,0.15909090909090906,{}
+kk-000192__letter_fold,kk-000192,letter_fold,True,0.11363636363636365,{}
+kk-000192__typo,kk-000192,typo,True,0.022727272727272707,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 21, ""before"": ""ке"", ""after"": ""ек"", ""per_source_seed"": 11125009397285856323}"
+kk-000193__kk,kk-000193,kk,False,0.0,{}
+kk-000193__ru,kk-000193,ru,True,0.5833333333333333,{}
+kk-000193__code_switched,kk-000193,code_switched,True,0.41333333333333333,{}
+kk-000193__letter_fold,kk-000193,letter_fold,True,0.05555555555555558,{}
+kk-000193__typo,kk-000193,typo,True,0.02777777777777779,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 24, ""before"": ""рс"", ""after"": ""ср"", ""per_source_seed"": 3006371733386880582}"
+kk-000194__kk,kk-000194,kk,False,0.0,{}
+kk-000194__ru,kk-000194,ru,True,0.6599999999999999,{}
+kk-000194__code_switched,kk-000194,code_switched,True,0.18367346938775508,{}
+kk-000194__letter_fold,kk-000194,letter_fold,True,0.05882352941176472,{}
+kk-000194__typo,kk-000194,typo,True,0.019607843137254943,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 32, ""before"": ""ға"", ""after"": ""ағ"", ""per_source_seed"": 1192133442061350353}"
+kk-000195__kk,kk-000195,kk,False,0.0,{}
+kk-000195__ru,kk-000195,ru,True,0.736842105263158,{}
+kk-000195__code_switched,kk-000195,code_switched,True,0.3846153846153846,{}
+kk-000195__letter_fold,kk-000195,letter_fold,True,0.09523809523809523,{}
+kk-000195__typo,kk-000195,typo,True,0.04761904761904767,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 9, ""before"": ""ға"", ""after"": ""ағ"", ""per_source_seed"": 6854348533801569210}"
+kk-000196__kk,kk-000196,kk,False,0.0,{}
+kk-000196__ru,kk-000196,ru,True,0.8518518518518519,{}
+kk-000196__code_switched,kk-000196,code_switched,True,0.4025974025974026,{}
+kk-000196__letter_fold,kk-000196,letter_fold,True,0.10256410256410253,{}
+kk-000196__typo,kk-000196,typo,True,0.02564102564102566,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 36, ""before"": ""лі"", ""after"": ""іл"", ""per_source_seed"": 828825512272247190}"
+kk-000197__kk,kk-000197,kk,False,0.0,{}
+kk-000197__ru,kk-000197,ru,True,0.6455696202531646,{}
+kk-000197__code_switched,kk-000197,code_switched,True,0.1282051282051282,{}
+kk-000197__letter_fold,kk-000197,letter_fold,True,0.125,{}
+kk-000197__typo,kk-000197,typo,True,0.025000000000000022,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 30, ""before"": ""ти"", ""after"": ""ит"", ""per_source_seed"": 16828208393648200936}"
+kk-000198__kk,kk-000198,kk,False,0.0,{}
+kk-000198__ru,kk-000198,ru,True,0.7619047619047619,{}
+kk-000198__code_switched,kk-000198,code_switched,True,0.19047619047619047,{}
+kk-000198__letter_fold,kk-000198,letter_fold,True,0.1428571428571429,{}
+kk-000198__typo,kk-000198,typo,True,0.04761904761904767,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 15, ""before"": ""ан"", ""after"": ""на"", ""per_source_seed"": 9206856080842064294}"
+kk-000199__kk,kk-000199,kk,False,0.0,{}
+kk-000199__ru,kk-000199,ru,True,0.6923076923076923,{}
+kk-000199__code_switched,kk-000199,code_switched,True,0.21739130434782605,{}
+kk-000199__letter_fold,kk-000199,letter_fold,True,0.0714285714285714,{}
+kk-000199__typo,kk-000199,typo,True,0.023809523809523836,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 33, ""before"": ""ал"", ""after"": ""ла"", ""per_source_seed"": 7515839386200616578}"
+kk-000200__kk,kk-000200,kk,False,0.0,{}
+kk-000200__ru,kk-000200,ru,True,0.8545454545454545,{}
+kk-000200__code_switched,kk-000200,code_switched,True,0.15254237288135597,{}
+kk-000200__letter_fold,kk-000200,letter_fold,True,0.10344827586206895,{}
+kk-000200__typo,kk-000200,typo,True,0.03448275862068961,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 2, ""before"": ""си"", ""after"": ""ис"", ""per_source_seed"": 15334626826064498691}"
+kk-000201__kk,kk-000201,kk,False,0.0,{}
+kk-000201__ru,kk-000201,ru,True,0.8064516129032258,{}
+kk-000201__code_switched,kk-000201,code_switched,True,0.24390243902439024,{}
+kk-000201__letter_fold,kk-000201,letter_fold,True,0.1777777777777778,{}
+kk-000201__typo,kk-000201,typo,True,0.022222222222222254,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 42, ""before"": ""ді"", ""after"": ""ід"", ""per_source_seed"": 9268541358373643992}"
+kk-000202__kk,kk-000202,kk,False,0.0,{}
+kk-000202__ru,kk-000202,ru,True,0.7222222222222222,{}
+kk-000202__code_switched,kk-000202,code_switched,True,0.23684210526315785,{}
+kk-000202__letter_fold,kk-000202,letter_fold,True,0.052631578947368474,{}
+kk-000202__typo,kk-000202,typo,True,0.02631578947368418,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 10, ""before"": ""лғ"", ""after"": ""ғл"", ""per_source_seed"": 3216127288792554811}"
+kk-000203__kk,kk-000203,kk,False,0.0,{}
+kk-000203__ru,kk-000203,ru,True,0.6842105263157895,{}
+kk-000203__code_switched,kk-000203,code_switched,True,0.08108108108108103,{}
+kk-000203__letter_fold,kk-000203,letter_fold,True,0.125,{}
+kk-000203__typo,kk-000203,typo,True,0.017857142857142905,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 0, ""before"": ""Ма"", ""after"": ""аМ"", ""per_source_seed"": 4716298662265172102}"
+kk-000204__kk,kk-000204,kk,False,0.0,{}
+kk-000204__ru,kk-000204,ru,True,0.7411764705882353,{}
+kk-000204__code_switched,kk-000204,code_switched,True,0.21518987341772156,{}
+kk-000204__letter_fold,kk-000204,letter_fold,True,0.125,{}
+kk-000204__typo,kk-000204,typo,True,0.025000000000000022,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 8, ""before"": ""ір"", ""after"": ""рі"", ""per_source_seed"": 12787312947780259961}"
+kk-000205__kk,kk-000205,kk,False,0.0,{}
+kk-000205__ru,kk-000205,ru,True,0.8297872340425532,{}
+kk-000205__code_switched,kk-000205,code_switched,True,0.2692307692307693,{}
+kk-000205__letter_fold,kk-000205,letter_fold,True,0.2592592592592593,{}
+kk-000205__typo,kk-000205,typo,True,0.03703703703703709,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 4, ""before"": ""яс"", ""after"": ""ся"", ""per_source_seed"": 8237870912445657360}"
+kk-000206__kk,kk-000206,kk,False,0.0,{}
+kk-000206__ru,kk-000206,ru,True,0.7894736842105263,{}
+kk-000206__code_switched,kk-000206,code_switched,True,0.3015873015873016,{}
+kk-000206__letter_fold,kk-000206,letter_fold,True,0.09999999999999998,{}
+kk-000206__typo,kk-000206,typo,True,0.033333333333333326,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 2, ""before"": ""сы"", ""after"": ""ыс"", ""per_source_seed"": 9133826721564597389}"
+kk-000207__kk,kk-000207,kk,False,0.0,{}
+kk-000207__ru,kk-000207,ru,True,0.775,{}
+kk-000207__code_switched,kk-000207,code_switched,True,0.2093023255813954,{}
+kk-000207__letter_fold,kk-000207,letter_fold,True,0.1282051282051282,{}
+kk-000207__typo,kk-000207,typo,True,0.02564102564102566,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 27, ""before"": ""уғ"", ""after"": ""ғу"", ""per_source_seed"": 10438240768381689083}"
+kk-000208__kk,kk-000208,kk,False,0.0,{}
+kk-000208__ru,kk-000208,ru,True,0.7843137254901961,{}
+kk-000208__code_switched,kk-000208,code_switched,True,0.09278350515463918,{}
+kk-000208__letter_fold,kk-000208,letter_fold,True,0.08163265306122447,{}
+kk-000208__typo,kk-000208,typo,True,0.020408163265306145,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 22, ""before"": ""от"", ""after"": ""то"", ""per_source_seed"": 14612232106415020483}"
+kk-000209__kk,kk-000209,kk,False,0.0,{}
+kk-000209__ru,kk-000209,ru,True,0.7322834645669292,{}
+kk-000209__code_switched,kk-000209,code_switched,True,0.24590163934426235,{}
+kk-000209__letter_fold,kk-000209,letter_fold,True,0.1333333333333333,{}
+kk-000209__typo,kk-000209,typo,True,0.01666666666666672,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 12, ""before"": ""ын"", ""after"": ""ны"", ""per_source_seed"": 6654289213877613372}"
+kk-000210__kk,kk-000210,kk,False,0.0,{}
+kk-000210__ru,kk-000210,ru,True,0.6774193548387097,{}
+kk-000210__code_switched,kk-000210,code_switched,True,0.32258064516129037,{}
+kk-000210__letter_fold,kk-000210,letter_fold,True,0.15625,{}
+kk-000210__typo,kk-000210,typo,True,0.03125,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 18, ""before"": ""рт"", ""after"": ""тр"", ""per_source_seed"": 6389869066967377098}"
+kk-000211__kk,kk-000211,kk,False,0.0,{}
+kk-000211__ru,kk-000211,ru,True,0.576271186440678,{}
+kk-000211__code_switched,kk-000211,code_switched,True,0.08771929824561409,{}
+kk-000211__letter_fold,kk-000211,letter_fold,True,0.0892857142857143,{}
+kk-000211__typo,kk-000211,typo,True,0.017857142857142905,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 40, ""before"": ""ми"", ""after"": ""им"", ""per_source_seed"": 3158333039417981309}"
+kk-000212__kk,kk-000212,kk,False,0.0,{}
+kk-000212__ru,kk-000212,ru,True,0.8095238095238095,{}
+kk-000212__code_switched,kk-000212,code_switched,True,0.17307692307692313,{}
+kk-000212__letter_fold,kk-000212,letter_fold,True,0.06000000000000005,{}
+kk-000212__typo,kk-000212,typo,True,0.020000000000000018,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 44, ""before"": ""ам"", ""after"": ""ма"", ""per_source_seed"": 7698300409747635849}"
+kk-000213__kk,kk-000213,kk,False,0.0,{}
+kk-000213__ru,kk-000213,ru,True,0.7142857142857143,{}
+kk-000213__code_switched,kk-000213,code_switched,True,0.18309859154929575,{}
+kk-000213__letter_fold,kk-000213,letter_fold,True,0.11428571428571432,{}
+kk-000213__typo,kk-000213,typo,True,0.02857142857142858,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 8, ""before"": ""ға"", ""after"": ""ағ"", ""per_source_seed"": 1558752462939754014}"
+kk-000214__kk,kk-000214,kk,False,0.0,{}
+kk-000214__ru,kk-000214,ru,True,0.6521739130434783,{}
+kk-000214__code_switched,kk-000214,code_switched,True,0.2564102564102564,{}
+kk-000214__letter_fold,kk-000214,letter_fold,True,0.17500000000000004,{}
+kk-000214__typo,kk-000214,typo,True,0.025000000000000022,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 3, ""before"": ""іп"", ""after"": ""пі"", ""per_source_seed"": 12353743255830346045}"
+kk-000215__kk,kk-000215,kk,False,0.0,{}
+kk-000215__ru,kk-000215,ru,True,0.7024793388429752,{}
+kk-000215__code_switched,kk-000215,code_switched,True,0.11627906976744184,{}
+kk-000215__letter_fold,kk-000215,letter_fold,True,0.015873015873015928,{}
+kk-000215__typo,kk-000215,typo,True,0.015873015873015928,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 47, ""before"": ""рл"", ""after"": ""лр"", ""per_source_seed"": 2279806078242186566}"
+kk-000216__kk,kk-000216,kk,False,0.0,{}
+kk-000216__ru,kk-000216,ru,True,0.6065573770491803,{}
+kk-000216__code_switched,kk-000216,code_switched,True,0.11864406779661019,{}
+kk-000216__letter_fold,kk-000216,letter_fold,True,0.03448275862068961,{}
+kk-000216__typo,kk-000216,typo,True,0.03448275862068961,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 2, ""before"": ""ла"", ""after"": ""ал"", ""per_source_seed"": 84679288931329175}"
+kk-000217__kk,kk-000217,kk,False,0.0,{}
+kk-000217__ru,kk-000217,ru,True,0.6097560975609756,{}
+kk-000217__code_switched,kk-000217,code_switched,True,0.10526315789473684,{}
+kk-000217__letter_fold,kk-000217,letter_fold,True,0.1071428571428571,{}
+kk-000217__typo,kk-000217,typo,True,0.017857142857142905,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 28, ""before"": ""ын"", ""after"": ""ны"", ""per_source_seed"": 4661356980788873146}"
+kk-000218__kk,kk-000218,kk,False,0.0,{}
+kk-000218__ru,kk-000218,ru,True,0.64,{}
+kk-000218__code_switched,kk-000218,code_switched,True,0.13684210526315788,{}
+kk-000218__letter_fold,kk-000218,letter_fold,True,0.0625,{}
+kk-000218__typo,kk-000218,typo,True,0.02083333333333337,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 38, ""before"": ""ке"", ""after"": ""ек"", ""per_source_seed"": 3049722179668503672}"
+kk-000219__kk,kk-000219,kk,False,0.0,{}
+kk-000219__ru,kk-000219,ru,True,0.7757009345794392,{}
+kk-000219__code_switched,kk-000219,code_switched,True,0.14049586776859502,{}
+kk-000219__letter_fold,kk-000219,letter_fold,True,0.13559322033898302,{}
+kk-000219__typo,kk-000219,typo,True,0.016949152542372836,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 27, ""before"": ""ол"", ""after"": ""ло"", ""per_source_seed"": 5491836536687543657}"
+kk-000220__kk,kk-000220,kk,False,0.0,{}
+kk-000220__ru,kk-000220,ru,True,0.5510204081632653,{}
+kk-000220__code_switched,kk-000220,code_switched,True,0.1132075471698113,{}
+kk-000220__letter_fold,kk-000220,letter_fold,True,0.11538461538461542,{}
+kk-000220__typo,kk-000220,typo,True,0.019230769230769273,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 10, ""before"": ""те"", ""after"": ""ет"", ""per_source_seed"": 12416165826136974728}"
+kk-000221__kk,kk-000221,kk,False,0.0,{}
+kk-000221__ru,kk-000221,ru,True,0.7428571428571429,{}
+kk-000221__code_switched,kk-000221,code_switched,True,0.24637681159420288,{}
+kk-000221__letter_fold,kk-000221,letter_fold,True,0.10526315789473684,{}
+kk-000221__typo,kk-000221,typo,True,0.02631578947368418,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 2, ""before"": ""по"", ""after"": ""оп"", ""per_source_seed"": 279586842819208811}"
+kk-000222__kk,kk-000222,kk,False,0.0,{}
+kk-000222__ru,kk-000222,ru,True,0.6438356164383562,{}
+kk-000222__code_switched,kk-000222,code_switched,True,0.2676056338028169,{}
+kk-000222__letter_fold,kk-000222,letter_fold,True,0.05882352941176472,{}
+kk-000222__typo,kk-000222,typo,True,0.02941176470588236,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 27, ""before"": ""ол"", ""after"": ""ло"", ""per_source_seed"": 11586253511722558688}"
+kk-000223__kk,kk-000223,kk,False,0.0,{}
+kk-000223__ru,kk-000223,ru,True,0.7117117117117118,{}
+kk-000223__code_switched,kk-000223,code_switched,True,0.1964285714285714,{}
+kk-000223__letter_fold,kk-000223,letter_fold,True,0.10344827586206895,{}
+kk-000223__typo,kk-000223,typo,True,0.017241379310344862,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 43, ""before"": ""ел"", ""after"": ""ле"", ""per_source_seed"": 11708790921670678418}"
+kk-000224__kk,kk-000224,kk,False,0.0,{}
+kk-000224__ru,kk-000224,ru,True,0.6952380952380952,{}
+kk-000224__code_switched,kk-000224,code_switched,True,0.13207547169811318,{}
+kk-000224__letter_fold,kk-000224,letter_fold,True,0.11111111111111116,{}
+kk-000224__typo,kk-000224,typo,True,0.01851851851851849,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 44, ""before"": ""мг"", ""after"": ""гм"", ""per_source_seed"": 10827365080586990336}"
+kk-000225__kk,kk-000225,kk,False,0.0,{}
+kk-000225__ru,kk-000225,ru,True,0.7647058823529411,{}
+kk-000225__code_switched,kk-000225,code_switched,True,0.1428571428571429,{}
+kk-000225__letter_fold,kk-000225,letter_fold,True,0.125,{}
+kk-000225__typo,kk-000225,typo,True,0.02083333333333337,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 42, ""before"": ""ек"", ""after"": ""ке"", ""per_source_seed"": 4497234599791638262}"
+kk-000226__kk,kk-000226,kk,False,0.0,{}
+kk-000226__ru,kk-000226,ru,True,0.7411764705882353,{}
+kk-000226__code_switched,kk-000226,code_switched,True,0.30666666666666664,{}
+kk-000226__letter_fold,kk-000226,letter_fold,True,0.0625,{}
+kk-000226__typo,kk-000226,typo,True,0.03125,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 8, ""before"": ""уд"", ""after"": ""ду"", ""per_source_seed"": 9468085239766158346}"
+kk-000227__kk,kk-000227,kk,False,0.0,{}
+kk-000227__ru,kk-000227,ru,True,0.794392523364486,{}
+kk-000227__code_switched,kk-000227,code_switched,True,0.08910891089108908,{}
+kk-000227__letter_fold,kk-000227,letter_fold,True,0.12,{}
+kk-000227__typo,kk-000227,typo,True,0.020000000000000018,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 39, ""before"": ""ге"", ""after"": ""ег"", ""per_source_seed"": 11272711924999850516}"
+kk-000228__kk,kk-000228,kk,False,0.0,{}
+kk-000228__ru,kk-000228,ru,True,0.8,{}
+kk-000228__code_switched,kk-000228,code_switched,True,0.07547169811320753,{}
+kk-000228__letter_fold,kk-000228,letter_fold,True,0.15094339622641506,{}
+kk-000228__typo,kk-000228,typo,True,0.018867924528301883,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 13, ""before"": ""ие"", ""after"": ""еи"", ""per_source_seed"": 8211802803398905193}"
+kk-000229__kk,kk-000229,kk,False,0.0,{}
+kk-000229__ru,kk-000229,ru,True,0.8762886597938144,{}
+kk-000229__code_switched,kk-000229,code_switched,True,0.32608695652173914,{}
+kk-000229__letter_fold,kk-000229,letter_fold,True,0.0980392156862745,{}
+kk-000229__typo,kk-000229,typo,True,0.019607843137254943,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 9, ""before"": ""ер"", ""after"": ""ре"", ""per_source_seed"": 17388428999903547379}"
+kk-000230__kk,kk-000230,kk,False,0.0,{}
+kk-000230__ru,kk-000230,ru,True,0.7283950617283951,{}
+kk-000230__code_switched,kk-000230,code_switched,True,0.2098765432098766,{}
+kk-000230__letter_fold,kk-000230,letter_fold,True,0.125,{}
+kk-000230__typo,kk-000230,typo,True,0.025000000000000022,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 32, ""before"": ""мк"", ""after"": ""км"", ""per_source_seed"": 6762306379503896827}"
+kk-000231__kk,kk-000231,kk,False,0.0,{}
+kk-000231__ru,kk-000231,ru,True,0.7590361445783133,{}
+kk-000231__code_switched,kk-000231,code_switched,True,0.30952380952380953,{}
+kk-000231__letter_fold,kk-000231,letter_fold,True,0.050000000000000044,{}
+kk-000231__typo,kk-000231,typo,True,0.025000000000000022,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 20, ""before"": ""сы"", ""after"": ""ыс"", ""per_source_seed"": 12143698389060920435}"
+kk-000232__kk,kk-000232,kk,False,0.0,{}
+kk-000232__ru,kk-000232,ru,True,0.8285714285714285,{}
+kk-000232__code_switched,kk-000232,code_switched,True,0.25,{}
+kk-000232__letter_fold,kk-000232,letter_fold,True,0.10344827586206895,{}
+kk-000232__typo,kk-000232,typo,True,0.017241379310344862,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 19, ""before"": ""ең"", ""after"": ""ңе"", ""per_source_seed"": 10205446003214540116}"
+kk-000233__kk,kk-000233,kk,False,0.0,{}
+kk-000233__ru,kk-000233,ru,True,0.864406779661017,{}
+kk-000233__code_switched,kk-000233,code_switched,True,0.12068965517241381,{}
+kk-000233__letter_fold,kk-000233,letter_fold,True,0.08620689655172409,{}
+kk-000233__typo,kk-000233,typo,True,0.017241379310344862,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 37, ""before"": ""па"", ""after"": ""ап"", ""per_source_seed"": 17133249604227045211}"
+kk-000234__kk,kk-000234,kk,False,0.0,{}
+kk-000234__ru,kk-000234,ru,True,0.8901098901098901,{}
+kk-000234__code_switched,kk-000234,code_switched,True,0.14583333333333337,{}
+kk-000234__letter_fold,kk-000234,letter_fold,True,0.14583333333333337,{}
+kk-000234__typo,kk-000234,typo,True,0.02083333333333337,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 10, ""before"": ""йғ"", ""after"": ""ғй"", ""per_source_seed"": 8403104930387182605}"
+kk-000235__kk,kk-000235,kk,False,0.0,{}
+kk-000235__ru,kk-000235,ru,True,0.7064220183486238,{}
+kk-000235__code_switched,kk-000235,code_switched,True,0.13761467889908252,{}
+kk-000235__letter_fold,kk-000235,letter_fold,True,0.05555555555555558,{}
+kk-000235__typo,kk-000235,typo,True,0.01851851851851849,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 16, ""before"": ""ік"", ""after"": ""кі"", ""per_source_seed"": 9749558801323594867}"
+kk-000236__kk,kk-000236,kk,False,0.0,{}
+kk-000236__ru,kk-000236,ru,True,0.8591549295774648,{}
+kk-000236__code_switched,kk-000236,code_switched,True,0.31343283582089554,{}
+kk-000236__letter_fold,kk-000236,letter_fold,True,0.125,{}
+kk-000236__typo,kk-000236,typo,True,0.03125,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 1, ""before"": ""үн"", ""after"": ""нү"", ""per_source_seed"": 15340058841723285872}"
+kk-000237__kk,kk-000237,kk,False,0.0,{}
+kk-000237__ru,kk-000237,ru,True,0.782608695652174,{}
+kk-000237__code_switched,kk-000237,code_switched,True,0.16666666666666663,{}
+kk-000237__letter_fold,kk-000237,letter_fold,True,0.09523809523809523,{}
+kk-000237__typo,kk-000237,typo,True,0.023809523809523836,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 12, ""before"": ""ар"", ""after"": ""ра"", ""per_source_seed"": 1823940936172550575}"
+kk-000238__kk,kk-000238,kk,False,0.0,{}
+kk-000238__ru,kk-000238,ru,True,0.7096774193548387,{}
+kk-000238__code_switched,kk-000238,code_switched,True,0.04132231404958675,{}
+kk-000238__letter_fold,kk-000238,letter_fold,True,0.09999999999999998,{}
+kk-000238__typo,kk-000238,typo,True,0.01666666666666672,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 28, ""before"": ""тө"", ""after"": ""өт"", ""per_source_seed"": 9145371172240459128}"
+kk-000239__kk,kk-000239,kk,False,0.0,{}
+kk-000239__ru,kk-000239,ru,True,0.6692913385826771,{}
+kk-000239__code_switched,kk-000239,code_switched,True,0.1900826446280992,{}
+kk-000239__letter_fold,kk-000239,letter_fold,True,0.08333333333333337,{}
+kk-000239__typo,kk-000239,typo,True,0.01666666666666672,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 44, ""before"": ""рн"", ""after"": ""нр"", ""per_source_seed"": 7167456032045068894}"
+kk-000240__kk,kk-000240,kk,False,0.0,{}
+kk-000240__ru,kk-000240,ru,True,0.8028169014084507,{}
+kk-000240__code_switched,kk-000240,code_switched,True,0.11111111111111116,{}
+kk-000240__letter_fold,kk-000240,letter_fold,True,0.15000000000000002,{}
+kk-000240__typo,kk-000240,typo,True,0.025000000000000022,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 16, ""before"": ""ле"", ""after"": ""ел"", ""per_source_seed"": 6043476210676331752}"
+kk-000241__kk,kk-000241,kk,False,0.0,{}
+kk-000241__ru,kk-000241,ru,True,0.7254901960784313,{}
+kk-000241__code_switched,kk-000241,code_switched,True,0.1724137931034483,{}
+kk-000241__letter_fold,kk-000241,letter_fold,True,0.10909090909090913,{}
+kk-000241__typo,kk-000241,typo,True,0.018181818181818188,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 43, ""before"": ""ау"", ""after"": ""уа"", ""per_source_seed"": 6283962984726800088}"
+kk-000242__kk,kk-000242,kk,False,0.0,{}
+kk-000242__ru,kk-000242,ru,True,0.6974789915966386,{}
+kk-000242__code_switched,kk-000242,code_switched,True,0.26,{}
+kk-000242__letter_fold,kk-000242,letter_fold,True,0.061224489795918324,{}
+kk-000242__typo,kk-000242,typo,True,0.020408163265306145,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 26, ""before"": ""ал"", ""after"": ""ла"", ""per_source_seed"": 9981549443423101022}"
+kk-000243__kk,kk-000243,kk,False,0.0,{}
+kk-000243__ru,kk-000243,ru,True,0.6623376623376623,{}
+kk-000243__code_switched,kk-000243,code_switched,True,0.17808219178082196,{}
+kk-000243__letter_fold,kk-000243,letter_fold,True,0.08333333333333337,{}
+kk-000243__typo,kk-000243,typo,True,0.02777777777777779,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 23, ""before"": ""ал"", ""after"": ""ла"", ""per_source_seed"": 9876867696832967149}"
+kk-000244__kk,kk-000244,kk,False,0.0,{}
+kk-000244__ru,kk-000244,ru,True,0.8319327731092436,{}
+kk-000244__code_switched,kk-000244,code_switched,True,0.14018691588785048,{}
+kk-000244__letter_fold,kk-000244,letter_fold,True,0.07692307692307687,{}
+kk-000244__typo,kk-000244,typo,True,0.019230769230769273,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 41, ""before"": ""ау"", ""after"": ""уа"", ""per_source_seed"": 16230914199658769696}"
+kk-000245__kk,kk-000245,kk,False,0.0,{}
+kk-000245__ru,kk-000245,ru,True,0.7361111111111112,{}
+kk-000245__code_switched,kk-000245,code_switched,True,0.12592592592592589,{}
+kk-000245__letter_fold,kk-000245,letter_fold,True,0.11764705882352944,{}
+kk-000245__typo,kk-000245,typo,True,0.014705882352941124,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 42, ""before"": ""ко"", ""after"": ""ок"", ""per_source_seed"": 7979478704938212774}"
+kk-000246__kk,kk-000246,kk,False,0.0,{}
+kk-000246__ru,kk-000246,ru,True,0.835820895522388,{}
+kk-000246__code_switched,kk-000246,code_switched,True,0.17460317460317465,{}
+kk-000246__letter_fold,kk-000246,letter_fold,True,0.1333333333333333,{}
+kk-000246__typo,kk-000246,typo,True,0.01666666666666672,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 0, ""before"": ""Қо"", ""after"": ""оҚ"", ""per_source_seed"": 1472475185299952549}"
+kk-000247__kk,kk-000247,kk,False,0.0,{}
+kk-000247__ru,kk-000247,ru,True,0.5223880597014925,{}
+kk-000247__code_switched,kk-000247,code_switched,True,0.2786885245901639,{}
+kk-000247__letter_fold,kk-000247,letter_fold,True,0.030303030303030276,{}
+kk-000247__typo,kk-000247,typo,True,0.030303030303030276,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 27, ""before"": ""ба"", ""after"": ""аб"", ""per_source_seed"": 2710402714714546796}"
+kk-000248__kk,kk-000248,kk,False,0.0,{}
+kk-000248__ru,kk-000248,ru,True,0.5319148936170213,{}
+kk-000248__code_switched,kk-000248,code_switched,True,0.19354838709677424,{}
+kk-000248__letter_fold,kk-000248,letter_fold,True,0.07999999999999996,{}
+kk-000248__typo,kk-000248,typo,True,0.040000000000000036,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 19, ""before"": ""із"", ""after"": ""зі"", ""per_source_seed"": 3427799824145505575}"
+kk-000249__kk,kk-000249,kk,False,0.0,{}
+kk-000249__ru,kk-000249,ru,True,0.5135135135135135,{}
+kk-000249__code_switched,kk-000249,code_switched,True,0.25,{}
+kk-000249__letter_fold,kk-000249,letter_fold,False,0.0,{}
+kk-000249__typo,kk-000249,typo,True,0.05555555555555558,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 1, ""before"": ""ар"", ""after"": ""ра"", ""per_source_seed"": 12881689247479242036}"
+kk-000250__kk,kk-000250,kk,False,0.0,{}
+kk-000250__ru,kk-000250,ru,True,0.7142857142857143,{}
+kk-000250__code_switched,kk-000250,code_switched,True,0.19354838709677424,{}
+kk-000250__letter_fold,kk-000250,letter_fold,True,0.09677419354838712,{}
+kk-000250__typo,kk-000250,typo,True,0.032258064516129004,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 8, ""before"": ""ры"", ""after"": ""ыр"", ""per_source_seed"": 5588253608226822424}"
+kk-000251__kk,kk-000251,kk,False,0.0,{}
+kk-000251__ru,kk-000251,ru,True,0.6666666666666667,{}
+kk-000251__code_switched,kk-000251,code_switched,True,0.12195121951219512,{}
+kk-000251__letter_fold,kk-000251,letter_fold,False,0.0,{}
+kk-000251__typo,kk-000251,typo,True,0.050000000000000044,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 0, ""before"": ""Эс"", ""after"": ""сЭ"", ""per_source_seed"": 2352277601326083456}"
+kk-000252__kk,kk-000252,kk,False,0.0,{}
+kk-000252__ru,kk-000252,ru,True,0.641025641025641,{}
+kk-000252__code_switched,kk-000252,code_switched,True,0.14516129032258063,{}
+kk-000252__letter_fold,kk-000252,letter_fold,True,0.2295081967213115,{}
+kk-000252__typo,kk-000252,typo,True,0.016393442622950838,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 30, ""before"": ""кс"", ""after"": ""ск"", ""per_source_seed"": 1630223439202917053}"
+kk-000253__kk,kk-000253,kk,False,0.0,{}
+kk-000253__ru,kk-000253,ru,True,0.8292682926829268,{}
+kk-000253__code_switched,kk-000253,code_switched,True,0.23809523809523814,{}
+kk-000253__letter_fold,kk-000253,letter_fold,True,0.12195121951219512,{}
+kk-000253__typo,kk-000253,typo,True,0.024390243902439046,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 15, ""before"": ""қы"", ""after"": ""ық"", ""per_source_seed"": 413109759726200160}"
+kk-000254__kk,kk-000254,kk,False,0.0,{}
+kk-000254__ru,kk-000254,ru,True,0.7142857142857143,{}
+kk-000254__code_switched,kk-000254,code_switched,True,0.12380952380952381,{}
+kk-000254__letter_fold,kk-000254,letter_fold,True,0.07547169811320753,{}
+kk-000254__typo,kk-000254,typo,True,0.018867924528301883,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 21, ""before"": ""ют"", ""after"": ""тю"", ""per_source_seed"": 8524237881012538212}"
+kk-000255__kk,kk-000255,kk,False,0.0,{}
+kk-000255__ru,kk-000255,ru,True,0.7017543859649122,{}
+kk-000255__code_switched,kk-000255,code_switched,True,0.13043478260869568,{}
+kk-000255__letter_fold,kk-000255,letter_fold,True,0.051724137931034475,{}
+kk-000255__typo,kk-000255,typo,True,0.017241379310344862,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 2, ""before"": ""те"", ""after"": ""ет"", ""per_source_seed"": 12271120161214080843}"
+kk-000256__kk,kk-000256,kk,False,0.0,{}
+kk-000256__ru,kk-000256,ru,True,0.813953488372093,{}
+kk-000256__code_switched,kk-000256,code_switched,True,0.38095238095238093,{}
+kk-000256__letter_fold,kk-000256,letter_fold,True,0.16666666666666663,{}
+kk-000256__typo,kk-000256,typo,True,0.023809523809523836,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 36, ""before"": ""ке"", ""after"": ""ек"", ""per_source_seed"": 18181747037577793376}"
+kk-000257__kk,kk-000257,kk,False,0.0,{}
+kk-000257__ru,kk-000257,ru,True,0.7684210526315789,{}
+kk-000257__code_switched,kk-000257,code_switched,True,0.3414634146341463,{}
+kk-000257__letter_fold,kk-000257,letter_fold,True,0.052631578947368474,{}
+kk-000257__typo,kk-000257,typo,True,0.02631578947368418,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 4, ""before"": ""ап"", ""after"": ""па"", ""per_source_seed"": 13534428214585011118}"
+kk-000258__kk,kk-000258,kk,False,0.0,{}
+kk-000258__ru,kk-000258,ru,True,0.8095238095238095,{}
+kk-000258__code_switched,kk-000258,code_switched,True,0.34693877551020413,{}
+kk-000258__letter_fold,kk-000258,letter_fold,True,0.1568627450980392,{}
+kk-000258__typo,kk-000258,typo,True,0.019607843137254943,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 24, ""before"": ""өл"", ""after"": ""лө"", ""per_source_seed"": 13958870180471888995}"
+kk-000259__kk,kk-000259,kk,False,0.0,{}
+kk-000259__ru,kk-000259,ru,True,0.8415841584158416,{}
+kk-000259__code_switched,kk-000259,code_switched,True,0.1923076923076923,{}
+kk-000259__letter_fold,kk-000259,letter_fold,True,0.0892857142857143,{}
+kk-000259__typo,kk-000259,typo,True,0.017857142857142905,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 4, ""before"": ""ек"", ""after"": ""ке"", ""per_source_seed"": 16997631213252982513}"
+kk-000260__kk,kk-000260,kk,False,0.0,{}
+kk-000260__ru,kk-000260,ru,True,0.8867924528301887,{}
+kk-000260__code_switched,kk-000260,code_switched,True,0.1515151515151515,{}
+kk-000260__letter_fold,kk-000260,letter_fold,True,0.14893617021276595,{}
+kk-000260__typo,kk-000260,typo,True,0.021276595744680882,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 31, ""before"": ""ыр"", ""after"": ""ры"", ""per_source_seed"": 7957849111030461220}"
+kk-000261__kk,kk-000261,kk,False,0.0,{}
+kk-000261__ru,kk-000261,ru,True,0.7058823529411764,{}
+kk-000261__code_switched,kk-000261,code_switched,True,0.2702702702702703,{}
+kk-000261__letter_fold,kk-000261,letter_fold,True,0.20588235294117652,{}
+kk-000261__typo,kk-000261,typo,True,0.02941176470588236,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 7, ""before"": ""ағ"", ""after"": ""ға"", ""per_source_seed"": 8638188721542425975}"
+kk-000262__kk,kk-000262,kk,False,0.0,{}
+kk-000262__ru,kk-000262,ru,True,0.6307692307692307,{}
+kk-000262__code_switched,kk-000262,code_switched,True,0.17647058823529416,{}
+kk-000262__letter_fold,kk-000262,letter_fold,True,0.06060606060606055,{}
+kk-000262__typo,kk-000262,typo,True,0.030303030303030276,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 11, ""before"": ""ық"", ""after"": ""қы"", ""per_source_seed"": 15798590732052255936}"
+kk-000263__kk,kk-000263,kk,False,0.0,{}
+kk-000263__ru,kk-000263,ru,True,0.8315789473684211,{}
+kk-000263__code_switched,kk-000263,code_switched,True,0.09677419354838712,{}
+kk-000263__letter_fold,kk-000263,letter_fold,True,0.08510638297872342,{}
+kk-000263__typo,kk-000263,typo,True,0.021276595744680882,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 5, ""before"": ""ти"", ""after"": ""ит"", ""per_source_seed"": 6371188437682068236}"
+kk-000264__kk,kk-000264,kk,False,0.0,{}
+kk-000264__ru,kk-000264,ru,True,0.6037735849056604,{}
+kk-000264__code_switched,kk-000264,code_switched,True,0.06930693069306926,{}
+kk-000264__letter_fold,kk-000264,letter_fold,True,0.0625,{}
+kk-000264__typo,kk-000264,typo,True,0.02083333333333337,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 19, ""before"": ""ші"", ""after"": ""іш"", ""per_source_seed"": 14866687889244151958}"
+kk-000265__kk,kk-000265,kk,False,0.0,{}
+kk-000265__ru,kk-000265,ru,True,0.7821782178217822,{}
+kk-000265__code_switched,kk-000265,code_switched,True,0.13207547169811318,{}
+kk-000265__letter_fold,kk-000265,letter_fold,True,0.13207547169811318,{}
+kk-000265__typo,kk-000265,typo,True,0.018867924528301883,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 26, ""before"": ""ім"", ""after"": ""мі"", ""per_source_seed"": 12854237866688144700}"
+kk-000266__kk,kk-000266,kk,False,0.0,{}
+kk-000266__ru,kk-000266,ru,True,0.7525773195876289,{}
+kk-000266__code_switched,kk-000266,code_switched,True,0.125,{}
+kk-000266__letter_fold,kk-000266,letter_fold,True,0.08510638297872342,{}
+kk-000266__typo,kk-000266,typo,True,0.021276595744680882,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 40, ""before"": ""ал"", ""after"": ""ла"", ""per_source_seed"": 3875577511534954065}"
+kk-000267__kk,kk-000267,kk,False,0.0,{}
+kk-000267__ru,kk-000267,ru,True,0.595959595959596,{}
+kk-000267__code_switched,kk-000267,code_switched,True,0.18681318681318682,{}
+kk-000267__letter_fold,kk-000267,letter_fold,True,0.10869565217391308,{}
+kk-000267__typo,kk-000267,typo,True,0.021739130434782594,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 34, ""before"": ""мі"", ""after"": ""ім"", ""per_source_seed"": 14285556061501919550}"
+kk-000268__kk,kk-000268,kk,False,0.0,{}
+kk-000268__ru,kk-000268,ru,True,0.7441860465116279,{}
+kk-000268__code_switched,kk-000268,code_switched,True,0.16129032258064513,{}
+kk-000268__letter_fold,kk-000268,letter_fold,True,0.08163265306122447,{}
+kk-000268__typo,kk-000268,typo,True,0.020408163265306145,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 15, ""before"": ""на"", ""after"": ""ан"", ""per_source_seed"": 9990717979056180071}"
+kk-000269__kk,kk-000269,kk,False,0.0,{}
+kk-000269__ru,kk-000269,ru,True,0.6,{}
+kk-000269__code_switched,kk-000269,code_switched,True,0.05769230769230771,{}
+kk-000269__letter_fold,kk-000269,letter_fold,True,0.05769230769230771,{}
+kk-000269__typo,kk-000269,typo,True,0.019230769230769273,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 36, ""before"": ""ік"", ""after"": ""кі"", ""per_source_seed"": 15518762011963631659}"
+kk-000270__kk,kk-000270,kk,False,0.0,{}
+kk-000270__ru,kk-000270,ru,True,0.6767676767676767,{}
+kk-000270__code_switched,kk-000270,code_switched,True,0.18811881188118806,{}
+kk-000270__letter_fold,kk-000270,letter_fold,True,0.07843137254901966,{}
+kk-000270__typo,kk-000270,typo,True,0.019607843137254943,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 7, ""before"": ""ер"", ""after"": ""ре"", ""per_source_seed"": 6797427852014767098}"
+kk-000271__kk,kk-000271,kk,False,0.0,{}
+kk-000271__ru,kk-000271,ru,True,0.7614678899082569,{}
+kk-000271__code_switched,kk-000271,code_switched,True,0.13684210526315788,{}
+kk-000271__letter_fold,kk-000271,letter_fold,True,0.021276595744680882,{}
+kk-000271__typo,kk-000271,typo,True,0.021276595744680882,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 13, ""before"": ""ен"", ""after"": ""не"", ""per_source_seed"": 2277617749096326168}"
+kk-000272__kk,kk-000272,kk,False,0.0,{}
+kk-000272__ru,kk-000272,ru,True,0.6991150442477876,{}
+kk-000272__code_switched,kk-000272,code_switched,True,0.09259259259259256,{}
+kk-000272__letter_fold,kk-000272,letter_fold,True,0.1636363636363637,{}
+kk-000272__typo,kk-000272,typo,True,0.018181818181818188,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 26, ""before"": ""бі"", ""after"": ""іб"", ""per_source_seed"": 11172349950093422310}"
+kk-000273__kk,kk-000273,kk,False,0.0,{}
+kk-000273__ru,kk-000273,ru,True,0.7777777777777778,{}
+kk-000273__code_switched,kk-000273,code_switched,True,0.15463917525773196,{}
+kk-000273__letter_fold,kk-000273,letter_fold,True,0.07843137254901966,{}
+kk-000273__typo,kk-000273,typo,True,0.019607843137254943,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 21, ""before"": ""ан"", ""after"": ""на"", ""per_source_seed"": 5007420628160234373}"
+kk-000274__kk,kk-000274,kk,False,0.0,{}
+kk-000274__ru,kk-000274,ru,True,0.6421052631578947,{}
+kk-000274__code_switched,kk-000274,code_switched,True,0.1685393258426966,{}
+kk-000274__letter_fold,kk-000274,letter_fold,True,0.11363636363636365,{}
+kk-000274__typo,kk-000274,typo,True,0.022727272727272707,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 12, ""before"": ""бі"", ""after"": ""іб"", ""per_source_seed"": 11608454820838920841}"
+kk-000275__kk,kk-000275,kk,False,0.0,{}
+kk-000275__ru,kk-000275,ru,True,0.7678571428571428,{}
+kk-000275__code_switched,kk-000275,code_switched,True,0.125,{}
+kk-000275__letter_fold,kk-000275,letter_fold,True,0.04166666666666663,{}
+kk-000275__typo,kk-000275,typo,True,0.02083333333333337,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 34, ""before"": ""те"", ""after"": ""ет"", ""per_source_seed"": 5519582430751767834}"
+kk-000276__kk,kk-000276,kk,False,0.0,{}
+kk-000276__ru,kk-000276,ru,True,0.7868852459016393,{}
+kk-000276__code_switched,kk-000276,code_switched,True,0.18260869565217386,{}
+kk-000276__letter_fold,kk-000276,letter_fold,True,0.13559322033898302,{}
+kk-000276__typo,kk-000276,typo,True,0.016949152542372836,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 21, ""before"": ""өз"", ""after"": ""зө"", ""per_source_seed"": 9805228002426100408}"
+kk-000277__kk,kk-000277,kk,False,0.0,{}
+kk-000277__ru,kk-000277,ru,True,0.5272727272727273,{}
+kk-000277__code_switched,kk-000277,code_switched,True,0.19354838709677424,{}
+kk-000277__letter_fold,kk-000277,letter_fold,True,0.033333333333333326,{}
+kk-000277__typo,kk-000277,typo,True,0.033333333333333326,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 9, ""before"": ""ны"", ""after"": ""ын"", ""per_source_seed"": 16779825594961795127}"
+kk-000278__kk,kk-000278,kk,False,0.0,{}
+kk-000278__ru,kk-000278,ru,True,0.7735849056603774,{}
+kk-000278__code_switched,kk-000278,code_switched,True,0.1235955056179775,{}
+kk-000278__letter_fold,kk-000278,letter_fold,True,0.09302325581395354,{}
+kk-000278__typo,kk-000278,typo,True,0.023255813953488413,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 31, ""before"": ""қы"", ""after"": ""ық"", ""per_source_seed"": 12115672284777218027}"
+kk-000279__kk,kk-000279,kk,False,0.0,{}
+kk-000279__ru,kk-000279,ru,True,0.7464788732394366,{}
+kk-000279__code_switched,kk-000279,code_switched,True,0.29729729729729726,{}
+kk-000279__letter_fold,kk-000279,letter_fold,True,0.07894736842105265,{}
+kk-000279__typo,kk-000279,typo,True,0.02631578947368418,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 0, ""before"": ""Ин"", ""after"": ""нИ"", ""per_source_seed"": 17017003690631287724}"
+kk-000280__kk,kk-000280,kk,False,0.0,{}
+kk-000280__ru,kk-000280,ru,True,0.8082191780821918,{}
+kk-000280__code_switched,kk-000280,code_switched,True,0.19444444444444442,{}
+kk-000280__letter_fold,kk-000280,letter_fold,True,0.08823529411764708,{}
+kk-000280__typo,kk-000280,typo,True,0.02941176470588236,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 28, ""before"": ""ла"", ""after"": ""ал"", ""per_source_seed"": 1683469344125114657}"
+kk-000281__kk,kk-000281,kk,False,0.0,{}
+kk-000281__ru,kk-000281,ru,True,0.6521739130434783,{}
+kk-000281__code_switched,kk-000281,code_switched,True,0.15315315315315314,{}
+kk-000281__letter_fold,kk-000281,letter_fold,True,0.125,{}
+kk-000281__typo,kk-000281,typo,True,0.017857142857142905,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 51, ""before"": ""йм"", ""after"": ""мй"", ""per_source_seed"": 10420675561768810707}"
+kk-000282__kk,kk-000282,kk,False,0.0,{}
+kk-000282__ru,kk-000282,ru,True,0.7884615384615384,{}
+kk-000282__code_switched,kk-000282,code_switched,True,0.16326530612244894,{}
+kk-000282__letter_fold,kk-000282,letter_fold,True,0.11764705882352944,{}
+kk-000282__typo,kk-000282,typo,True,0.019607843137254943,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 11, ""before"": ""ін"", ""after"": ""ні"", ""per_source_seed"": 909424670398130690}"
+kk-000283__kk,kk-000283,kk,False,0.0,{}
+kk-000283__ru,kk-000283,ru,True,0.6666666666666667,{}
+kk-000283__code_switched,kk-000283,code_switched,True,0.05590062111801242,{}
+kk-000283__letter_fold,kk-000283,letter_fold,True,0.10126582278481011,{}
+kk-000283__typo,kk-000283,typo,True,0.012658227848101222,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 30, ""before"": ""ті"", ""after"": ""іт"", ""per_source_seed"": 5089409438447512020}"
+kk-000284__kk,kk-000284,kk,False,0.0,{}
+kk-000284__ru,kk-000284,ru,True,0.676056338028169,{}
+kk-000284__code_switched,kk-000284,code_switched,True,0.07352941176470584,{}
+kk-000284__letter_fold,kk-000284,letter_fold,True,0.10606060606060608,{}
+kk-000284__typo,kk-000284,typo,True,0.015151515151515138,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 1, ""before"": ""об"", ""after"": ""бо"", ""per_source_seed"": 7281973745124028855}"
+kk-000285__kk,kk-000285,kk,False,0.0,{}
+kk-000285__ru,kk-000285,ru,True,0.6333333333333333,{}
+kk-000285__code_switched,kk-000285,code_switched,True,0.23199999999999998,{}
+kk-000285__letter_fold,kk-000285,letter_fold,True,0.13793103448275867,{}
+kk-000285__typo,kk-000285,typo,True,0.017241379310344862,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 0, ""before"": ""Оп"", ""after"": ""пО"", ""per_source_seed"": 12253438023934861356}"
+kk-000286__kk,kk-000286,kk,False,0.0,{}
+kk-000286__ru,kk-000286,ru,True,0.791044776119403,{}
+kk-000286__code_switched,kk-000286,code_switched,True,0.2676056338028169,{}
+kk-000286__letter_fold,kk-000286,letter_fold,True,0.11764705882352944,{}
+kk-000286__typo,kk-000286,typo,True,0.02941176470588236,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 22, ""before"": ""мы"", ""after"": ""ым"", ""per_source_seed"": 10679136636687770535}"
+kk-000287__kk,kk-000287,kk,False,0.0,{}
+kk-000287__ru,kk-000287,ru,True,0.7684210526315789,{}
+kk-000287__code_switched,kk-000287,code_switched,True,0.196078431372549,{}
+kk-000287__letter_fold,kk-000287,letter_fold,True,0.12765957446808507,{}
+kk-000287__typo,kk-000287,typo,True,0.021276595744680882,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 18, ""before"": ""ен"", ""after"": ""не"", ""per_source_seed"": 2624608417984481132}"
+kk-000288__kk,kk-000288,kk,False,0.0,{}
+kk-000288__ru,kk-000288,ru,True,0.7777777777777778,{}
+kk-000288__code_switched,kk-000288,code_switched,True,0.30434782608695654,{}
+kk-000288__letter_fold,kk-000288,letter_fold,True,0.08823529411764708,{}
+kk-000288__typo,kk-000288,typo,True,0.02941176470588236,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 1, ""before"": ""оу"", ""after"": ""уо"", ""per_source_seed"": 13200463438015311339}"
+kk-000289__kk,kk-000289,kk,False,0.0,{}
+kk-000289__ru,kk-000289,ru,True,0.8181818181818181,{}
+kk-000289__code_switched,kk-000289,code_switched,True,0.09836065573770492,{}
+kk-000289__letter_fold,kk-000289,letter_fold,True,0.16393442622950816,{}
+kk-000289__typo,kk-000289,typo,True,0.016393442622950838,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 3, ""before"": ""ас"", ""after"": ""са"", ""per_source_seed"": 1562167841178302482}"
+kk-000290__kk,kk-000290,kk,False,0.0,{}
+kk-000290__ru,kk-000290,ru,True,0.6781609195402298,{}
+kk-000290__code_switched,kk-000290,code_switched,True,0.05154639175257736,{}
+kk-000290__letter_fold,kk-000290,letter_fold,True,0.0625,{}
+kk-000290__typo,kk-000290,typo,True,0.02083333333333337,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 14, ""before"": ""ал"", ""after"": ""ла"", ""per_source_seed"": 8277767383135373171}"
+kk-000291__kk,kk-000291,kk,False,0.0,{}
+kk-000291__ru,kk-000291,ru,True,0.6885245901639344,{}
+kk-000291__code_switched,kk-000291,code_switched,True,0.06451612903225812,{}
+kk-000291__letter_fold,kk-000291,letter_fold,True,0.08064516129032262,{}
+kk-000291__typo,kk-000291,typo,True,0.016129032258064502,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 47, ""before"": ""йт"", ""after"": ""тй"", ""per_source_seed"": 5466274592653342956}"
+kk-000292__kk,kk-000292,kk,False,0.0,{}
+kk-000292__ru,kk-000292,ru,True,0.6179775280898876,{}
+kk-000292__code_switched,kk-000292,code_switched,True,0.15217391304347827,{}
+kk-000292__letter_fold,kk-000292,letter_fold,True,0.1063829787234043,{}
+kk-000292__typo,kk-000292,typo,True,0.021276595744680882,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 11, ""before"": ""ну"", ""after"": ""ун"", ""per_source_seed"": 9524275745761992422}"
+kk-000293__kk,kk-000293,kk,False,0.0,{}
+kk-000293__ru,kk-000293,ru,True,0.5675675675675675,{}
+kk-000293__code_switched,kk-000293,code_switched,True,0.25,{}
+kk-000293__letter_fold,kk-000293,letter_fold,False,0.0,{}
+kk-000293__typo,kk-000293,typo,True,0.05555555555555558,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 11, ""before"": ""ге"", ""after"": ""ег"", ""per_source_seed"": 13436729530951892701}"
+kk-000294__kk,kk-000294,kk,False,0.0,{}
+kk-000294__ru,kk-000294,ru,True,0.5862068965517242,{}
+kk-000294__code_switched,kk-000294,code_switched,True,0.1578947368421053,{}
+kk-000294__letter_fold,kk-000294,letter_fold,True,0.09375,{}
+kk-000294__typo,kk-000294,typo,True,0.03125,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 29, ""before"": ""ді"", ""after"": ""ід"", ""per_source_seed"": 2747146237844023505}"
+kk-000295__kk,kk-000295,kk,False,0.0,{}
+kk-000295__ru,kk-000295,ru,True,0.6129032258064516,{}
+kk-000295__code_switched,kk-000295,code_switched,True,0.2857142857142857,{}
+kk-000295__letter_fold,kk-000295,letter_fold,False,0.0,{}
+kk-000295__typo,kk-000295,typo,True,0.06666666666666665,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 6, ""before"": ""де"", ""after"": ""ед"", ""per_source_seed"": 15689337822190424487}"
+kk-000296__kk,kk-000296,kk,False,0.0,{}
+kk-000296__ru,kk-000296,ru,True,0.75,{}
+kk-000296__code_switched,kk-000296,code_switched,True,0.0852713178294574,{}
+kk-000296__letter_fold,kk-000296,letter_fold,True,0.109375,{}
+kk-000296__typo,kk-000296,typo,True,0.015625,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 20, ""before"": ""ен"", ""after"": ""не"", ""per_source_seed"": 5025194660939602905}"
+kk-000297__kk,kk-000297,kk,False,0.0,{}
+kk-000297__ru,kk-000297,ru,True,0.7142857142857143,{}
+kk-000297__code_switched,kk-000297,code_switched,True,0.2564102564102564,{}
+kk-000297__letter_fold,kk-000297,letter_fold,True,0.09999999999999998,{}
+kk-000297__typo,kk-000297,typo,True,0.025000000000000022,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 8, ""before"": ""ды"", ""after"": ""ыд"", ""per_source_seed"": 13669705008467961488}"
+kk-000298__kk,kk-000298,kk,False,0.0,{}
+kk-000298__ru,kk-000298,ru,True,0.7241379310344828,{}
+kk-000298__code_switched,kk-000298,code_switched,True,0.1228070175438597,{}
+kk-000298__letter_fold,kk-000298,letter_fold,True,0.10169491525423724,{}
+kk-000298__typo,kk-000298,typo,True,0.016949152542372836,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 12, ""before"": ""ым"", ""after"": ""мы"", ""per_source_seed"": 16368539395292138858}"
+kk-000299__kk,kk-000299,kk,False,0.0,{}
+kk-000299__ru,kk-000299,ru,True,0.6111111111111112,{}
+kk-000299__code_switched,kk-000299,code_switched,True,0.14814814814814814,{}
+kk-000299__letter_fold,kk-000299,letter_fold,True,0.11111111111111116,{}
+kk-000299__typo,kk-000299,typo,True,0.01851851851851849,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 2, ""before"": ""ер"", ""after"": ""ре"", ""per_source_seed"": 10072949403476288009}"
+kk-000300__kk,kk-000300,kk,False,0.0,{}
+kk-000300__ru,kk-000300,ru,True,0.6375838926174497,{}
+kk-000300__code_switched,kk-000300,code_switched,True,0.10067114093959728,{}
+kk-000300__letter_fold,kk-000300,letter_fold,True,0.06493506493506496,{}
+kk-000300__typo,kk-000300,typo,True,0.012987012987012991,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 18, ""before"": ""нд"", ""after"": ""дн"", ""per_source_seed"": 5424816015997781265}"
+kk-000301__kk,kk-000301,kk,False,0.0,{}
+kk-000301__ru,kk-000301,ru,True,0.7247706422018348,{}
+kk-000301__code_switched,kk-000301,code_switched,True,0.16981132075471694,{}
+kk-000301__letter_fold,kk-000301,letter_fold,True,0.07843137254901966,{}
+kk-000301__typo,kk-000301,typo,True,0.019607843137254943,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 29, ""before"": ""ам"", ""after"": ""ма"", ""per_source_seed"": 5752002069661024843}"
+kk-000302__kk,kk-000302,kk,False,0.0,{}
+kk-000302__ru,kk-000302,ru,True,0.6581196581196581,{}
+kk-000302__code_switched,kk-000302,code_switched,True,0.11111111111111116,{}
+kk-000302__letter_fold,kk-000302,letter_fold,True,0.054545454545454564,{}
+kk-000302__typo,kk-000302,typo,True,0.018181818181818188,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 7, ""before"": ""рд"", ""after"": ""др"", ""per_source_seed"": 14354504815732140501}"
+kk-000303__kk,kk-000303,kk,False,0.0,{}
+kk-000303__ru,kk-000303,ru,True,0.6756756756756757,{}
+kk-000303__code_switched,kk-000303,code_switched,True,0.2533333333333333,{}
+kk-000303__letter_fold,kk-000303,letter_fold,True,0.05714285714285716,{}
+kk-000303__typo,kk-000303,typo,True,0.02857142857142858,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 21, ""before"": ""ан"", ""after"": ""на"", ""per_source_seed"": 17692542880201382397}"
+kk-000304__kk,kk-000304,kk,False,0.0,{}
+kk-000304__ru,kk-000304,ru,True,0.5423728813559322,{}
+kk-000304__code_switched,kk-000304,code_switched,True,0.09523809523809523,{}
+kk-000304__letter_fold,kk-000304,letter_fold,True,0.05084745762711862,{}
+kk-000304__typo,kk-000304,typo,True,0.016949152542372836,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 13, ""before"": ""ме"", ""after"": ""ем"", ""per_source_seed"": 12681094657644915612}"
+kk-000305__kk,kk-000305,kk,False,0.0,{}
+kk-000305__ru,kk-000305,ru,True,0.7647058823529411,{}
+kk-000305__code_switched,kk-000305,code_switched,True,0.24786324786324787,{}
+kk-000305__letter_fold,kk-000305,letter_fold,True,0.052631578947368474,{}
+kk-000305__typo,kk-000305,typo,True,0.01754385964912286,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 44, ""before"": ""та"", ""after"": ""ат"", ""per_source_seed"": 2034320823400455617}"
+kk-000306__kk,kk-000306,kk,False,0.0,{}
+kk-000306__ru,kk-000306,ru,True,0.7938144329896908,{}
+kk-000306__code_switched,kk-000306,code_switched,True,0.05747126436781613,{}
+kk-000306__letter_fold,kk-000306,letter_fold,True,0.0888888888888889,{}
+kk-000306__typo,kk-000306,typo,True,0.022222222222222254,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 2, ""before"": ""ла"", ""after"": ""ал"", ""per_source_seed"": 12964782252136355005}"
+kk-000307__kk,kk-000307,kk,False,0.0,{}
+kk-000307__ru,kk-000307,ru,True,0.6880733944954128,{}
+kk-000307__code_switched,kk-000307,code_switched,True,0.09734513274336287,{}
+kk-000307__letter_fold,kk-000307,letter_fold,True,0.10344827586206895,{}
+kk-000307__typo,kk-000307,typo,True,0.017241379310344862,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 10, ""before"": ""ны"", ""after"": ""ын"", ""per_source_seed"": 14889871878559981721}"
+kk-000308__kk,kk-000308,kk,False,0.0,{}
+kk-000308__ru,kk-000308,ru,True,0.7362637362637363,{}
+kk-000308__code_switched,kk-000308,code_switched,True,0.13684210526315788,{}
+kk-000308__letter_fold,kk-000308,letter_fold,True,0.20408163265306123,{}
+kk-000308__typo,kk-000308,typo,True,0.020408163265306145,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 38, ""before"": ""ға"", ""after"": ""ағ"", ""per_source_seed"": 2087265226301215006}"
+kk-000309__kk,kk-000309,kk,False,0.0,{}
+kk-000309__ru,kk-000309,ru,True,0.8795180722891567,{}
+kk-000309__code_switched,kk-000309,code_switched,True,0.28888888888888886,{}
+kk-000309__letter_fold,kk-000309,letter_fold,True,0.04347826086956519,{}
+kk-000309__typo,kk-000309,typo,True,0.021739130434782594,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 32, ""before"": ""ер"", ""after"": ""ре"", ""per_source_seed"": 1084812888262022010}"
+kk-000310__kk,kk-000310,kk,False,0.0,{}
+kk-000310__ru,kk-000310,ru,True,0.8627450980392157,{}
+kk-000310__code_switched,kk-000310,code_switched,True,0.30612244897959184,{}
+kk-000310__letter_fold,kk-000310,letter_fold,True,0.037735849056603765,{}
+kk-000310__typo,kk-000310,typo,True,0.018867924528301883,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 22, ""before"": ""лш"", ""after"": ""шл"", ""per_source_seed"": 17214585686270167676}"
+kk-000311__kk,kk-000311,kk,False,0.0,{}
+kk-000311__ru,kk-000311,ru,True,0.6103896103896104,{}
+kk-000311__code_switched,kk-000311,code_switched,True,0.15662650602409633,{}
+kk-000311__letter_fold,kk-000311,letter_fold,True,0.06976744186046513,{}
+kk-000311__typo,kk-000311,typo,True,0.023255813953488413,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 32, ""before"": ""ар"", ""after"": ""ра"", ""per_source_seed"": 16945433715420733084}"
+kk-000312__kk,kk-000312,kk,False,0.0,{}
+kk-000312__ru,kk-000312,ru,True,0.7586206896551724,{}
+kk-000312__code_switched,kk-000312,code_switched,True,0.306930693069307,{}
+kk-000312__letter_fold,kk-000312,letter_fold,True,0.05769230769230771,{}
+kk-000312__typo,kk-000312,typo,True,0.019230769230769273,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 25, ""before"": ""ға"", ""after"": ""ағ"", ""per_source_seed"": 8673745137009927101}"
+kk-000313__kk,kk-000313,kk,False,0.0,{}
+kk-000313__ru,kk-000313,ru,True,0.6923076923076923,{}
+kk-000313__code_switched,kk-000313,code_switched,True,0.14893617021276595,{}
+kk-000313__letter_fold,kk-000313,letter_fold,True,0.14893617021276595,{}
+kk-000313__typo,kk-000313,typo,True,0.021276595744680882,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 38, ""before"": ""үм"", ""after"": ""мү"", ""per_source_seed"": 13617559972535077013}"
+kk-000314__kk,kk-000314,kk,False,0.0,{}
+kk-000314__ru,kk-000314,ru,True,0.8636363636363636,{}
+kk-000314__code_switched,kk-000314,code_switched,True,0.3493975903614458,{}
+kk-000314__letter_fold,kk-000314,letter_fold,True,0.023809523809523836,{}
+kk-000314__typo,kk-000314,typo,True,0.023809523809523836,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 27, ""before"": ""ан"", ""after"": ""на"", ""per_source_seed"": 10279530569520460736}"
+kk-000315__kk,kk-000315,kk,False,0.0,{}
+kk-000315__ru,kk-000315,ru,True,0.7173913043478262,{}
+kk-000315__code_switched,kk-000315,code_switched,True,0.2222222222222222,{}
+kk-000315__letter_fold,kk-000315,letter_fold,True,0.125,{}
+kk-000315__typo,kk-000315,typo,True,0.02083333333333337,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 22, ""before"": ""са"", ""after"": ""ас"", ""per_source_seed"": 1253207149333517653}"
+kk-000316__kk,kk-000316,kk,False,0.0,{}
+kk-000316__ru,kk-000316,ru,True,0.7956204379562044,{}
+kk-000316__code_switched,kk-000316,code_switched,True,0.18181818181818177,{}
+kk-000316__letter_fold,kk-000316,letter_fold,True,0.1515151515151515,{}
+kk-000316__typo,kk-000316,typo,True,0.015151515151515138,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 16, ""before"": ""да"", ""after"": ""ад"", ""per_source_seed"": 13811572127555113122}"
+kk-000317__kk,kk-000317,kk,False,0.0,{}
+kk-000317__ru,kk-000317,ru,True,0.4871794871794872,{}
+kk-000317__code_switched,kk-000317,code_switched,True,0.20512820512820518,{}
+kk-000317__letter_fold,kk-000317,letter_fold,True,0.08108108108108103,{}
+kk-000317__typo,kk-000317,typo,True,0.027027027027026973,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 2, ""before"": ""аг"", ""after"": ""га"", ""per_source_seed"": 9573811697745238708}"
+kk-000318__kk,kk-000318,kk,False,0.0,{}
+kk-000318__ru,kk-000318,ru,True,0.7894736842105263,{}
+kk-000318__code_switched,kk-000318,code_switched,True,0.038461538461538436,{}
+kk-000318__letter_fold,kk-000318,letter_fold,True,0.11538461538461542,{}
+kk-000318__typo,kk-000318,typo,True,0.019230769230769273,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 4, ""before"": ""рт"", ""after"": ""тр"", ""per_source_seed"": 9462152019690034866}"
+kk-000319__kk,kk-000319,kk,False,0.0,{}
+kk-000319__ru,kk-000319,ru,True,0.84,{}
+kk-000319__code_switched,kk-000319,code_switched,True,0.039215686274509776,{}
+kk-000319__letter_fold,kk-000319,letter_fold,True,0.0980392156862745,{}
+kk-000319__typo,kk-000319,typo,True,0.019607843137254943,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 38, ""before"": ""ра"", ""after"": ""ар"", ""per_source_seed"": 14461532907437882869}"
+kk-000320__kk,kk-000320,kk,False,0.0,{}
+kk-000320__ru,kk-000320,ru,True,0.7821782178217822,{}
+kk-000320__code_switched,kk-000320,code_switched,True,0.125,{}
+kk-000320__letter_fold,kk-000320,letter_fold,True,0.05660377358490565,{}
+kk-000320__typo,kk-000320,typo,True,0.018867924528301883,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 31, ""before"": ""ер"", ""after"": ""ре"", ""per_source_seed"": 8305863120161697201}"
+kk-000321__kk,kk-000321,kk,False,0.0,{}
+kk-000321__ru,kk-000321,ru,True,0.8651685393258427,{}
+kk-000321__code_switched,kk-000321,code_switched,True,0.046511627906976716,{}
+kk-000321__letter_fold,kk-000321,letter_fold,True,0.11627906976744184,{}
+kk-000321__typo,kk-000321,typo,True,0.023255813953488413,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 8, ""before"": ""ға"", ""after"": ""ағ"", ""per_source_seed"": 15549255274135731502}"
+kk-000322__kk,kk-000322,kk,False,0.0,{}
+kk-000322__ru,kk-000322,ru,True,0.6,{}
+kk-000322__code_switched,kk-000322,code_switched,True,0.1235955056179775,{}
+kk-000322__letter_fold,kk-000322,letter_fold,True,0.02564102564102566,{}
+kk-000322__typo,kk-000322,typo,True,0.02564102564102566,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 24, ""before"": ""қо"", ""after"": ""оқ"", ""per_source_seed"": 16482097084547970902}"
+kk-000323__kk,kk-000323,kk,False,0.0,{}
+kk-000323__ru,kk-000323,ru,True,0.7704918032786885,{}
+kk-000323__code_switched,kk-000323,code_switched,True,0.5666666666666667,{}
+kk-000323__letter_fold,kk-000323,letter_fold,True,0.1333333333333333,{}
+kk-000323__typo,kk-000323,typo,True,0.033333333333333326,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 17, ""before"": ""ді"", ""after"": ""ід"", ""per_source_seed"": 9054671066254799074}"
+kk-000324__kk,kk-000324,kk,False,0.0,{}
+kk-000324__ru,kk-000324,ru,True,0.4576271186440678,{}
+kk-000324__code_switched,kk-000324,code_switched,True,0.10344827586206895,{}
+kk-000324__letter_fold,kk-000324,letter_fold,True,0.03448275862068961,{}
+kk-000324__typo,kk-000324,typo,True,0.03448275862068961,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 20, ""before"": ""де"", ""after"": ""ед"", ""per_source_seed"": 7264737575232866128}"
+kk-000325__kk,kk-000325,kk,False,0.0,{}
+kk-000325__ru,kk-000325,ru,True,0.8,{}
+kk-000325__code_switched,kk-000325,code_switched,True,0.25531914893617025,{}
+kk-000325__letter_fold,kk-000325,letter_fold,True,0.08510638297872342,{}
+kk-000325__typo,kk-000325,typo,True,0.021276595744680882,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 6, ""before"": ""ал"", ""after"": ""ла"", ""per_source_seed"": 1531911328749171169}"
+kk-000326__kk,kk-000326,kk,False,0.0,{}
+kk-000326__ru,kk-000326,ru,True,0.8058252427184466,{}
+kk-000326__code_switched,kk-000326,code_switched,True,0.2272727272727273,{}
+kk-000326__letter_fold,kk-000326,letter_fold,True,0.11363636363636365,{}
+kk-000326__typo,kk-000326,typo,True,0.022727272727272707,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 3, ""before"": ""ар"", ""after"": ""ра"", ""per_source_seed"": 8555742138963178597}"
+kk-000327__kk,kk-000327,kk,False,0.0,{}
+kk-000327__ru,kk-000327,ru,True,0.8677685950413223,{}
+kk-000327__code_switched,kk-000327,code_switched,True,0.30081300813008127,{}
+kk-000327__letter_fold,kk-000327,letter_fold,True,0.09375,{}
+kk-000327__typo,kk-000327,typo,True,0.015625,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 57, ""before"": ""мү"", ""after"": ""үм"", ""per_source_seed"": 13291134505071833042}"
+kk-000328__kk,kk-000328,kk,False,0.0,{}
+kk-000328__ru,kk-000328,ru,True,0.7462686567164178,{}
+kk-000328__code_switched,kk-000328,code_switched,True,0.26086956521739135,{}
+kk-000328__letter_fold,kk-000328,letter_fold,True,0.07462686567164178,{}
+kk-000328__typo,kk-000328,typo,True,0.014925373134328401,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 37, ""before"": ""пі"", ""after"": ""іп"", ""per_source_seed"": 8139201063583258565}"
+kk-000329__kk,kk-000329,kk,False,0.0,{}
+kk-000329__ru,kk-000329,ru,True,0.7608695652173914,{}
+kk-000329__code_switched,kk-000329,code_switched,True,0.21904761904761905,{}
+kk-000329__letter_fold,kk-000329,letter_fold,True,0.07843137254901966,{}
+kk-000329__typo,kk-000329,typo,True,0.019607843137254943,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 23, ""before"": ""на"", ""after"": ""ан"", ""per_source_seed"": 14438688720826982224}"
+kk-000330__kk,kk-000330,kk,False,0.0,{}
+kk-000330__ru,kk-000330,ru,True,0.7520661157024793,{}
+kk-000330__code_switched,kk-000330,code_switched,True,0.11811023622047245,{}
+kk-000330__letter_fold,kk-000330,letter_fold,True,0.12903225806451613,{}
+kk-000330__typo,kk-000330,typo,True,0.016129032258064502,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 40, ""before"": ""лд"", ""after"": ""дл"", ""per_source_seed"": 11549262579603143669}"
+kk-000331__kk,kk-000331,kk,False,0.0,{}
+kk-000331__ru,kk-000331,ru,True,0.7321428571428572,{}
+kk-000331__code_switched,kk-000331,code_switched,True,0.22522522522522526,{}
+kk-000331__letter_fold,kk-000331,letter_fold,True,0.0714285714285714,{}
+kk-000331__typo,kk-000331,typo,True,0.017857142857142905,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 27, ""before"": ""ып"", ""after"": ""пы"", ""per_source_seed"": 18333241282635742220}"
+kk-000332__kk,kk-000332,kk,False,0.0,{}
+kk-000332__ru,kk-000332,ru,True,0.7666666666666666,{}
+kk-000332__code_switched,kk-000332,code_switched,True,0.1466666666666666,{}
+kk-000332__letter_fold,kk-000332,letter_fold,True,0.2222222222222222,{}
+kk-000332__typo,kk-000332,typo,True,0.02777777777777779,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 23, ""before"": ""қа"", ""after"": ""ақ"", ""per_source_seed"": 3962832483797067310}"
+kk-000333__kk,kk-000333,kk,False,0.0,{}
+kk-000333__ru,kk-000333,ru,True,0.7096774193548387,{}
+kk-000333__code_switched,kk-000333,code_switched,True,0.180327868852459,{}
+kk-000333__letter_fold,kk-000333,letter_fold,True,0.06451612903225812,{}
+kk-000333__typo,kk-000333,typo,True,0.032258064516129004,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 1, ""before"": ""он"", ""after"": ""но"", ""per_source_seed"": 16972511904832020131}"
+kk-000334__kk,kk-000334,kk,False,0.0,{}
+kk-000334__ru,kk-000334,ru,True,0.6986301369863014,{}
+kk-000334__code_switched,kk-000334,code_switched,True,0.11111111111111116,{}
+kk-000334__letter_fold,kk-000334,letter_fold,True,0.07894736842105265,{}
+kk-000334__typo,kk-000334,typo,True,0.02631578947368418,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 15, ""before"": ""рд"", ""after"": ""др"", ""per_source_seed"": 1467414851415108990}"
+kk-000335__kk,kk-000335,kk,False,0.0,{}
+kk-000335__ru,kk-000335,ru,True,0.8260869565217391,{}
+kk-000335__code_switched,kk-000335,code_switched,True,0.28971962616822433,{}
+kk-000335__letter_fold,kk-000335,letter_fold,True,0.13207547169811318,{}
+kk-000335__typo,kk-000335,typo,True,0.018867924528301883,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 3, ""before"": ""ен"", ""after"": ""не"", ""per_source_seed"": 3499516152640863884}"
+kk-000336__kk,kk-000336,kk,False,0.0,{}
+kk-000336__ru,kk-000336,ru,True,0.7752808988764045,{}
+kk-000336__code_switched,kk-000336,code_switched,True,0.4117647058823529,{}
+kk-000336__letter_fold,kk-000336,letter_fold,True,0.13043478260869568,{}
+kk-000336__typo,kk-000336,typo,True,0.021739130434782594,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 36, ""before"": ""мі"", ""after"": ""ім"", ""per_source_seed"": 5241005021075089234}"
+kk-000337__kk,kk-000337,kk,False,0.0,{}
+kk-000337__ru,kk-000337,ru,True,0.711340206185567,{}
+kk-000337__code_switched,kk-000337,code_switched,True,0.14814814814814814,{}
+kk-000337__letter_fold,kk-000337,letter_fold,True,0.13725490196078427,{}
+kk-000337__typo,kk-000337,typo,True,0.019607843137254943,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 34, ""before"": ""ұз"", ""after"": ""зұ"", ""per_source_seed"": 13857449212742377723}"
+kk-000338__kk,kk-000338,kk,False,0.0,{}
+kk-000338__ru,kk-000338,ru,True,0.72,{}
+kk-000338__code_switched,kk-000338,code_switched,True,0.5463917525773196,{}
+kk-000338__letter_fold,kk-000338,letter_fold,True,0.1875,{}
+kk-000338__typo,kk-000338,typo,True,0.02083333333333337,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 24, ""before"": ""қо"", ""after"": ""оқ"", ""per_source_seed"": 16651041086783306556}"
+kk-000339__kk,kk-000339,kk,False,0.0,{}
+kk-000339__ru,kk-000339,ru,True,0.7142857142857143,{}
+kk-000339__code_switched,kk-000339,code_switched,True,0.15909090909090906,{}
+kk-000339__letter_fold,kk-000339,letter_fold,True,0.1333333333333333,{}
+kk-000339__typo,kk-000339,typo,True,0.022222222222222254,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 30, ""before"": ""сы"", ""after"": ""ыс"", ""per_source_seed"": 15708456744511625906}"
+kk-000340__kk,kk-000340,kk,False,0.0,{}
+kk-000340__ru,kk-000340,ru,True,0.7637795275590551,{}
+kk-000340__code_switched,kk-000340,code_switched,True,0.1428571428571429,{}
+kk-000340__letter_fold,kk-000340,letter_fold,True,0.10169491525423724,{}
+kk-000340__typo,kk-000340,typo,True,0.016949152542372836,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 47, ""before"": ""уг"", ""after"": ""гу"", ""per_source_seed"": 2447549822924651534}"
+kk-000341__kk,kk-000341,kk,False,0.0,{}
+kk-000341__ru,kk-000341,ru,True,0.7962962962962963,{}
+kk-000341__code_switched,kk-000341,code_switched,True,0.2777777777777778,{}
+kk-000341__letter_fold,kk-000341,letter_fold,True,0.1694915254237288,{}
+kk-000341__typo,kk-000341,typo,True,0.016949152542372836,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 44, ""before"": ""ңі"", ""after"": ""ің"", ""per_source_seed"": 16584077556768342466}"
+kk-000342__kk,kk-000342,kk,False,0.0,{}
+kk-000342__ru,kk-000342,ru,True,0.703125,{}
+kk-000342__code_switched,kk-000342,code_switched,True,0.07438016528925617,{}
+kk-000342__letter_fold,kk-000342,letter_fold,True,0.1333333333333333,{}
+kk-000342__typo,kk-000342,typo,True,0.01666666666666672,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 8, ""before"": ""із"", ""after"": ""зі"", ""per_source_seed"": 12968353106194449475}"
+kk-000343__kk,kk-000343,kk,False,0.0,{}
+kk-000343__ru,kk-000343,ru,True,0.8444444444444444,{}
+kk-000343__code_switched,kk-000343,code_switched,True,0.1428571428571429,{}
+kk-000343__letter_fold,kk-000343,letter_fold,True,0.18181818181818177,{}
+kk-000343__typo,kk-000343,typo,True,0.022727272727272707,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 21, ""before"": ""ег"", ""after"": ""ге"", ""per_source_seed"": 11989441096706379008}"
+kk-000344__kk,kk-000344,kk,False,0.0,{}
+kk-000344__ru,kk-000344,ru,True,0.731958762886598,{}
+kk-000344__code_switched,kk-000344,code_switched,True,0.28421052631578947,{}
+kk-000344__letter_fold,kk-000344,letter_fold,True,0.13043478260869568,{}
+kk-000344__typo,kk-000344,typo,True,0.021739130434782594,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 9, ""before"": ""лд"", ""after"": ""дл"", ""per_source_seed"": 12053484329684591298}"
+kk-000345__kk,kk-000345,kk,False,0.0,{}
+kk-000345__ru,kk-000345,ru,True,0.8846153846153846,{}
+kk-000345__code_switched,kk-000345,code_switched,True,0.2989690721649485,{}
+kk-000345__letter_fold,kk-000345,letter_fold,True,0.14583333333333337,{}
+kk-000345__typo,kk-000345,typo,True,0.02083333333333337,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 13, ""before"": ""ші"", ""after"": ""іш"", ""per_source_seed"": 17586974150392317323}"
+kk-000346__kk,kk-000346,kk,False,0.0,{}
+kk-000346__ru,kk-000346,ru,True,0.7227722772277227,{}
+kk-000346__code_switched,kk-000346,code_switched,True,0.15596330275229353,{}
+kk-000346__letter_fold,kk-000346,letter_fold,True,0.12727272727272732,{}
+kk-000346__typo,kk-000346,typo,True,0.018181818181818188,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 22, ""before"": ""зд"", ""after"": ""дз"", ""per_source_seed"": 14993949827943862407}"
+kk-000347__kk,kk-000347,kk,False,0.0,{}
+kk-000347__ru,kk-000347,ru,True,0.7536231884057971,{}
+kk-000347__code_switched,kk-000347,code_switched,True,0.049645390070921946,{}
+kk-000347__letter_fold,kk-000347,letter_fold,True,0.15714285714285714,{}
+kk-000347__typo,kk-000347,typo,True,0.014285714285714235,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 56, ""before"": ""қа"", ""after"": ""ақ"", ""per_source_seed"": 14881541981671034624}"
+kk-000348__kk,kk-000348,kk,False,0.0,{}
+kk-000348__ru,kk-000348,ru,True,0.7468354430379747,{}
+kk-000348__code_switched,kk-000348,code_switched,True,0.1208791208791209,{}
+kk-000348__letter_fold,kk-000348,letter_fold,True,0.16279069767441856,{}
+kk-000348__typo,kk-000348,typo,True,0.023255813953488413,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 31, ""before"": ""ла"", ""after"": ""ал"", ""per_source_seed"": 10554619632783559381}"
+kk-000349__kk,kk-000349,kk,False,0.0,{}
+kk-000349__ru,kk-000349,ru,True,0.7818181818181819,{}
+kk-000349__code_switched,kk-000349,code_switched,True,0.2264150943396226,{}
+kk-000349__letter_fold,kk-000349,letter_fold,True,0.05882352941176472,{}
+kk-000349__typo,kk-000349,typo,True,0.019607843137254943,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 5, ""before"": ""ка"", ""after"": ""ак"", ""per_source_seed"": 4411717080464001455}"
+kk-000350__kk,kk-000350,kk,False,0.0,{}
+kk-000350__ru,kk-000350,ru,True,0.8666666666666667,{}
+kk-000350__code_switched,kk-000350,code_switched,True,0.15254237288135597,{}
+kk-000350__letter_fold,kk-000350,letter_fold,True,0.10526315789473684,{}
+kk-000350__typo,kk-000350,typo,True,0.01754385964912286,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 7, ""before"": ""ат"", ""after"": ""та"", ""per_source_seed"": 4278880902860807877}"
+kk-000351__kk,kk-000351,kk,False,0.0,{}
+kk-000351__ru,kk-000351,ru,True,0.7049180327868853,{}
+kk-000351__code_switched,kk-000351,code_switched,True,0.23478260869565215,{}
+kk-000351__letter_fold,kk-000351,letter_fold,True,0.09523809523809523,{}
+kk-000351__typo,kk-000351,typo,True,0.015873015873015928,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 25, ""before"": ""ті"", ""after"": ""іт"", ""per_source_seed"": 16932383905611338197}"
+kk-000352__kk,kk-000352,kk,False,0.0,{}
+kk-000352__ru,kk-000352,ru,True,0.74,{}
+kk-000352__code_switched,kk-000352,code_switched,True,0.12941176470588234,{}
+kk-000352__letter_fold,kk-000352,letter_fold,True,0.11627906976744184,{}
+kk-000352__typo,kk-000352,typo,True,0.023255813953488413,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 28, ""before"": ""ша"", ""after"": ""аш"", ""per_source_seed"": 5177845999724522691}"
+kk-000353__kk,kk-000353,kk,False,0.0,{}
+kk-000353__ru,kk-000353,ru,True,0.813953488372093,{}
+kk-000353__code_switched,kk-000353,code_switched,True,0.14754098360655743,{}
+kk-000353__letter_fold,kk-000353,letter_fold,True,0.15873015873015872,{}
+kk-000353__typo,kk-000353,typo,True,0.015873015873015928,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 43, ""before"": ""қа"", ""after"": ""ақ"", ""per_source_seed"": 7846802300369636851}"
+kk-000354__kk,kk-000354,kk,False,0.0,{}
+kk-000354__ru,kk-000354,ru,True,0.776,{}
+kk-000354__code_switched,kk-000354,code_switched,True,0.07199999999999995,{}
+kk-000354__letter_fold,kk-000354,letter_fold,True,0.1311475409836066,{}
+kk-000354__typo,kk-000354,typo,True,0.016393442622950838,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 4, ""before"": ""ет"", ""after"": ""те"", ""per_source_seed"": 11501148145876365265}"
+kk-000355__kk,kk-000355,kk,False,0.0,{}
+kk-000355__ru,kk-000355,ru,True,0.5319148936170213,{}
+kk-000355__code_switched,kk-000355,code_switched,True,0.1648351648351648,{}
+kk-000355__letter_fold,kk-000355,letter_fold,True,0.09523809523809523,{}
+kk-000355__typo,kk-000355,typo,True,0.023809523809523836,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 35, ""before"": ""ед"", ""after"": ""де"", ""per_source_seed"": 6947878605763785960}"
+kk-000356__kk,kk-000356,kk,False,0.0,{}
+kk-000356__ru,kk-000356,ru,True,0.7586206896551724,{}
+kk-000356__code_switched,kk-000356,code_switched,True,0.09401709401709402,{}
+kk-000356__letter_fold,kk-000356,letter_fold,True,0.14035087719298245,{}
+kk-000356__typo,kk-000356,typo,True,0.01754385964912286,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 46, ""before"": ""ас"", ""after"": ""са"", ""per_source_seed"": 2043590535902246934}"
+kk-000357__kk,kk-000357,kk,False,0.0,{}
+kk-000357__ru,kk-000357,ru,True,0.6304347826086957,{}
+kk-000357__code_switched,kk-000357,code_switched,True,0.17021276595744683,{}
+kk-000357__letter_fold,kk-000357,letter_fold,True,0.1333333333333333,{}
+kk-000357__typo,kk-000357,typo,True,0.022222222222222254,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 23, ""before"": ""ни"", ""after"": ""ин"", ""per_source_seed"": 1566568337628666105}"
+kk-000358__kk,kk-000358,kk,False,0.0,{}
+kk-000358__ru,kk-000358,ru,True,0.7142857142857143,{}
+kk-000358__code_switched,kk-000358,code_switched,True,0.2962962962962963,{}
+kk-000358__letter_fold,kk-000358,letter_fold,True,0.11764705882352944,{}
+kk-000358__typo,kk-000358,typo,True,0.019607843137254943,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 5, ""before"": ""ағ"", ""after"": ""ға"", ""per_source_seed"": 14322375290507945092}"
+kk-000359__kk,kk-000359,kk,False,0.0,{}
+kk-000359__ru,kk-000359,ru,True,0.849624060150376,{}
+kk-000359__code_switched,kk-000359,code_switched,True,0.3833333333333333,{}
+kk-000359__letter_fold,kk-000359,letter_fold,True,0.125,{}
+kk-000359__typo,kk-000359,typo,True,0.017857142857142905,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 32, ""before"": ""ос"", ""after"": ""со"", ""per_source_seed"": 16843312483142364069}"
+kk-000360__kk,kk-000360,kk,False,0.0,{}
+kk-000360__ru,kk-000360,ru,True,0.7407407407407407,{}
+kk-000360__code_switched,kk-000360,code_switched,True,0.3203883495145631,{}
+kk-000360__letter_fold,kk-000360,letter_fold,True,0.14,{}
+kk-000360__typo,kk-000360,typo,True,0.020000000000000018,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 14, ""before"": ""бі"", ""after"": ""іб"", ""per_source_seed"": 3936606552708656707}"
+kk-000361__kk,kk-000361,kk,False,0.0,{}
+kk-000361__ru,kk-000361,ru,True,0.7235772357723578,{}
+kk-000361__code_switched,kk-000361,code_switched,True,0.22580645161290325,{}
+kk-000361__letter_fold,kk-000361,letter_fold,True,0.14516129032258063,{}
+kk-000361__typo,kk-000361,typo,True,0.016129032258064502,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 34, ""before"": ""кі"", ""after"": ""ік"", ""per_source_seed"": 30349493303421083}"
+kk-000362__kk,kk-000362,kk,False,0.0,{}
+kk-000362__ru,kk-000362,ru,True,0.7428571428571429,{}
+kk-000362__code_switched,kk-000362,code_switched,True,0.16883116883116878,{}
+kk-000362__letter_fold,kk-000362,letter_fold,True,0.13888888888888884,{}
+kk-000362__typo,kk-000362,typo,True,0.02777777777777779,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 8, ""before"": ""үн"", ""after"": ""нү"", ""per_source_seed"": 18387146156840869363}"
+kk-000363__kk,kk-000363,kk,False,0.0,{}
+kk-000363__ru,kk-000363,ru,True,0.7333333333333334,{}
+kk-000363__code_switched,kk-000363,code_switched,True,0.11904761904761907,{}
+kk-000363__letter_fold,kk-000363,letter_fold,True,0.12195121951219512,{}
+kk-000363__typo,kk-000363,typo,True,0.024390243902439046,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 20, ""before"": ""да"", ""after"": ""ад"", ""per_source_seed"": 8291159706001942622}"
+kk-000364__kk,kk-000364,kk,False,0.0,{}
+kk-000364__ru,kk-000364,ru,True,0.8415841584158416,{}
+kk-000364__code_switched,kk-000364,code_switched,True,0.16814159292035402,{}
+kk-000364__letter_fold,kk-000364,letter_fold,True,0.10344827586206895,{}
+kk-000364__typo,kk-000364,typo,True,0.017241379310344862,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 2, ""before"": ""тп"", ""after"": ""пт"", ""per_source_seed"": 6388436183484544087}"
+kk-000365__kk,kk-000365,kk,False,0.0,{}
+kk-000365__ru,kk-000365,ru,True,0.6695652173913044,{}
+kk-000365__code_switched,kk-000365,code_switched,True,0.054545454545454564,{}
+kk-000365__letter_fold,kk-000365,letter_fold,True,0.07272727272727275,{}
+kk-000365__typo,kk-000365,typo,True,0.018181818181818188,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 48, ""before"": ""ал"", ""after"": ""ла"", ""per_source_seed"": 5865891299987661902}"
+kk-000366__kk,kk-000366,kk,False,0.0,{}
+kk-000366__ru,kk-000366,ru,True,0.86,{}
+kk-000366__code_switched,kk-000366,code_switched,True,0.1089108910891089,{}
+kk-000366__letter_fold,kk-000366,letter_fold,True,0.07843137254901966,{}
+kk-000366__typo,kk-000366,typo,True,0.019607843137254943,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 27, ""before"": ""са"", ""after"": ""ас"", ""per_source_seed"": 8394245738087686744}"
+kk-000367__kk,kk-000367,kk,False,0.0,{}
+kk-000367__ru,kk-000367,ru,True,0.83206106870229,{}
+kk-000367__code_switched,kk-000367,code_switched,True,0.16923076923076918,{}
+kk-000367__letter_fold,kk-000367,letter_fold,True,0.16393442622950816,{}
+kk-000367__typo,kk-000367,typo,True,0.016393442622950838,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 43, ""before"": ""ке"", ""after"": ""ек"", ""per_source_seed"": 10246937523391519182}"
+kk-000368__kk,kk-000368,kk,False,0.0,{}
+kk-000368__ru,kk-000368,ru,True,0.8048780487804879,{}
+kk-000368__code_switched,kk-000368,code_switched,True,0.22314049586776863,{}
+kk-000368__letter_fold,kk-000368,letter_fold,True,0.1694915254237288,{}
+kk-000368__typo,kk-000368,typo,True,0.016949152542372836,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 28, ""before"": ""уғ"", ""after"": ""ғу"", ""per_source_seed"": 15509896577124771291}"
+kk-000369__kk,kk-000369,kk,False,0.0,{}
+kk-000369__ru,kk-000369,ru,True,0.7457627118644068,{}
+kk-000369__code_switched,kk-000369,code_switched,True,0.07692307692307687,{}
+kk-000369__letter_fold,kk-000369,letter_fold,True,0.125,{}
+kk-000369__typo,kk-000369,typo,True,0.015625,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 55, ""before"": ""ір"", ""after"": ""рі"", ""per_source_seed"": 1843076588400533599}"
+kk-000370__kk,kk-000370,kk,False,0.0,{}
+kk-000370__ru,kk-000370,ru,True,0.7962962962962963,{}
+kk-000370__code_switched,kk-000370,code_switched,True,0.23529411764705888,{}
+kk-000370__letter_fold,kk-000370,letter_fold,True,0.16000000000000003,{}
+kk-000370__typo,kk-000370,typo,True,0.020000000000000018,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 36, ""before"": ""ес"", ""after"": ""се"", ""per_source_seed"": 18062186277237396499}"
+kk-000371__kk,kk-000371,kk,False,0.0,{}
+kk-000371__ru,kk-000371,ru,True,0.7523809523809524,{}
+kk-000371__code_switched,kk-000371,code_switched,True,0.25,{}
+kk-000371__letter_fold,kk-000371,letter_fold,True,0.1454545454545455,{}
+kk-000371__typo,kk-000371,typo,True,0.018181818181818188,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 23, ""before"": ""ан"", ""after"": ""на"", ""per_source_seed"": 7721943848862917214}"
+kk-000372__kk,kk-000372,kk,False,0.0,{}
+kk-000372__ru,kk-000372,ru,True,0.7777777777777778,{}
+kk-000372__code_switched,kk-000372,code_switched,True,0.3913043478260869,{}
+kk-000372__letter_fold,kk-000372,letter_fold,True,0.18181818181818177,{}
+kk-000372__typo,kk-000372,typo,True,0.030303030303030276,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 10, ""before"": ""өл"", ""after"": ""лө"", ""per_source_seed"": 3135144150498911693}"
+kk-000373__kk,kk-000373,kk,False,0.0,{}
+kk-000373__ru,kk-000373,ru,True,0.7981651376146789,{}
+kk-000373__code_switched,kk-000373,code_switched,True,0.18000000000000005,{}
+kk-000373__letter_fold,kk-000373,letter_fold,True,0.125,{}
+kk-000373__typo,kk-000373,typo,True,0.02083333333333337,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 41, ""before"": ""ол"", ""after"": ""ло"", ""per_source_seed"": 5766716389022435190}"
+kk-000374__kk,kk-000374,kk,False,0.0,{}
+kk-000374__ru,kk-000374,ru,True,0.7303370786516854,{}
+kk-000374__code_switched,kk-000374,code_switched,True,0.24137931034482762,{}
+kk-000374__letter_fold,kk-000374,letter_fold,True,0.1777777777777778,{}
+kk-000374__typo,kk-000374,typo,True,0.022222222222222254,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 10, ""before"": ""қа"", ""after"": ""ақ"", ""per_source_seed"": 9712563251748913372}"
+kk-000375__kk,kk-000375,kk,False,0.0,{}
+kk-000375__ru,kk-000375,ru,True,0.8389261744966443,{}
+kk-000375__code_switched,kk-000375,code_switched,True,0.14074074074074072,{}
+kk-000375__letter_fold,kk-000375,letter_fold,True,0.1029411764705882,{}
+kk-000375__typo,kk-000375,typo,True,0.014705882352941124,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 61, ""before"": ""ол"", ""after"": ""ло"", ""per_source_seed"": 12400027098925716724}"
+kk-000376__kk,kk-000376,kk,False,0.0,{}
+kk-000376__ru,kk-000376,ru,True,0.6808510638297872,{}
+kk-000376__code_switched,kk-000376,code_switched,True,0.2621359223300971,{}
+kk-000376__letter_fold,kk-000376,letter_fold,True,0.08695652173913049,{}
+kk-000376__typo,kk-000376,typo,True,0.021739130434782594,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 16, ""before"": ""па"", ""after"": ""ап"", ""per_source_seed"": 5709838001802552618}"
+kk-000377__kk,kk-000377,kk,False,0.0,{}
+kk-000377__ru,kk-000377,ru,True,0.8476190476190476,{}
+kk-000377__code_switched,kk-000377,code_switched,True,0.13043478260869568,{}
+kk-000377__letter_fold,kk-000377,letter_fold,True,0.14035087719298245,{}
+kk-000377__typo,kk-000377,typo,True,0.01754385964912286,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 28, ""before"": ""жа"", ""after"": ""аж"", ""per_source_seed"": 10021618358006514434}"
+kk-000378__kk,kk-000378,kk,False,0.0,{}
+kk-000378__ru,kk-000378,ru,True,0.8230088495575221,{}
+kk-000378__code_switched,kk-000378,code_switched,True,0.1578947368421053,{}
+kk-000378__letter_fold,kk-000378,letter_fold,True,0.052631578947368474,{}
+kk-000378__typo,kk-000378,typo,True,0.01754385964912286,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 16, ""before"": ""ас"", ""after"": ""са"", ""per_source_seed"": 14396729271703590100}"
+kk-000379__kk,kk-000379,kk,False,0.0,{}
+kk-000379__ru,kk-000379,ru,True,0.6571428571428571,{}
+kk-000379__code_switched,kk-000379,code_switched,True,0.21739130434782605,{}
+kk-000379__letter_fold,kk-000379,letter_fold,True,0.09090909090909094,{}
+kk-000379__typo,kk-000379,typo,True,0.030303030303030276,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 28, ""before"": ""ра"", ""after"": ""ар"", ""per_source_seed"": 6224656073085106232}"
+kk-000380__kk,kk-000380,kk,False,0.0,{}
+kk-000380__ru,kk-000380,ru,True,0.7777777777777778,{}
+kk-000380__code_switched,kk-000380,code_switched,True,0.26415094339622647,{}
+kk-000380__letter_fold,kk-000380,letter_fold,True,0.061224489795918324,{}
+kk-000380__typo,kk-000380,typo,True,0.020408163265306145,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 4, ""before"": ""ба"", ""after"": ""аб"", ""per_source_seed"": 9604168151193327347}"
+kk-000381__kk,kk-000381,kk,False,0.0,{}
+kk-000381__ru,kk-000381,ru,True,0.7321428571428572,{}
+kk-000381__code_switched,kk-000381,code_switched,True,0.26,{}
+kk-000381__letter_fold,kk-000381,letter_fold,True,0.12244897959183676,{}
+kk-000381__typo,kk-000381,typo,True,0.020408163265306145,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 5, ""before"": ""ег"", ""after"": ""ге"", ""per_source_seed"": 10241707761025170083}"
+kk-000382__kk,kk-000382,kk,False,0.0,{}
+kk-000382__ru,kk-000382,ru,True,0.8125,{}
+kk-000382__code_switched,kk-000382,code_switched,True,0.36,{}
+kk-000382__letter_fold,kk-000382,letter_fold,True,0.037735849056603765,{}
+kk-000382__typo,kk-000382,typo,True,0.018867924528301883,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 39, ""before"": ""рт"", ""after"": ""тр"", ""per_source_seed"": 17101932336545580426}"
+kk-000383__kk,kk-000383,kk,False,0.0,{}
+kk-000383__ru,kk-000383,ru,True,0.6701030927835052,{}
+kk-000383__code_switched,kk-000383,code_switched,True,0.21649484536082475,{}
+kk-000383__letter_fold,kk-000383,letter_fold,True,0.12,{}
+kk-000383__typo,kk-000383,typo,True,0.020000000000000018,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 28, ""before"": ""мп"", ""after"": ""пм"", ""per_source_seed"": 2463003562513249634}"
+kk-000384__kk,kk-000384,kk,False,0.0,{}
+kk-000384__ru,kk-000384,ru,True,0.7906976744186046,{}
+kk-000384__code_switched,kk-000384,code_switched,True,0.11578947368421055,{}
+kk-000384__letter_fold,kk-000384,letter_fold,True,0.15217391304347827,{}
+kk-000384__typo,kk-000384,typo,True,0.021739130434782594,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 2, ""before"": ""ні"", ""after"": ""ін"", ""per_source_seed"": 17761665938556781179}"
+kk-000385__kk,kk-000385,kk,False,0.0,{}
+kk-000385__ru,kk-000385,ru,True,0.7701149425287357,{}
+kk-000385__code_switched,kk-000385,code_switched,True,0.1724137931034483,{}
+kk-000385__letter_fold,kk-000385,letter_fold,True,0.1428571428571429,{}
+kk-000385__typo,kk-000385,typo,True,0.023809523809523836,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 34, ""before"": ""ст"", ""after"": ""тс"", ""per_source_seed"": 1772304565699040591}"
+kk-000386__kk,kk-000386,kk,False,0.0,{}
+kk-000386__ru,kk-000386,ru,True,0.7731958762886598,{}
+kk-000386__code_switched,kk-000386,code_switched,True,0.34782608695652173,{}
+kk-000386__letter_fold,kk-000386,letter_fold,True,0.0444444444444444,{}
+kk-000386__typo,kk-000386,typo,True,0.022222222222222254,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 8, ""before"": ""ар"", ""after"": ""ра"", ""per_source_seed"": 9246627460377460470}"
+kk-000387__kk,kk-000387,kk,False,0.0,{}
+kk-000387__ru,kk-000387,ru,True,0.7684210526315789,{}
+kk-000387__code_switched,kk-000387,code_switched,True,0.07999999999999996,{}
+kk-000387__letter_fold,kk-000387,letter_fold,True,0.14,{}
+kk-000387__typo,kk-000387,typo,True,0.020000000000000018,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 42, ""before"": ""еб"", ""after"": ""бе"", ""per_source_seed"": 9130226191293433821}"
+kk-000388__kk,kk-000388,kk,False,0.0,{}
+kk-000388__ru,kk-000388,ru,True,0.8085106382978724,{}
+kk-000388__code_switched,kk-000388,code_switched,True,0.1456310679611651,{}
+kk-000388__letter_fold,kk-000388,letter_fold,True,0.07999999999999996,{}
+kk-000388__typo,kk-000388,typo,True,0.020000000000000018,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 2, ""before"": ""те"", ""after"": ""ет"", ""per_source_seed"": 1162099933627646498}"
+kk-000389__kk,kk-000389,kk,False,0.0,{}
+kk-000389__ru,kk-000389,ru,True,0.7037037037037037,{}
+kk-000389__code_switched,kk-000389,code_switched,True,0.11904761904761907,{}
+kk-000389__letter_fold,kk-000389,letter_fold,True,0.11904761904761907,{}
+kk-000389__typo,kk-000389,typo,True,0.023809523809523836,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 19, ""before"": ""де"", ""after"": ""ед"", ""per_source_seed"": 5947305757266959052}"
+kk-000390__kk,kk-000390,kk,False,0.0,{}
+kk-000390__ru,kk-000390,ru,True,0.7333333333333334,{}
+kk-000390__code_switched,kk-000390,code_switched,True,0.3978494623655914,{}
+kk-000390__letter_fold,kk-000390,letter_fold,True,0.09523809523809523,{}
+kk-000390__typo,kk-000390,typo,True,0.023809523809523836,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 31, ""before"": ""те"", ""after"": ""ет"", ""per_source_seed"": 16106665723844975304}"
+kk-000391__kk,kk-000391,kk,False,0.0,{}
+kk-000391__ru,kk-000391,ru,True,0.9259259259259259,{}
+kk-000391__code_switched,kk-000391,code_switched,True,0.15555555555555556,{}
+kk-000391__letter_fold,kk-000391,letter_fold,True,0.15555555555555556,{}
+kk-000391__typo,kk-000391,typo,True,0.022222222222222254,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 7, ""before"": ""ту"", ""after"": ""ут"", ""per_source_seed"": 13880526436136426766}"
+kk-000392__kk,kk-000392,kk,False,0.0,{}
+kk-000392__ru,kk-000392,ru,True,0.8596491228070176,{}
+kk-000392__code_switched,kk-000392,code_switched,True,0.23076923076923073,{}
+kk-000392__letter_fold,kk-000392,letter_fold,True,0.1515151515151515,{}
+kk-000392__typo,kk-000392,typo,True,0.030303030303030276,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 6, ""before"": ""ға"", ""after"": ""ағ"", ""per_source_seed"": 8490162311985541131}"
+kk-000393__kk,kk-000393,kk,False,0.0,{}
+kk-000393__ru,kk-000393,ru,True,0.8095238095238095,{}
+kk-000393__code_switched,kk-000393,code_switched,True,0.12195121951219512,{}
+kk-000393__letter_fold,kk-000393,letter_fold,True,0.12195121951219512,{}
+kk-000393__typo,kk-000393,typo,True,0.024390243902439046,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 34, ""before"": ""ол"", ""after"": ""ло"", ""per_source_seed"": 7748704029733199845}"
+kk-000394__kk,kk-000394,kk,False,0.0,{}
+kk-000394__ru,kk-000394,ru,True,0.7431192660550459,{}
+kk-000394__code_switched,kk-000394,code_switched,True,0.12195121951219512,{}
+kk-000394__letter_fold,kk-000394,letter_fold,True,0.12903225806451613,{}
+kk-000394__typo,kk-000394,typo,True,0.016129032258064502,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 38, ""before"": ""де"", ""after"": ""ед"", ""per_source_seed"": 8851196204251141918}"
+kk-000395__kk,kk-000395,kk,False,0.0,{}
+kk-000395__ru,kk-000395,ru,True,0.7802197802197802,{}
+kk-000395__code_switched,kk-000395,code_switched,True,0.15217391304347827,{}
+kk-000395__letter_fold,kk-000395,letter_fold,True,0.1333333333333333,{}
+kk-000395__typo,kk-000395,typo,True,0.022222222222222254,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 10, ""before"": ""ды"", ""after"": ""ыд"", ""per_source_seed"": 2470070748177424721}"
+kk-000396__kk,kk-000396,kk,False,0.0,{}
+kk-000396__ru,kk-000396,ru,True,0.7727272727272727,{}
+kk-000396__code_switched,kk-000396,code_switched,True,0.2142857142857143,{}
+kk-000396__letter_fold,kk-000396,letter_fold,True,0.1428571428571429,{}
+kk-000396__typo,kk-000396,typo,True,0.023809523809523836,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 19, ""before"": ""ту"", ""after"": ""ут"", ""per_source_seed"": 10338922683337480609}"
+kk-000397__kk,kk-000397,kk,False,0.0,{}
+kk-000397__ru,kk-000397,ru,True,0.8961038961038961,{}
+kk-000397__code_switched,kk-000397,code_switched,True,0.12643678160919536,{}
+kk-000397__letter_fold,kk-000397,letter_fold,True,0.14634146341463417,{}
+kk-000397__typo,kk-000397,typo,True,0.024390243902439046,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 3, ""before"": ""ті"", ""after"": ""іт"", ""per_source_seed"": 4293397008903542769}"
+kk-000398__kk,kk-000398,kk,False,0.0,{}
+kk-000398__ru,kk-000398,ru,True,0.6607142857142857,{}
+kk-000398__code_switched,kk-000398,code_switched,True,0.2761904761904762,{}
+kk-000398__letter_fold,kk-000398,letter_fold,True,0.0980392156862745,{}
+kk-000398__typo,kk-000398,typo,True,0.019607843137254943,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 1, ""before"": ""ау"", ""after"": ""уа"", ""per_source_seed"": 14946983981920866390}"
+kk-000399__kk,kk-000399,kk,False,0.0,{}
+kk-000399__ru,kk-000399,ru,True,0.8024691358024691,{}
+kk-000399__code_switched,kk-000399,code_switched,True,0.12195121951219512,{}
+kk-000399__letter_fold,kk-000399,letter_fold,True,0.1428571428571429,{}
+kk-000399__typo,kk-000399,typo,True,0.023809523809523836,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 35, ""before"": ""бо"", ""after"": ""об"", ""per_source_seed"": 1022707302964179163}"
+kk-000400__kk,kk-000400,kk,False,0.0,{}
+kk-000400__ru,kk-000400,ru,True,0.7857142857142857,{}
+kk-000400__code_switched,kk-000400,code_switched,True,0.18181818181818177,{}
+kk-000400__letter_fold,kk-000400,letter_fold,True,0.10447761194029848,{}
+kk-000400__typo,kk-000400,typo,True,0.014925373134328401,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 60, ""before"": ""ол"", ""after"": ""ло"", ""per_source_seed"": 14245333204875693805}"
+kk-000401__kk,kk-000401,kk,False,0.0,{}
+kk-000401__ru,kk-000401,ru,True,0.6708860759493671,{}
+kk-000401__code_switched,kk-000401,code_switched,True,0.1392405063291139,{}
+kk-000401__letter_fold,kk-000401,letter_fold,True,0.05128205128205132,{}
+kk-000401__typo,kk-000401,typo,True,0.02564102564102566,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 1, ""before"": ""от"", ""after"": ""то"", ""per_source_seed"": 12585397781313359008}"
+kk-000402__kk,kk-000402,kk,False,0.0,{}
+kk-000402__ru,kk-000402,ru,True,0.7570093457943925,{}
+kk-000402__code_switched,kk-000402,code_switched,True,0.23076923076923073,{}
+kk-000402__letter_fold,kk-000402,letter_fold,True,0.12244897959183676,{}
+kk-000402__typo,kk-000402,typo,True,0.020408163265306145,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 25, ""before"": ""жа"", ""after"": ""аж"", ""per_source_seed"": 14110358696848363309}"
+kk-000403__kk,kk-000403,kk,False,0.0,{}
+kk-000403__ru,kk-000403,ru,True,0.7346938775510203,{}
+kk-000403__code_switched,kk-000403,code_switched,True,0.12,{}
+kk-000403__letter_fold,kk-000403,letter_fold,True,0.1428571428571429,{}
+kk-000403__typo,kk-000403,typo,True,0.020408163265306145,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 18, ""before"": ""ас"", ""after"": ""са"", ""per_source_seed"": 5172942931552298431}"
+kk-000404__kk,kk-000404,kk,False,0.0,{}
+kk-000404__ru,kk-000404,ru,True,0.792,{}
+kk-000404__code_switched,kk-000404,code_switched,True,0.042735042735042694,{}
+kk-000404__letter_fold,kk-000404,letter_fold,True,0.08620689655172409,{}
+kk-000404__typo,kk-000404,typo,True,0.017241379310344862,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 1, ""before"": ""ыз"", ""after"": ""зы"", ""per_source_seed"": 163111610485177230}"
+kk-000405__kk,kk-000405,kk,False,0.0,{}
+kk-000405__ru,kk-000405,ru,True,0.8813559322033898,{}
+kk-000405__code_switched,kk-000405,code_switched,True,0.28846153846153844,{}
+kk-000405__letter_fold,kk-000405,letter_fold,True,0.0980392156862745,{}
+kk-000405__typo,kk-000405,typo,True,0.019607843137254943,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 28, ""before"": ""ыт"", ""after"": ""ты"", ""per_source_seed"": 10732506611052326690}"
+kk-000406__kk,kk-000406,kk,False,0.0,{}
+kk-000406__ru,kk-000406,ru,True,0.7586206896551724,{}
+kk-000406__code_switched,kk-000406,code_switched,True,0.16129032258064513,{}
+kk-000406__letter_fold,kk-000406,letter_fold,True,0.08196721311475408,{}
+kk-000406__typo,kk-000406,typo,True,0.016393442622950838,"{""operation"": ""adjacent_transposition"", ""position_zero_based"": 56, ""before"": ""ле"", ""after"": ""ел"", ""per_source_seed"": 9261278403277067804}"

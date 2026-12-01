@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "checks": [
+    "empty_branch_exact_dense_full_order",
+    "positive_order_and_doc_id_ties_retained",
+    "zero_score_docs_receive_no_lexical_increment",
+    "all_positive_matches_original_full_rank_rrf"
+  ]
+}

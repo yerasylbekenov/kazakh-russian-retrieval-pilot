@@ -1,0 +1,28 @@
+{
+  "stage": "independent_ablation",
+  "started_utc": "2026-12-01T11:44:08.282010+00:00",
+  "script_sha256": "3742bdeab9ffaf02ec05032c7ef25f786f57bd8acb1b1f13fb9179a10205a9bd",
+  "script_snapshot": "analysis/revision3/code_snapshots/statistical_revision3_3742bdeab9ffaf02ec05032c7ef25f786f57bd8acb1b1f13fb9179a10205a9bd.py",
+  "plan_sha256": "67022e98d0b6f6a1e69cac261930c8f982bf55d8659a9945c69f32c4b0e84c95",
+  "primary_preserved_before": true,
+  "decision": "PASS",
+  "seconds": 0.7392992000095546,
+  "new_per_query_rows": 2025,
+  "new_aggregate_rows": 5,
+  "empty_lexical_queries": 353,
+  "russian_empty_lexical_queries": 269,
+  "bootstrap_replicates": 5000,
+  "bootstrap_seed": 20261204,
+  "descriptive_contrasts": 10,
+  "finished_utc": "2026-12-01T11:44:09.022125+00:00",
+  "primary_preserved_after": true,
+  "outputs_sha256": {
+    "analysis/revision3/ablation_verification.json": "c28966fe0e4b9ae655dd8711473bd1a7f31c73f7f07fe6c1c51ddca2a1f4a348",
+    "analysis/revision3/independent_ablation_per_query_metrics.csv": "0d3ae7e0bb064ce583130bbb2eff057435ad6a652e198986ca698640f34d2d4f",
+    "analysis/revision3/independent_ablation_metrics.csv": "f60245c85b2954b79673ec17ae8377eb829af0e0d310f93042ed5e603254b942",
+    "analysis/revision3/independent_ablation_top10.csv": "b897b30bf65d74fdc4bc69322beb5dc8d026e91636a733320cc0d656d7762a08",
+    "analysis/revision3/independent_ablation_branch_diagnostics.csv": "cc3362ca031d940edd58e8c802eec9ba7d363b80cdb435b6db2655432742e0ae",
+    "analysis/revision3/exploratory_paired_bootstrap.csv": "f0bd2ff94e7ee98828cea702711a215a533dc44f6b1bdb1dc0f7ab8d72716bd6",
+    "analysis/revision3/EXPLORATORY_ABLATION_REPORT.md": "2263c402423afdbfee33860d9cc9ca4ab7d01df9f311af341f87a32bab1a98b4"
+  }
+}

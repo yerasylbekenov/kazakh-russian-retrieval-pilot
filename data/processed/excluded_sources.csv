@@ -1,0 +1,2 @@
+source_id,reason,removed_conditions,decision_before_scores
+kk-000146,"Source greeting question occurs verbatim in its answer; excluded source group and answer document before any scoring, to meet the no-verbatim-query-in-index rule.",kk;ru;code_switched;letter_fold;typo,True

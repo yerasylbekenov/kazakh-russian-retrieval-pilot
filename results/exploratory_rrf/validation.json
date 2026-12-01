@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "self_test": {
+    "status": "PASS",
+    "checks": [
+      "empty_branch_exact_dense_full_order",
+      "positive_order_and_doc_id_ties_retained",
+      "zero_score_docs_receive_no_lexical_increment",
+      "all_positive_matches_original_full_rank_rrf"
+    ]
+  },
+  "empty_branch_identity": {
+    "all_conditions_empty_branch_queries": 353,
+    "all_empty_branch_full_ranking_equals_e5": true,
+    "russian_empty_lexical_queries": 269,
+    "russian_empty_full_ranking_equals_e5": 269,
+    "russian_expected269_verified": true,
+    "original_full_rank_score_reconstruction_exact": true
+  },
+  "primary_artifacts_unchanged": true,
+  "primary_artifact_count": 40,
+  "per_query_metric_rows": 2025,
+  "comparison_per_query_rows": 6075,
+  "aggregate_condition_rows": 5,
+  "raw_top10_rows": 20250,
+  "new_model_inference_performed": false,
+  "new_latency_claims": false
+}

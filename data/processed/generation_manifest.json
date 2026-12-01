@@ -1,0 +1,10 @@
+{
+  "dataset_revision": "c687381ed78d59de46eb9f4640dfb8e85c90a69a",
+  "raw_source_sha256": "6cf75775366d05da57a2ccf3daafa69947875faea22de455ca089f7d68d88cd2",
+  "generation": "Agent 2 authored Russian translations and controlled mixed-language variants in this session; exact strings frozen in agent_variants.tsv. No translation API/model used.",
+  "language_validation": "No independent human linguistic validation; both conditions provisional. Agent self-check is not human review.",
+  "code_switching": "Controlled lexical/clausal replacements and discourse insertions, not sampled authentic code-switching. Kazakh case endings attached to Russian stems may be unnatural.",
+  "generated_artifact_sha256": "aed12d42eccd03146a38891af60969f3f6c1556507a220faaf2316ab8a14b420",
+  "seed": 20261201,
+  "human_validated": false
+}

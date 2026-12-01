@@ -1,0 +1,190 @@
+{
+  "dataset": "mangi-llm/kazakh-customer-support-qa",
+  "revision": "c687381ed78d59de46eb9f4640dfb8e85c90a69a",
+  "license": "CC-BY-4.0",
+  "seed": 20261201,
+  "source_records": 406,
+  "evaluation_source_records": 405,
+  "excluded_sources": {
+    "kk-000146": "Source greeting question occurs verbatim in its answer; excluded source group and answer document before any scoring, to meet the no-verbatim-query-in-index rule."
+  },
+  "unique_answers_normalized": 405,
+  "queries": 2025,
+  "qrels": 2025,
+  "domains": {
+    "banking": 141,
+    "telecom": 75,
+    "service_center": 58,
+    "sales": 47,
+    "support": 68,
+    "billing": 16
+  },
+  "raw_domains": {
+    "banking": 141,
+    "telecom": 75,
+    "service_center": 58,
+    "sales": 47,
+    "support": 69,
+    "billing": 16
+  },
+  "subdomains": {
+    "account": 17,
+    "cards": 25,
+    "transfers": 15,
+    "payments": 8,
+    "deposits": 12,
+    "loans": 21,
+    "terminology": 37,
+    "security": 8,
+    "tariff": 15,
+    "internet": 14,
+    "sim": 10,
+    "roaming": 6,
+    "billing": 9,
+    "repair": 17,
+    "orders": 12,
+    "returns": 8,
+    "negotiation": 20,
+    "objection": 9,
+    "process": 9,
+    "general": 49,
+    "privacy": 7,
+    "bot_policy": 12,
+    "exchange": 6,
+    "app": 1,
+    "mortgage": 6,
+    "investments": 5,
+    "devices": 6,
+    "tv": 4,
+    "warranty": 4,
+    "installation": 4,
+    "loyalty": 4,
+    "onboarding": 5,
+    "upsell": 4,
+    "technical": 6,
+    "feedback": 4,
+    "accessibility": 4,
+    "subscriptions": 2
+  },
+  "domain_subdomain_pairs": 40,
+  "unique_intents": 405,
+  "field_presence_raw": {
+    "answer": 406,
+    "domain": 406,
+    "id": 406,
+    "intent": 406,
+    "lang": 406,
+    "question": 406,
+    "question_variants": 222,
+    "slots": 406,
+    "subdomain": 406,
+    "tags": 222,
+    "type": 222
+  },
+  "required_null_counts_raw": {
+    "id": 0,
+    "lang": 0,
+    "domain": 0,
+    "subdomain": 0,
+    "intent": 0,
+    "question": 0,
+    "answer": 0,
+    "slots": 0
+  },
+  "required_empty_string_counts_raw": {
+    "id": 0,
+    "lang": 0,
+    "domain": 0,
+    "subdomain": 0,
+    "intent": 0,
+    "question": 0,
+    "answer": 0,
+    "slots": 0
+  },
+  "duplicate_counts_normalized": {
+    "question": 0,
+    "answer": 0,
+    "intent": 0
+  },
+  "near_duplicate_pairs": {
+    "question": 18,
+    "answer": 0
+  },
+  "verbatim_question_in_answer_pairs": 0,
+  "source_relevant_question_in_answer": 0,
+  "questions_with_higher_other_token_overlap": 311,
+  "records_with_slots": 112,
+  "slot_counts": {
+    "ORG": 100,
+    "CHANNEL": 1,
+    "TARIFF": 5,
+    "ORDER_ID": 1,
+    "AMOUNT": 2,
+    "DATE": 3,
+    "CONTACT": 1
+  },
+  "source_question_variants_excluded": 228,
+  "perturbations": {
+    "kk": {
+      "n": 405,
+      "changed": 0,
+      "no_op": 405,
+      "mean_character_change_fraction": 0.0
+    },
+    "ru": {
+      "n": 405,
+      "changed": 405,
+      "no_op": 0,
+      "mean_character_change_fraction": 0.7357029049628712
+    },
+    "code_switched": {
+      "n": 405,
+      "changed": 405,
+      "no_op": 0,
+      "mean_character_change_fraction": 0.21342810930543515
+    },
+    "letter_fold": {
+      "n": 405,
+      "changed": 383,
+      "no_op": 22,
+      "mean_character_change_fraction": 0.10608787239736198
+    },
+    "typo": {
+      "n": 405,
+      "changed": 405,
+      "no_op": 0,
+      "mean_character_change_fraction": 0.027935641544196567
+    }
+  },
+  "human_review_source_groups": 30,
+  "human_review_rows": 150,
+  "human_validation_completed": false,
+  "fold_mapping": {
+    "ә": "а",
+    "ғ": "г",
+    "қ": "к",
+    "ң": "н",
+    "ө": "о",
+    "ұ": "у",
+    "ү": "у",
+    "һ": "х",
+    "і": "и",
+    "Ә": "А",
+    "Ғ": "Г",
+    "Қ": "К",
+    "Ң": "Н",
+    "Ө": "О",
+    "Ұ": "У",
+    "Ү": "У",
+    "Һ": "Х",
+    "І": "И"
+  },
+  "hashes": {
+    "data/raw/dataaqparatfullemes.jsonl": "6cf75775366d05da57a2ccf3daafa69947875faea22de455ca089f7d68d88cd2",
+    "data/raw/README_source.md": "083ad8f5b417abc785c09f5d692ab42189a210d72b25303600e3bb2730e0e7d3",
+    "data/processed/agent_variants.tsv": "aed12d42eccd03146a38891af60969f3f6c1556507a220faaf2316ab8a14b420",
+    "data/queries.csv": "6062da77e9421bc13ca7970f13f6ca49a13bbe06f3f64141dba408e5baae4dde",
+    "data/corpus.jsonl": "02b5ccd5b368236b4eeb8fbce540f5466caa8c9d3dda6736fc0b99efed37b9ed",
+    "data/qrels.csv": "f700e0160fcb98f393e4296e71b0d37f1dba81393f60a9e9ccd866801e63ea08"
+  }
+}

@@ -1,0 +1,19 @@
+field,source_id_a,source_id_b,similarity,same_domain,text_a,text_b,relevance_status
+question,kk-000007,kk-000231,0.8157894736842105,True,Шетел валютасында шот ашуға бола ма?,Несиені шетел валютасында алуға бола ма?,unjudged_alternative_not_assumed_relevant
+question,kk-000024,kk-000188,0.8059701492537313,True,Картаны шетелде қолдануға бола ма?,Картаны телефонға қосуға бола ма?,unjudged_alternative_not_assumed_relevant
+question,kk-000042,kk-000229,0.9292929292929293,True,"Несиені мерзімінен бұрын жапсам, айыппұл бар ма?","Несиені мерзімінен бұрын жапсам, айыппұл салына ма?",unjudged_alternative_not_assumed_relevant
+question,kk-000053,kk-000089,0.8148148148148148,False,IBAN деген не?,MNP деген не?,unjudged_alternative_not_assumed_relevant
+question,kk-000053,kk-000092,0.8888888888888888,False,IBAN деген не?,APN деген не?,unjudged_alternative_not_assumed_relevant
+question,kk-000053,kk-000120,0.8148148148148148,False,IBAN деген не?,RMA деген не?,unjudged_alternative_not_assumed_relevant
+question,kk-000053,kk-000121,0.8148148148148148,False,IBAN деген не?,SLA деген не?,unjudged_alternative_not_assumed_relevant
+question,kk-000089,kk-000090,0.8148148148148148,True,MNP деген не?,eSIM деген не?,unjudged_alternative_not_assumed_relevant
+question,kk-000089,kk-000092,0.8461538461538461,True,MNP деген не?,APN деген не?,unjudged_alternative_not_assumed_relevant
+question,kk-000089,kk-000120,0.8461538461538461,False,MNP деген не?,RMA деген не?,unjudged_alternative_not_assumed_relevant
+question,kk-000090,kk-000120,0.8148148148148148,False,eSIM деген не?,RMA деген не?,unjudged_alternative_not_assumed_relevant
+question,kk-000090,kk-000121,0.8148148148148148,False,eSIM деген не?,SLA деген не?,unjudged_alternative_not_assumed_relevant
+question,kk-000092,kk-000120,0.8461538461538461,False,APN деген не?,RMA деген не?,unjudged_alternative_not_assumed_relevant
+question,kk-000092,kk-000121,0.8461538461538461,False,APN деген не?,SLA деген не?,unjudged_alternative_not_assumed_relevant
+question,kk-000099,kk-000110,0.8627450980392157,True,Жөндеу қанша уақыт алады?,Жеткізу қанша уақыт алады?,unjudged_alternative_not_assumed_relevant
+question,kk-000120,kk-000121,0.8461538461538461,True,RMA деген не?,SLA деген не?,unjudged_alternative_not_assumed_relevant
+question,kk-000192,kk-000234,0.8913043478260869,True,Жіберілген аударымды кері қайтаруға бола ма?,Жіберіп қойған аударымды кері қайтаруға бола ма?,unjudged_alternative_not_assumed_relevant
+question,kk-000268,kk-000273,0.86,True,Студенттерге арналған жеңілдетілген тариф бар ма?,Зейнеткерлерге арналған жеңілдетілген тариф бар ма?,unjudged_alternative_not_assumed_relevant

@@ -1,0 +1,7 @@
+model,latency_median_ms,equal_condition_mrr_at_10,source
+bm25,0.0528,0.2197650401724476,unchanged_original_quiet_benchmark; no_ablation_latency
+word_tfidf,1.3318,0.2175663335292965,unchanged_original_quiet_benchmark; no_ablation_latency
+char_tfidf,2.4759,0.3449696257103664,unchanged_original_quiet_benchmark; no_ablation_latency
+e5_small,42.926,0.36133940819126004,unchanged_original_quiet_benchmark; no_ablation_latency
+bge_m3,83.9293,0.6563570448755633,unchanged_original_quiet_benchmark; no_ablation_latency
+hybrid_rrf,45.5037,0.31992024299431704,unchanged_original_quiet_benchmark; no_ablation_latency

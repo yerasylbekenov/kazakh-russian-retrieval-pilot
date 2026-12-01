@@ -1,0 +1,23 @@
+{
+  "started_utc": "2026-12-01T11:40:03.898878+00:00",
+  "finished_utc": "2026-12-01T11:40:05.522150+00:00",
+  "offline_analysis_wall_s": 1.6293250999879092,
+  "note": "Offline cache analysis elapsed time, NOT query latency or new model inference time",
+  "output_sha256": {
+    "branch_and_tie_summary.csv": "bc13b199025b1a9e0bcbbd42fa8b60a3d8bdbba1241ce0e14ddd67d3f3b239b6",
+    "comparison_metrics.csv": "b0ab2aea5f1152ffb5edaf38e45aa0bbbfa45cc7ba6948bd46301a4cc3e64e0d",
+    "comparison_per_query_metrics.csv": "94960ecde43b23b4715228e03e149e8e677634a53e50c5664ff1f9cedf9eb81f",
+    "condition_differences.csv": "159dc853889eaf862497384a487f3566c5c0f52572636a03aba0e3701d98cb5b",
+    "config.json": "47361df8cd9aa0054265f15b5843a745434d535802e1cc0691088851dcf61ee5",
+    "metrics.csv": "c288266afbbf15b3a62cbf4f179026c0d8701c2a9c2ac10969204447b193566a",
+    "overall_metrics.csv": "6fc77ed969e237b2ce23c5d004bd8369f3b430bfea0432f4f391a20a4b71c33c",
+    "per_query_metrics.csv": "1b53a582dea3cf011780669681c09f1d7513f522df586ca0dd9a8e931b6436f4",
+    "primary_snapshot_after.json": "d4ed0ca073d706a928a322d381823da05353b58517c9be54eae693d5e756946f",
+    "primary_snapshot_before.json": "d4ed0ca073d706a928a322d381823da05353b58517c9be54eae693d5e756946f",
+    "query_diagnostics.csv": "6ad4cc5acd28d3c5e08cf08a662b207b2e3c87a7be45338b2307e4818f51689b",
+    "raw/rankings.csv": "b15a951519fa1194e93984afd304492eeea8d452a0d58a2859052b0e8e355e07",
+    "raw/scores.npz": "c13193945c1c10c56560cccae5e73d0c4ab3d5b834197fdaf2cdf22f26f5ea9b",
+    "self_test.json": "86c57a29e0866a66fb7f0f78de43c2182ca08f608d4ac3da16c27c6388a6c9af",
+    "validation.json": "7f0e6965748202312c94d4193d6929452ba6894fa62b8078658f7d9910609024"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "human_review_performed": false,
+  "all_rows": 810,
+  "sample_rows": 150,
+  "sample_source_groups": 75,
+  "sample_allocation": {
+    "banking": 26,
+    "telecom": 14,
+    "service_center": 11,
+    "sales": 9,
+    "support": 12,
+    "billing": 3
+  },
+  "seed": 20261206,
+  "sampling": "domain-proportional largest-remainder source allocation; both language conditions kept together; no performance information used",
+  "original_review_sample": "data/human_review_sample.csv unchanged (30 groups x all five conditions)",
+  "example_source": "kk-000001, first retained source, no score-based selection",
+  "files": {
+    "human_review/language_review_all_810.csv": "2b391464dc56debca390d1b2ae9108b149f7c4ed63fba59d583fd70ad8c879e6",
+    "human_review/language_review_sample_150.csv": "7372ca92e94381b66fdb5d09432b7c8a48b8088389d68172963ff151e2564374",
+    "agents/lead/revision3/example_query_group.csv": "0334a3420f8b5f2a0051513b04ece191a80708ba7c949fb072f2226b4619679d"
+  }
+}

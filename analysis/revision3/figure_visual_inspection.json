@@ -1,0 +1,17 @@
+{
+  "actual_reviewer": "Agent4 /root/statistics",
+  "utc": "2026-12-01T11:45:59.849319+00:00",
+  "decision": "PASS",
+  "method": "Both final revision PNGs opened with view_image and inspected after generation. PDF/SVG share the same plotting canvas.",
+  "observations": [
+    "Figure1 has point estimates and vertical intervals with no connecting lines",
+    "All five condition labels readable; Letter folding consistent",
+    "Figure2 contains only the original six measured method coordinates",
+    "No ablation latency point, clipped text or overlapping labels",
+    "No repeated language-validation asterisks; manuscript retains the shared footnote and methods/limitations disclosure"
+  ],
+  "figure_sha256": {
+    "analysis/revision3/figures/effectiveness.png": "ae89365a5850ac45068c139f5d16d81898baf031ed687c9a63b3808c575452e1",
+    "analysis/revision3/figures/latency_tradeoff.png": "011bfb15760fd47dfa9467f0b386a5443168eab6b64726ae5d60506c5606cd60"
+  }
+}

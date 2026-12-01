@@ -1,0 +1,27 @@
+{
+  "decision": "PASS",
+  "checks": {
+    "inputs_and_data_hashes_match": true,
+    "fixed_k60_equal_weights": true,
+    "no_inference_or_latency_claim": true,
+    "all_full_scores_match": true,
+    "all_top10_rankings_match": true,
+    "all_raw_top10_scores_match": true,
+    "all_per_query_metrics_match": true,
+    "all_aggregate_metrics_match": true,
+    "all_query_metadata_match": true,
+    "all_empty_branches_equal_e5_full_ranking": true,
+    "russian_empty_branch_count_is269": true,
+    "all_empty_branch_count_is353": true
+  },
+  "queries": 2025,
+  "top10_rows": 20250,
+  "empty_lexical_queries": 353,
+  "russian_empty_lexical_queries": 269,
+  "russian_empty_full_ranking_equals_e5": 269,
+  "max_full_score_error": 0.0,
+  "max_rounded_per_query_metric_error": 4.583555757164959e-13,
+  "primary_files_unchanged": true,
+  "input_config_sha256": "47361df8cd9aa0054265f15b5843a745434d535802e1cc0691088851dcf61ee5",
+  "engineer_manifest_sha256": "def54807d1f3d22625e05371692a9965076aa690cf871da33f57f3a5827973c1"
+}

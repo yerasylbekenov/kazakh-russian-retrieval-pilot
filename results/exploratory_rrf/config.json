@@ -1,0 +1,46 @@
+{
+  "label": "AUTHOR-REQUESTED POSTHOC EXPLORATORY ABLATION",
+  "started_utc": "2026-12-01T11:40:03.898878+00:00",
+  "client_timezone": "Asia/Qyzylorda",
+  "client_local_datetime": "2026-12-01T16:40:04.476015+05:00",
+  "primary_protocol_modified": false,
+  "primary_results_replaced": false,
+  "lexical_branch": "Only BM25 score>0 documents, maintaining descending score/doc_id order; one-based positive ranks",
+  "dense_branch": "All documents in cached E5 descending-score/doc_id order",
+  "rrf_k": 60,
+  "weights": [
+    1,
+    1
+  ],
+  "selection_or_tuning": "No parameter sweep; the author specified this single ablation after primary results",
+  "conditions": [
+    "code_switched",
+    "kk",
+    "letter_fold",
+    "ru",
+    "typo"
+  ],
+  "source_count": 405,
+  "query_count": 2025,
+  "document_count": 405,
+  "human_linguistic_validation_completed": false,
+  "new_model_inference_performed": false,
+  "new_query_latency_measured": false,
+  "input_sha256": {
+    "results/raw/bm25_scores.npz": "4123404767cbc2fcdf0fec83648f1ed26df6ac891ee9a29fef28fe6b96ee8a75",
+    "results/raw/e5_small_scores.npz": "a6d89dca933758e2f47ae3ac7c5cd9ea0fe9ee0b76c8ed8df296b323ff3780bc",
+    "results/raw/hybrid_rrf_scores.npz": "6a3c287a884b6daf1d3b3a67067f22af7cd883b9ce5276df5e2d1ee67cb23f42"
+  },
+  "data_sha256": {
+    "data/queries.csv": "6062da77e9421bc13ca7970f13f6ca49a13bbe06f3f64141dba408e5baae4dde",
+    "data/corpus.jsonl": "02b5ccd5b368236b4eeb8fbce540f5466caa8c9d3dda6736fc0b99efed37b9ed",
+    "data/qrels.csv": "f700e0160fcb98f393e4296e71b0d37f1dba81393f60a9e9ccd866801e63ea08"
+  },
+  "new_script_sha256": "5f380aa20fff7b94a120bc7364bfdab358ff0df51d516a149689f9f78b39b516",
+  "metric_code_sha256": "2ce42612c987994f955f96c87320801f0e82b45df78cc5a662b2807f0bbc1d8f",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "versions": {
+    "numpy": "2.3.5",
+    "pandas": "3.0.1"
+  }
+}
