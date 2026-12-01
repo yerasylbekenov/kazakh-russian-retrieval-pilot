@@ -1,9 +1,9 @@
 # Kazakh–Russian intended-answer retrieval pilot
 
 Code, public data, frozen AI-assisted query variants and measured results for a
-controlled customer-support answer-retrieval pilot. The public source has406 QA
-pairs; one literal-overlap greeting was excluded before scoring, leaving405
-answer documents and 2,025queries across five matched conditions.
+controlled customer-support answer-retrieval pilot. The public source has 406 QA
+pairs; one literal-overlap greeting was excluded before scoring, leaving 405
+answer documents and 2,025 queries across five matched conditions.
 
 ## Scope and provenance
 
@@ -47,7 +47,7 @@ full scores and individual timing calls are in results/raw/.
 
 An explicitly post-hoc ablation in results/exploratory_rrf/ excludes zero-score
 BM25 documents from the lexical fusion list. Russian MRR@10 changes from
-0.201002 to 0.375346, below E5's0.413478; all conditions and unfavorable outcomes
+0.201002 to 0.375346, below E5's 0.413478; all conditions and unfavorable outcomes
 are retained. The original evidence has not been replaced. analysis/revision3/
 contains independent reconstruction, descriptive paired intervals, refined
 99,999-draw estimates for the original 15-test family and revised figures.
@@ -55,8 +55,9 @@ contains independent reconstruction, descriptive paired intervals, refined
 ## Licensing and publication status
 
 Original public data and their attributed modifications retain CC BY 4.0.
-The project code license is awaiting an explicit choice from the contributor;
-no additional code-license grant is asserted by this snapshot. Model licenses
+Project code is licensed under MIT (see LICENSE), as selected by the contributor.
+The dataset and derived query/result data remain under CC BY 4.0 with attribution.
+Model licenses
 are declared MIT by their respective repositories; weights are not bundled.
 This is a research-artifact release, not journal acceptance or human linguistic
 validation. Real author/declaration metadata and a Zenodo deposit remain separate.
