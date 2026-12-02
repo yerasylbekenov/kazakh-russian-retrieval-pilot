@@ -1,0 +1,2 @@
+2026-12-01 16:40:03,969 INFO Author-requested posthoc positive-only BM25 RRF ablation; no inference or latency measurement
+2026-12-01 16:40:05,748 INFO Completed: 2025 query rows, five condition aggregates; Russian empty branches=269, exact E5 identity=269; primary unchanged

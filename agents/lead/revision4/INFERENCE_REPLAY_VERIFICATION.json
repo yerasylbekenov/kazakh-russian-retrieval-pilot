@@ -1,0 +1,69 @@
+{
+  "completed_utc": "2026-12-02T05:39:05.055023+00:00",
+  "decision": "PASS",
+  "checks": {
+    "bm25_top10": true,
+    "word_tfidf_top10": true,
+    "char_tfidf_top10": true,
+    "e5_small_top10": true,
+    "bge_m3_top10": true,
+    "hybrid_rrf_top10": true,
+    "all180_primary_aggregate_metric_cells_match": true,
+    "all12150_query_metric_rows_match": true,
+    "all43_primary_bytes_unchanged": true
+  },
+  "models": {
+    "bm25": {
+      "scores": 820125,
+      "all_scores_exact": true,
+      "max_absolute_score_difference": 0.0,
+      "all_top10_ranks_match": true,
+      "top10_rows": 20250,
+      "metadata_sha256": "cae9144d75a040189c27615ae3de96d12ca32310deb7ec56bcf4cea7fc84c968"
+    },
+    "word_tfidf": {
+      "scores": 820125,
+      "all_scores_exact": true,
+      "max_absolute_score_difference": 0.0,
+      "all_top10_ranks_match": true,
+      "top10_rows": 20250,
+      "metadata_sha256": "646bd4d1e3d391c466e5c20dfc3dec2ac892c1d5416b4b525f2781fef33a7fbb"
+    },
+    "char_tfidf": {
+      "scores": 820125,
+      "all_scores_exact": true,
+      "max_absolute_score_difference": 0.0,
+      "all_top10_ranks_match": true,
+      "top10_rows": 20250,
+      "metadata_sha256": "5cd567f847cf02098dd4718645a272cf9c68ae65313411b87faad1cde5db275a"
+    },
+    "e5_small": {
+      "scores": 820125,
+      "all_scores_exact": true,
+      "max_absolute_score_difference": 0.0,
+      "all_top10_ranks_match": true,
+      "top10_rows": 20250,
+      "metadata_sha256": "f147156c41ebf7a7dbfaecccc511b39ca6d665bfdf05e9cd8b9fa088c52c922e"
+    },
+    "bge_m3": {
+      "scores": 820125,
+      "all_scores_exact": true,
+      "max_absolute_score_difference": 0.0,
+      "all_top10_ranks_match": true,
+      "top10_rows": 20250,
+      "metadata_sha256": "a33cae93c67a4ff56da4ee0974feb9194835c0c6b8af6d454602c9ba646b0279"
+    },
+    "hybrid_rrf": {
+      "scores": 820125,
+      "all_scores_exact": true,
+      "max_absolute_score_difference": 0.0,
+      "all_top10_ranks_match": true,
+      "top10_rows": 20250,
+      "metadata_sha256": "e81ffed70ae07759fa7ed229608ce14b1dbb3d3032207897c1187ec0f5b23050"
+    }
+  },
+  "fresh_model_calls": 12150,
+  "primary_latency_calls_not_replaced": 36450,
+  "interpretation": "AI-operated computational replay; not human/manual verification. Fresh one-pass timings are verification-only and do not replace the original reported three-pass timings.",
+  "script_sha256": "abf778dce0008c6f4428ea912a9e93f02c672408f9ffe6e5678b08e787511fab"
+}

@@ -1,0 +1,98 @@
+{
+  "seed": 20261201,
+  "config_sha256": "d2814e03dff4d4ba162e752c72adf71d09504aa02ee94db97d1023674651be43",
+  "protocol_sha256": "efed767cf53d487dda71b1861e366eab91a4564073dff597c76104957a872cde",
+  "protocol_amendment_sha256": {
+    "configs\\PROTOCOL_AMENDMENT_1.md": "0fd3839e80c9c45a68b8ad9e667117c911d60fd0174e05bc48c54ed01171d5b1",
+    "configs\\PROTOCOL_AMENDMENT_2.md": "c480ef48f7fc75a042bc0177ad08f40566067e9a6ba444764a0de94bf897f49e"
+  },
+  "data_sha256": {
+    "corpus": "02b5ccd5b368236b4eeb8fbce540f5466caa8c9d3dda6736fc0b99efed37b9ed",
+    "queries": "6062da77e9421bc13ca7970f13f6ca49a13bbe06f3f64141dba408e5baae4dde",
+    "qrels": "f700e0160fcb98f393e4296e71b0d37f1dba81393f60a9e9ccd866801e63ea08"
+  },
+  "corpus_order_hash": "3c5ce79fa7937d9defbc2848a63ea155a873dff5f69ca321929b47ef70095257",
+  "query_order_hash": "2364ca8fc99eda8c2135679da1b76db48429d3a600bf54c8459ad49f493211cb",
+  "environment": {
+    "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+    "python_executable": "C:\\Users\\beken\\Documents\\ChatGPT\\CASJ\\.venv\\Scripts\\python.exe",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "logical_cpu_count": 12,
+    "packages": {
+      "torch": "2.6.0+cu124",
+      "transformers": "4.51.3",
+      "numpy": "2.3.5",
+      "scipy": "1.15.2",
+      "pandas": "3.0.1",
+      "scikit-learn": "1.6.1",
+      "huggingface-hub": "0.30.2",
+      "PyYAML": "6.0.2",
+      "safetensors": "0.5.3",
+      "sentencepiece": "0.2.0"
+    },
+    "thread_environment": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "TOKENIZERS_PARALLELISM": "false",
+      "CUBLAS_WORKSPACE_CONFIG": ":4096:8"
+    },
+    "torch_cuda_version": "12.4",
+    "cuda_available": true,
+    "gpu": {
+      "name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+      "memory_bytes": 6438780928,
+      "capability": [
+        8,
+        9
+      ]
+    }
+  },
+  "code_sha256": {
+    "src\\retrievers\\__init__.py": "b7bf4b26c9878a54db439b87963d200f841af3e92bc9ed627d96ed3dd83b5708",
+    "src\\retrievers\\common.py": "6d362c6432244f3cda6a7f50fa60b31f4d6eafde0a79d163eb3c6fc11b9675d7",
+    "src\\retrievers\\dense.py": "c7207d987e7dcaa191068632abe049351014c91a9241896251f2f7ad81c3300e",
+    "src\\retrievers\\hybrid.py": "8905ad670ccdc439f6e41bdd0317b3f02727764ea2de72cd968db59ca3fd5206",
+    "src\\retrievers\\lexical.py": "f64a61486cfc961ccd769832f1755e840d12d858526fc0cad9921dee61960711",
+    "src\\run_experiments.py": "23a01d86000f3ffb6d562d044181bbae4371fbb833dfccfeea3e65ddd4ad9445",
+    "src\\evaluate.py": "2ce42612c987994f955f96c87320801f0e82b45df78cc5a662b2807f0bbc1d8f"
+  },
+  "model": "bm25",
+  "run_id": "20261202T053057870584Z",
+  "started_utc": "2026-12-02T05:31:12.287590+00:00",
+  "status": "complete",
+  "device": "cpu",
+  "precision": "float64",
+  "model_load_s": 0.0,
+  "index_time_s": 0.07295439999870723,
+  "setup_total_s": 0.07407179999427171,
+  "implementation": {
+    "token_pattern": "(?u)\\b\\w\\w+\\b",
+    "k1": 1.2,
+    "b": 0.75,
+    "idf": "log(1+(N-df+0.5)/(df+0.5))",
+    "vocabulary_size": 2695,
+    "mean_document_tokens": 20.40246913580247,
+    "fit_on": "answers_only",
+    "cache_hit": false
+  },
+  "passes": 1,
+  "warmup_queries": 10,
+  "query_count": 2025,
+  "source_count": 405,
+  "document_count": 405,
+  "timing_context": "revision4_verification_only",
+  "latency_valid_for_publication": false,
+  "model_loading_includes_network": false,
+  "latency_includes": "tokenization, query encoding, exact full-corpus cosine/BM25 scoring, full stable sort; hybrid recomputes both branches and fusion",
+  "latency_excludes": "model loading, corpus indexing, file I/O and metric calculation",
+  "finished_utc": "2026-12-02T05:31:12.845460+00:00",
+  "ranking_change_count_across_repeated_calls": 0,
+  "truncation": {},
+  "raw_sha256": {
+    "bm25_latency.csv": "ee4c3edb6f9366bd3e7f632163a958880bca6ded62cd7accdc0232d343d02146",
+    "bm25_rankings.csv": "c637189d0abd769488fcd6543c82100cf4824a56c191457043dc73d07da7dbc8",
+    "bm25_scores.npz": "4123404767cbc2fcdf0fec83648f1ed26df6ac891ee9a29fef28fe6b96ee8a75"
+  }
+}

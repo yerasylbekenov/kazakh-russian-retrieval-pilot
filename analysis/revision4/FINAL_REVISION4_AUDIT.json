@@ -1,0 +1,36 @@
+{
+  "decision": "PASS",
+  "client_date": "2026-12-02",
+  "finalized_utc": "2026-12-02T05:48:39.254717+00:00",
+  "actual_automated_rechecks": true,
+  "human_manual_validation": false,
+  "table3_reproduced_from_full_scores_and_fresh_bootstrap": true,
+  "figure2_means_reproduced_from_full_scores": true,
+  "domain_weighted_bge_reproduced_from_full_scores": true,
+  "positive_Russian_queries": 136,
+  "empty_Russian_queries": 269,
+  "positive_filtered_minus_e5": -0.1135562558356676,
+  "example_ids": [
+    "kk-000275__ru",
+    "kk-000216__ru"
+  ],
+  "query_text_roundtrip_verified": true,
+  "public_audit": false,
+  "protected_manifest_file_count": 97,
+  "present_preserved_path_count": 97,
+  "allowed_absent_private_files": [],
+  "all_required_present_files_preserved": true,
+  "all97_original_v3_files_preserved": true,
+  "code_sha256": "52d99f44c431b471adfa1feaa95a996689cc79f03876f7065a6736cea46eaec7",
+  "report_script_sha256": "e92b5881e3c6682b49d72d4b0359f4e7fec1cdebfa3263ca494297efa6d81625",
+  "artifacts_sha256": {
+    "analysis/revision4/STATISTICAL_RECHECK_REPORT.md": "dd47dadfb6734d8aee556828181f8bcd723b7fe163822b5756d905c9d9b59f0e",
+    "analysis/revision4/russian_positive136_querywise.csv": "775eabd26014133360dcdbce82e2b22f5b766cebaa424d740b65ba272de0db50",
+    "analysis/revision4/russian_subgroup_summary.csv": "7798fd4adf9b2cd70940d5da0021239732768cd8f164def92ad68978b1e2dcd1",
+    "analysis/revision4/two_illustrative_token_examples.csv": "759c1159a70ea9798068c8217eaaf4875cca4c5e5edd4a58db8f2610605deb7a",
+    "analysis/revision4/two_illustrative_token_examples.json": "b372c6aca40db4c3dec13dfe399e23069b3abfdc62b5075ddecf622c0604d7bd",
+    "analysis/revision4/table3_fresh_recheck.csv": "30f101a591609193c0b8d854e5b06c9ba8154ed9c12e3b6099474b90ee2eed07",
+    "analysis/revision4/figure2_fresh_recheck.csv": "5d5dd6213a624999832db21110d79e3162caf9da8868cdf8cc3d114c61f43582",
+    "analysis/revision4/bge_domain_weighted_fresh_recheck.csv": "b88266ce1114f1da9c2d05561678179ca93f3059c7ec377c92e06c0e5070f51b"
+  }
+}

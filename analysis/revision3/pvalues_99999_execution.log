@@ -1,0 +1,57 @@
+{"contrast": "e5_small-bm25/kk", "extreme": 12, "draws": 99999, "raw_add_one_p": 0.00013}
+{"contrast": "e5_small-bm25/ru", "extreme": 0, "draws": 99999, "raw_add_one_p": 1e-05}
+{"contrast": "e5_small-bm25/code_switched", "extreme": 0, "draws": 99999, "raw_add_one_p": 1e-05}
+{"contrast": "e5_small-bm25/letter_fold", "extreme": 0, "draws": 99999, "raw_add_one_p": 1e-05}
+{"contrast": "e5_small-bm25/typo", "extreme": 18, "draws": 99999, "raw_add_one_p": 0.00019}
+{"contrast": "bge_m3-e5_small/kk", "extreme": 0, "draws": 99999, "raw_add_one_p": 1e-05}
+{"contrast": "bge_m3-e5_small/ru", "extreme": 0, "draws": 99999, "raw_add_one_p": 1e-05}
+{"contrast": "bge_m3-e5_small/code_switched", "extreme": 0, "draws": 99999, "raw_add_one_p": 1e-05}
+{"contrast": "bge_m3-e5_small/letter_fold", "extreme": 0, "draws": 99999, "raw_add_one_p": 1e-05}
+{"contrast": "bge_m3-e5_small/typo", "extreme": 0, "draws": 99999, "raw_add_one_p": 1e-05}
+{"contrast": "hybrid_rrf-e5_small/kk", "extreme": 14523, "draws": 99999, "raw_add_one_p": 0.14524}
+{"contrast": "hybrid_rrf-e5_small/ru", "extreme": 0, "draws": 99999, "raw_add_one_p": 1e-05}
+{"contrast": "hybrid_rrf-e5_small/code_switched", "extreme": 25002, "draws": 99999, "raw_add_one_p": 0.25003}
+{"contrast": "hybrid_rrf-e5_small/letter_fold", "extreme": 7878, "draws": 99999, "raw_add_one_p": 0.07879}
+{"contrast": "hybrid_rrf-e5_small/typo", "extreme": 5802, "draws": 99999, "raw_add_one_p": 0.05803}
+{
+  "stage": "primary_pvalues_99999",
+  "started_utc": "2026-12-01T11:41:37.981693+00:00",
+  "script_sha256": "7fc8bd51aed67e1cb2f5a9856c1ae5b68981a2da06bd8c03ae7f398b4ae7c6f0",
+  "script_snapshot": "analysis/revision3/code_snapshots/statistical_revision3_7fc8bd51aed67e1cb2f5a9856c1ae5b68981a2da06bd8c03ae7f398b4ae7c6f0.py",
+  "plan_sha256": "67022e98d0b6f6a1e69cac261930c8f982bf55d8659a9945c69f32c4b0e84c95",
+  "primary_preserved_before": true,
+  "draws_per_contrast": 99999,
+  "contrasts": 15,
+  "seed": 20261203,
+  "seconds": 4.62995500001125,
+  "russian_rrf_result": {
+    "left": "hybrid_rrf",
+    "right": "e5_small",
+    "condition": "ru",
+    "metric": "mrr_at_10",
+    "absolute_difference_unchanged": -0.21247599451303154,
+    "original_ci_low_unchanged": -0.25077349108367625,
+    "original_ci_high_unchanged": -0.175467519106408,
+    "draws": 99999,
+    "extreme_draw_count": 0,
+    "p_mc_add_one": 1e-05,
+    "p_holm_15_estimate": 0.00015000000000000001,
+    "attainable_raw_minimum": 1e-05,
+    "at_raw_mc_floor": true,
+    "mc_tail_q_ci95_low": 0.0,
+    "mc_tail_q_ci95_high": 3.6888483035575897e-05,
+    "original_draws": 9999,
+    "original_p_mc": 0.0001,
+    "original_p_holm_15": 0.0015,
+    "source_groups": 405,
+    "seed": 20261203,
+    "interpretation": "conditional_randomization; MC_estimate_and_tail_uncertainty; no_population_bound"
+  },
+  "finished_utc": "2026-12-01T11:41:42.613854+00:00",
+  "primary_preserved_after": true,
+  "outputs_sha256": {
+    "analysis/revision3/primary_pvalues_99999.csv": "d06a3b00bf94c3d9daa1aea8dbda13ff1e0a6b898dbd2c0aff2c38a68ae53e8f",
+    "analysis/revision3/raw/primary_null_absolute_mean_statistics.npz": "b21111dcf65677336016d97f26d3f6ec60d9f899563ae138339c8b4331f0b4f4",
+    "analysis/revision3/P_VALUE_RESOLUTION_REPORT.md": "f931185522dab06059efe7365441946bde9ef8fa0aa61ebc7915007fc31d818a"
+  }
+}

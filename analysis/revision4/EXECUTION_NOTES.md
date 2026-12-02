@@ -1,0 +1,6 @@
+# Actual execution notes
+
+- 2026-12-02T05:31:52.604383+00:00: fresh score/qrel reevaluation completed successfully in2.232834 seconds. Command: `.venv/Scripts/python.exe src/statistical_revision4.py` from `C:/Users/beken/Documents/ChatGPT/CASJ`. Numerical outputs and UTF-8 CSVs were saved; Cyrillic candidate previews in the redirected Windows console log were garbled. Their saved CSV/JSON text was read successfully through native PowerShell and checked against the unchanged query source.
+- The first report-only helper invocation failed at final audit-manifest hashing because its SHA helper expected a Path but received the string `__file__`. The actual traceback is preserved in `report_generation_initial_failure.log`. No experiment/data/result calculation was changed. The helper now converts its input to Path.
+- 2026-12-02T05:35:26.052037+00:00: corrected report-only command `.venv/Scripts/python.exe agents/statistics/revision4/write_report.py` completed successfully. `report_generation_execution.log` and `FINAL_REVISION4_AUDIT.json` record the result. Both source files also passed Python compilation.
+- This analysis re-evaluates saved score arrays and saved latency calls. A separate fresh model-inference replay initiated by the lead has different outputs and is not claimed as this statistician's work. No new query latency is claimed here.

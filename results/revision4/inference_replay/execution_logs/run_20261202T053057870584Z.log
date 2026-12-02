@@ -1,0 +1,101 @@
+2026-12-02 10:30:57,904 INFO Validated data: 405 documents, 2025 queries, 405 sources
+2026-12-02 10:31:12,215 INFO bm25: constructing retriever
+2026-12-02 10:31:12,301 INFO bm25: setup 0.074s, index 0.073s; timing 2025 queries x 1 passes
+2026-12-02 10:31:12,331 INFO bm25: pass1 200/2025
+2026-12-02 10:31:12,357 INFO bm25: pass1 400/2025
+2026-12-02 10:31:12,378 INFO bm25: pass1 600/2025
+2026-12-02 10:31:12,396 INFO bm25: pass1 800/2025
+2026-12-02 10:31:12,414 INFO bm25: pass1 1000/2025
+2026-12-02 10:31:12,434 INFO bm25: pass1 1200/2025
+2026-12-02 10:31:12,444 INFO bm25: pass1 1400/2025
+2026-12-02 10:31:12,464 INFO bm25: pass1 1600/2025
+2026-12-02 10:31:12,474 INFO bm25: pass1 1800/2025
+2026-12-02 10:31:12,492 INFO bm25: pass1 2000/2025
+2026-12-02 10:31:12,498 INFO bm25: pass1 2025/2025
+2026-12-02 10:31:12,901 INFO bm25 COMPLETE; repeated-call ranking changes=0
+2026-12-02 10:31:12,909 INFO word_tfidf: constructing retriever
+2026-12-02 10:31:12,985 INFO word_tfidf: setup 0.058s, index 0.058s; timing 2025 queries x 1 passes
+2026-12-02 10:31:13,201 INFO word_tfidf: pass1 200/2025
+2026-12-02 10:31:13,458 INFO word_tfidf: pass1 400/2025
+2026-12-02 10:31:13,672 INFO word_tfidf: pass1 600/2025
+2026-12-02 10:31:13,911 INFO word_tfidf: pass1 800/2025
+2026-12-02 10:31:14,131 INFO word_tfidf: pass1 1000/2025
+2026-12-02 10:31:14,342 INFO word_tfidf: pass1 1200/2025
+2026-12-02 10:31:14,581 INFO word_tfidf: pass1 1400/2025
+2026-12-02 10:31:14,764 INFO word_tfidf: pass1 1600/2025
+2026-12-02 10:31:14,999 INFO word_tfidf: pass1 1800/2025
+2026-12-02 10:31:15,240 INFO word_tfidf: pass1 2000/2025
+2026-12-02 10:31:15,270 INFO word_tfidf: pass1 2025/2025
+2026-12-02 10:31:15,624 INFO word_tfidf COMPLETE; repeated-call ranking changes=0
+2026-12-02 10:31:15,629 INFO char_tfidf: constructing retriever
+2026-12-02 10:31:15,870 INFO char_tfidf: setup 0.219s, index 0.219s; timing 2025 queries x 1 passes
+2026-12-02 10:31:16,235 INFO char_tfidf: pass1 200/2025
+2026-12-02 10:31:16,613 INFO char_tfidf: pass1 400/2025
+2026-12-02 10:31:17,013 INFO char_tfidf: pass1 600/2025
+2026-12-02 10:31:17,363 INFO char_tfidf: pass1 800/2025
+2026-12-02 10:31:17,780 INFO char_tfidf: pass1 1000/2025
+2026-12-02 10:31:18,165 INFO char_tfidf: pass1 1200/2025
+2026-12-02 10:31:18,514 INFO char_tfidf: pass1 1400/2025
+2026-12-02 10:31:18,886 INFO char_tfidf: pass1 1600/2025
+2026-12-02 10:31:19,246 INFO char_tfidf: pass1 1800/2025
+2026-12-02 10:31:19,628 INFO char_tfidf: pass1 2000/2025
+2026-12-02 10:31:19,667 INFO char_tfidf: pass1 2025/2025
+2026-12-02 10:31:20,562 INFO char_tfidf COMPLETE; repeated-call ranking changes=0
+2026-12-02 10:31:20,565 INFO e5_small: constructing retriever
+2026-12-02 10:31:57,786 INFO e5_small token lengths code_switched: {'count': 405, 'maximum_tokens': 28, 'truncated_count': 0, 'limit': 512}
+2026-12-02 10:31:57,830 INFO e5_small token lengths kk: {'count': 405, 'maximum_tokens': 28, 'truncated_count': 0, 'limit': 512}
+2026-12-02 10:31:57,886 INFO e5_small token lengths letter_fold: {'count': 405, 'maximum_tokens': 30, 'truncated_count': 0, 'limit': 512}
+2026-12-02 10:31:57,948 INFO e5_small token lengths ru: {'count': 405, 'maximum_tokens': 26, 'truncated_count': 0, 'limit': 512}
+2026-12-02 10:31:57,987 INFO e5_small token lengths typo: {'count': 405, 'maximum_tokens': 28, 'truncated_count': 0, 'limit': 512}
+2026-12-02 10:31:58,521 INFO e5_small: setup 37.168s, index 2.296s; timing 2025 queries x 1 passes
+2026-12-02 10:32:06,986 INFO e5_small: pass1 200/2025
+2026-12-02 10:32:16,047 INFO e5_small: pass1 400/2025
+2026-12-02 10:32:24,265 INFO e5_small: pass1 600/2025
+2026-12-02 10:32:32,176 INFO e5_small: pass1 800/2025
+2026-12-02 10:32:40,395 INFO e5_small: pass1 1000/2025
+2026-12-02 10:32:48,648 INFO e5_small: pass1 1200/2025
+2026-12-02 10:32:57,133 INFO e5_small: pass1 1400/2025
+2026-12-02 10:33:06,480 INFO e5_small: pass1 1600/2025
+2026-12-02 10:33:14,368 INFO e5_small: pass1 1800/2025
+2026-12-02 10:33:22,313 INFO e5_small: pass1 2000/2025
+2026-12-02 10:33:23,540 INFO e5_small: pass1 2025/2025
+2026-12-02 10:33:25,141 INFO e5_small COMPLETE; repeated-call ranking changes=0
+2026-12-02 10:33:25,650 INFO bge_m3: constructing retriever
+2026-12-02 10:33:50,524 INFO bge_m3 token lengths code_switched: {'count': 405, 'maximum_tokens': 25, 'truncated_count': 0, 'limit': 512}
+2026-12-02 10:33:50,564 INFO bge_m3 token lengths kk: {'count': 405, 'maximum_tokens': 25, 'truncated_count': 0, 'limit': 512}
+2026-12-02 10:33:50,616 INFO bge_m3 token lengths letter_fold: {'count': 405, 'maximum_tokens': 27, 'truncated_count': 0, 'limit': 512}
+2026-12-02 10:33:50,668 INFO bge_m3 token lengths ru: {'count': 405, 'maximum_tokens': 23, 'truncated_count': 0, 'limit': 512}
+2026-12-02 10:33:50,719 INFO bge_m3 token lengths typo: {'count': 405, 'maximum_tokens': 25, 'truncated_count': 0, 'limit': 512}
+2026-12-02 10:33:51,920 INFO bge_m3: setup 24.818s, index 4.005s; timing 2025 queries x 1 passes
+2026-12-02 10:34:08,281 INFO bge_m3: pass1 200/2025
+2026-12-02 10:34:25,560 INFO bge_m3: pass1 400/2025
+2026-12-02 10:34:41,310 INFO bge_m3: pass1 600/2025
+2026-12-02 10:34:58,083 INFO bge_m3: pass1 800/2025
+2026-12-02 10:35:15,033 INFO bge_m3: pass1 1000/2025
+2026-12-02 10:35:32,916 INFO bge_m3: pass1 1200/2025
+2026-12-02 10:35:49,241 INFO bge_m3: pass1 1400/2025
+2026-12-02 10:36:04,891 INFO bge_m3: pass1 1600/2025
+2026-12-02 10:36:21,812 INFO bge_m3: pass1 1800/2025
+2026-12-02 10:36:39,353 INFO bge_m3: pass1 2000/2025
+2026-12-02 10:36:41,486 INFO bge_m3: pass1 2025/2025
+2026-12-02 10:36:43,090 INFO bge_m3 COMPLETE; repeated-call ranking changes=0
+2026-12-02 10:36:43,559 INFO hybrid_rrf: constructing retriever
+2026-12-02 10:36:49,944 INFO hybrid_rrf token lengths code_switched: {'count': 405, 'maximum_tokens': 28, 'truncated_count': 0, 'limit': 512}
+2026-12-02 10:36:49,974 INFO hybrid_rrf token lengths kk: {'count': 405, 'maximum_tokens': 28, 'truncated_count': 0, 'limit': 512}
+2026-12-02 10:36:50,019 INFO hybrid_rrf token lengths letter_fold: {'count': 405, 'maximum_tokens': 30, 'truncated_count': 0, 'limit': 512}
+2026-12-02 10:36:50,056 INFO hybrid_rrf token lengths ru: {'count': 405, 'maximum_tokens': 26, 'truncated_count': 0, 'limit': 512}
+2026-12-02 10:36:50,098 INFO hybrid_rrf token lengths typo: {'count': 405, 'maximum_tokens': 28, 'truncated_count': 0, 'limit': 512}
+2026-12-02 10:36:50,373 INFO hybrid_rrf: setup 6.335s, index 1.602s; timing 2025 queries x 1 passes
+2026-12-02 10:36:57,010 INFO hybrid_rrf: pass1 200/2025
+2026-12-02 10:37:03,903 INFO hybrid_rrf: pass1 400/2025
+2026-12-02 10:37:10,655 INFO hybrid_rrf: pass1 600/2025
+2026-12-02 10:37:18,183 INFO hybrid_rrf: pass1 800/2025
+2026-12-02 10:37:26,212 INFO hybrid_rrf: pass1 1000/2025
+2026-12-02 10:37:35,277 INFO hybrid_rrf: pass1 1200/2025
+2026-12-02 10:37:43,362 INFO hybrid_rrf: pass1 1400/2025
+2026-12-02 10:37:51,741 INFO hybrid_rrf: pass1 1600/2025
+2026-12-02 10:37:59,925 INFO hybrid_rrf: pass1 1800/2025
+2026-12-02 10:38:07,501 INFO hybrid_rrf: pass1 2000/2025
+2026-12-02 10:38:08,385 INFO hybrid_rrf: pass1 2025/2025
+2026-12-02 10:38:09,516 INFO hybrid_rrf COMPLETE; repeated-call ranking changes=0
+2026-12-02 10:38:42,100 INFO FINISHED completed=['bm25', 'word_tfidf', 'char_tfidf', 'e5_small', 'bge_m3', 'hybrid_rrf'] failed=[]; aggregate=30 per_query=12150

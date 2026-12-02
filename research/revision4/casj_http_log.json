@@ -1,0 +1,111 @@
+[
+  {
+    "key": "policies",
+    "requested_url": "https://cajournal.kz/info.php?p=policies",
+    "started_utc": "2026-12-02T05:31:49.362095+00:00",
+    "http_status": 200,
+    "final_url": "https://cajournal.kz/info.php?p=policies",
+    "content_type": "text/html; charset=UTF-8",
+    "snapshot": "research\\revision4\\source_snapshots\\casj_policies.html",
+    "sha256": "01490eb61b2a607a0707ab21677ee39aa5ec7aeb7a70346308ec5bb3a1f558d4",
+    "bytes": 25891,
+    "finished_utc": "2026-12-02T05:31:49.686768+00:00"
+  },
+  {
+    "key": "policies_en",
+    "requested_url": "https://cajournal.kz/info.php?p=policies&lang=en",
+    "started_utc": "2026-12-02T05:31:49.362095+00:00",
+    "http_status": 200,
+    "final_url": "https://cajournal.kz/info.php?p=policies&lang=en",
+    "content_type": "text/html; charset=UTF-8",
+    "snapshot": "research\\revision4\\source_snapshots\\casj_policies_en.html",
+    "sha256": "26c89bdd01057ba5319d36e6b234eecad491ce42e0ab7de97f9e1ac678d1f613",
+    "bytes": 23340,
+    "finished_utc": "2026-12-02T05:31:49.758668+00:00"
+  },
+  {
+    "key": "authors",
+    "requested_url": "https://cajournal.kz/info.php?p=authors",
+    "started_utc": "2026-12-02T05:31:49.362095+00:00",
+    "http_status": 200,
+    "final_url": "https://cajournal.kz/info.php?p=authors",
+    "content_type": "text/html; charset=UTF-8",
+    "snapshot": "research\\revision4\\source_snapshots\\casj_authors.html",
+    "sha256": "51df1bbbc5cc61d7653988d5436fb88ca822654572b9f6d89a2406433686d6da",
+    "bytes": 26432,
+    "finished_utc": "2026-12-02T05:31:49.686768+00:00"
+  },
+  {
+    "key": "issue43",
+    "requested_url": "https://cajournal.kz/issue.php?id=43",
+    "started_utc": "2026-12-02T05:31:49.362095+00:00",
+    "http_status": 200,
+    "final_url": "https://cajournal.kz/issue.php?id=43",
+    "content_type": "text/html; charset=UTF-8",
+    "snapshot": "research\\revision4\\source_snapshots\\casj_issue43.html",
+    "sha256": "5293824a958498a91c4753eb009f4f8e8900d3abebece4edb7d2ef7c7d236270",
+    "bytes": 35687,
+    "finished_utc": "2026-12-02T05:31:49.686768+00:00"
+  },
+  {
+    "key": "requirements",
+    "requested_url": "https://cajournal.kz/uploads/journal/docs/CASJ_requirements_ru.docx",
+    "started_utc": "2026-12-02T05:31:49.686768+00:00",
+    "http_status": 200,
+    "final_url": "https://cajournal.kz/uploads/journal/docs/CASJ_requirements_ru.docx",
+    "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "snapshot": "research\\revision4\\source_snapshots\\casj_requirements.docx",
+    "sha256": "3a9af48fcb752530c298b00067c30a045983822c4d83c7c58bf89516156dcd3e",
+    "bytes": 27239,
+    "finished_utc": "2026-12-02T05:31:49.871548+00:00"
+  },
+  {
+    "key": "sample",
+    "requested_url": "https://cajournal.kz/uploads/journal/docs/CASJ_sample-article_ru.docx",
+    "started_utc": "2026-12-02T05:31:49.686768+00:00",
+    "http_status": 200,
+    "final_url": "https://cajournal.kz/uploads/journal/docs/CASJ_sample-article_ru.docx",
+    "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "snapshot": "research\\revision4\\source_snapshots\\casj_sample.docx",
+    "sha256": "2870faf483798a8bca50e002c0452840428bcc9d943054e0c87b4687d0f552e3",
+    "bytes": 43671,
+    "finished_utc": "2026-12-02T05:31:49.899798+00:00"
+  },
+  {
+    "key": "ndcg_institution",
+    "requested_url": "https://researchportal.tuni.fi/en/publications/cumulated-gain-based-evaluation-of-ir-techniques/",
+    "started_utc": "2026-12-02T05:31:49.686768+00:00",
+    "http_status": 200,
+    "final_url": "https://researchportal.tuni.fi/en/publications/cumulated-gain-based-evaluation-of-ir-techniques/",
+    "content_type": "text/html;charset=UTF-8",
+    "snapshot": "research\\revision4\\source_snapshots\\casj_ndcg_institution.html",
+    "sha256": "4557a21f9f8729d608a33a89878e392cba1260870598790be1f182a6bc6b2199",
+    "bytes": 36868,
+    "finished_utc": "2026-12-02T05:31:50.488385+00:00"
+  },
+  {
+    "key": "ndcg_author_preprint",
+    "requested_url": "https://trepo.tuni.fi/bitstream/handle/10024/65718/cumulated_gain_based_indicators_2002.pdf?sequence=1",
+    "started_utc": "2026-12-02T05:31:49.758668+00:00",
+    "http_status": 200,
+    "final_url": "https://trepo.tuni.fi/bitstream/handle/10024/65718/cumulated_gain_based_indicators_2002.pdf?sequence=1",
+    "content_type": "text/html; charset=utf-8",
+    "snapshot": "research\\revision4\\source_snapshots\\casj_ndcg_author_preprint.pdf",
+    "sha256": "c8284be52e8ce729ce37646a68d11b2ff2ee1f5d5bd1304138a6966b89c9e7ab",
+    "bytes": 7512,
+    "finished_utc": "2026-12-02T05:31:50.714576+00:00"
+  },
+  {
+    "key": "tfidf_publisher",
+    "requested_url": "https://www.sciencedirect.com/science/article/pii/0306457388900210",
+    "started_utc": "2026-12-02T05:31:49.881461+00:00",
+    "http_status": 403,
+    "final_url": "https://www.sciencedirect.com/science/article/pii/0306457388900210",
+    "content_type": "text/html; charset=UTF-8",
+    "error": "HTTP Error 403: Forbidden",
+    "snapshot": "research\\revision4\\source_snapshots\\casj_tfidf_publisher.html",
+    "sha256": "11847b0b5a3848c9492b0a77c41e6c3185cf352c22d18c411121e35fe701d6bd",
+    "bytes": 832978,
+    "finished_utc": "2026-12-02T05:31:50.528253+00:00"
+  }
+]

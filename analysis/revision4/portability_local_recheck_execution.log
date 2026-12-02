@@ -1,0 +1,69 @@
+{
+  "decision": "PASS",
+  "started_from_full_scores_and_qrels": true,
+  "human_or_manual_validation": false,
+  "client_date": "2026-12-02",
+  "finished_utc": "2026-12-02T05:48:38.763287+00:00",
+  "seconds": 2.1554799000005005,
+  "script_sha256": "52d99f44c431b471adfa1feaa95a996689cc79f03876f7065a6736cea46eaec7",
+  "fresh_primary_query_rows": 12150,
+  "fresh_exploratory_query_rows": 2025,
+  "public_audit": false,
+  "allowed_absent_private_files": [],
+  "protected_manifest_file_count": 97,
+  "all_required_protected_bytes_preserved": true,
+  "all_original_and_v3_bytes_preserved": true,
+  "preserved_files": 97,
+  "maximum_reported_metric_rounding_error": 4.583555757164959e-13,
+  "independent_bm25_score_max_error": 0.0,
+  "table3_bootstrap_recomputed": true,
+  "table3_seed": 20261201,
+  "table3_bootstrap_replicates": 5000,
+  "domain_weighted_bge_kazakh_mrr": 0.7022692533803645,
+  "direct_bge_kazakh_mrr": 0.7022692533803645,
+  "russian_subgroups": [
+    {
+      "subgroup": "empty_lexical",
+      "n": 269,
+      "e5_mean_mrr_at_10": 0.3456585236325013,
+      "filtered_mean_mrr_at_10": 0.3456585236325013,
+      "filtered_minus_e5_mean": 0.0,
+      "wins": 0,
+      "losses": 0,
+      "ties": 269
+    },
+    {
+      "subgroup": "positive_lexical",
+      "n": 136,
+      "e5_mean_mrr_at_10": 0.5476219654528478,
+      "filtered_mean_mrr_at_10": 0.4340657096171802,
+      "filtered_minus_e5_mean": -0.1135562558356676,
+      "wins": 8,
+      "losses": 43,
+      "ties": 85
+    },
+    {
+      "subgroup": "all_Russian",
+      "n": 405,
+      "e5_mean_mrr_at_10": 0.4134783460709386,
+      "filtered_mean_mrr_at_10": 0.37534587497550465,
+      "filtered_minus_e5_mean": -0.038132471095434065,
+      "wins": 8,
+      "losses": 43,
+      "ties": 354
+    }
+  ]
+}
+Largest positive-branch losses (illustrative candidates, not automatic linguistic judgments):
+{"query_id": "kk-000216__ru", "query_ru": "Есть ли карта для моего ребёнка?", "filtered_minus_e5": -1.0, "e5_intended_rank": 1, "filtered_intended_rank": 18, "all_exact_corpus_matches": "[\"карта\"]", "intended_matched_tokens": "[]", "bm25_top1_matched_tokens": "[\"карта\"]", "filtered_top1_matched_tokens": "[\"карта\"]"}
+{"query_id": "kk-000267__ru", "query_ru": "Есть ли семейный тариф, общий для нескольких номеров?", "filtered_minus_e5": -1.0, "e5_intended_rank": 1, "filtered_intended_rank": 11, "all_exact_corpus_matches": "[\"тариф\"]", "intended_matched_tokens": "[]", "bm25_top1_matched_tokens": "[\"тариф\"]", "filtered_top1_matched_tokens": "[\"тариф\"]"}
+{"query_id": "kk-000269__ru", "query_ru": "Есть ли корпоративный тариф для сотрудников компании?", "filtered_minus_e5": -1.0, "e5_intended_rank": 1, "filtered_intended_rank": 11, "all_exact_corpus_matches": "[\"тариф\"]", "intended_matched_tokens": "[]", "bm25_top1_matched_tokens": "[\"тариф\"]", "filtered_top1_matched_tokens": "[\"тариф\"]"}
+{"query_id": "kk-000028__ru", "query_ru": "Можно ли увеличить лимит перевода?", "filtered_minus_e5": -0.8888888888888888, "e5_intended_rank": 1, "filtered_intended_rank": 9, "all_exact_corpus_matches": "[\"лимит\"]", "intended_matched_tokens": "[]", "bm25_top1_matched_tokens": "[\"лимит\"]", "filtered_top1_matched_tokens": "[\"лимит\"]"}
+{"query_id": "kk-000275__ru", "query_ru": "Если я возьму SIM-карту ребёнку, могу ли ограничить его расходы?", "filtered_minus_e5": -0.875, "e5_intended_rank": 1, "filtered_intended_rank": 8, "all_exact_corpus_matches": "[\"sim\"]", "intended_matched_tokens": "[]", "bm25_top1_matched_tokens": "[\"sim\"]", "filtered_top1_matched_tokens": "[\"sim\"]"}
+{"query_id": "kk-000027__ru", "query_ru": "Я отправил деньги не тому человеку, можно ли вернуть их?", "filtered_minus_e5": -0.8333333333333334, "e5_intended_rank": 1, "filtered_intended_rank": 6, "all_exact_corpus_matches": "[\"не\"]", "intended_matched_tokens": "[]", "bm25_top1_matched_tokens": "[\"не\"]", "filtered_top1_matched_tokens": "[\"не\"]"}
+{"query_id": "kk-000079__ru", "query_ru": "Можно ли восстановить номер, которым долго не пользовался?", "filtered_minus_e5": -0.8333333333333334, "e5_intended_rank": 1, "filtered_intended_rank": 6, "all_exact_corpus_matches": "[\"не\"]", "intended_matched_tokens": "[]", "bm25_top1_matched_tokens": "[\"не\"]", "filtered_top1_matched_tokens": "[\"не\"]"}
+{"query_id": "kk-000188__ru", "query_ru": "Можно ли добавить карту в телефон?", "filtered_minus_e5": -0.8333333333333334, "e5_intended_rank": 1, "filtered_intended_rank": 6, "all_exact_corpus_matches": "[\"телефон\"]", "intended_matched_tokens": "[]", "bm25_top1_matched_tokens": "[\"телефон\"]", "filtered_top1_matched_tokens": "[\"телефон\"]"}
+{"query_id": "kk-000390__ru", "query_ru": "Будет ли приложение продолжать работать, если его не обновлять?", "filtered_minus_e5": -0.8333333333333334, "e5_intended_rank": 1, "filtered_intended_rank": 6, "all_exact_corpus_matches": "[\"не\"]", "intended_matched_tokens": "[]", "bm25_top1_matched_tokens": "[\"не\"]", "filtered_top1_matched_tokens": "[\"не\"]"}
+{"query_id": "kk-000405__ru", "query_ru": "Можно ли временно приостановить подписку, не отключая её полностью?", "filtered_minus_e5": -0.8333333333333334, "e5_intended_rank": 1, "filtered_intended_rank": 6, "all_exact_corpus_matches": "[\"не\"]", "intended_matched_tokens": "[]", "bm25_top1_matched_tokens": "[\"не\"]", "filtered_top1_matched_tokens": "[\"не\"]"}
+{"query_id": "kk-000347__ru", "query_ru": "Вы новая компания и, похоже, у вас мало опыта, как нам вам доверять?", "filtered_minus_e5": -0.75, "e5_intended_rank": 1, "filtered_intended_rank": 4, "all_exact_corpus_matches": "[\"компания\"]", "intended_matched_tokens": "[]", "bm25_top1_matched_tokens": "[\"компания\"]", "filtered_top1_matched_tokens": "[\"компания\"]"}
+{"query_id": "kk-000016__ru", "query_ru": "Я забыл PIN-код, что делать?", "filtered_minus_e5": -0.5, "e5_intended_rank": 1, "filtered_intended_rank": 2, "all_exact_corpus_matches": "[\"pin\", \"код\"]", "intended_matched_tokens": "[\"pin\"]", "bm25_top1_matched_tokens": "[\"pin\", \"код\"]", "filtered_top1_matched_tokens": "[\"pin\", \"код\"]"}

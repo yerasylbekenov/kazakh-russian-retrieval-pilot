@@ -1,0 +1,31 @@
+{
+  "decision": "PASS",
+  "utc": "2026-12-02T05:48:39.431341+00:00",
+  "local_command": ".venv/Scripts/python.exe src/statistical_revision4.py",
+  "public_command": ".venv/Scripts/python.exe src/statistical_revision4.py --public-audit",
+  "report_command": ".venv/Scripts/python.exe agents/statistics/revision4/write_report.py",
+  "report_public_mode": "inherited from fresh reevaluation manifest, or explicit --public-audit",
+  "allowed_missing_path_only": "manuscript/article_v3.md",
+  "primary_guard_count": 43,
+  "local_protected_count": 97,
+  "public_protected_count_if_private_absent": 96,
+  "guard_manifests_modified": false,
+  "scientific_outputs_unchanged_checks": {
+    "analysis/revision4/russian_positive136_querywise.csv": true,
+    "analysis/revision4/russian_subgroup_summary.csv": true,
+    "analysis/revision4/two_illustrative_token_examples.csv": true,
+    "analysis/revision4/two_illustrative_token_examples.json": true,
+    "analysis/revision4/table3_fresh_recheck.csv": true,
+    "analysis/revision4/figure2_fresh_recheck.csv": true,
+    "analysis/revision4/bge_domain_weighted_fresh_recheck.csv": true
+  },
+  "old_script_sha256": "0ccc842500d6c2c5f2da52dc76c1c538d26dab9e0b53bfd7556516b6c794cfcc",
+  "current_script_sha256": "52d99f44c431b471adfa1feaa95a996689cc79f03876f7065a6736cea46eaec7",
+  "current_report_script_sha256": "e92b5881e3c6682b49d72d4b0359f4e7fec1cdebfa3263ca494297efa6d81625",
+  "old_report_archive_sha256": "29ee0bfb0b154ea4e1ba9382e5db8558248441320754314705667bfc36085b64",
+  "current_report_sha256": "dd47dadfb6734d8aee556828181f8bcd723b7fe163822b5756d905c9d9b59f0e",
+  "local_recheck_execution_log_sha256": "64dd49e4a8ebece3c04a062fdc2de646b8f5dd7938493370fe660a1fafbd83c4",
+  "local_report_execution_log_sha256": "0f9d88c252f1784e19bad7d9993f0ce0fa2c192dc8b2804454e29723d774e318",
+  "public_copy_execution": "lead will test separately before publication; no public execution claimed here",
+  "absence_guard": "Path.exists false only; a present directory or mismatched private file is not exempt"
+}

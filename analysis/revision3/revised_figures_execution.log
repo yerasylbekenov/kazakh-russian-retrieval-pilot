@@ -1,0 +1,23 @@
+{
+  "stage": "revised_figures",
+  "started_utc": "2026-12-01T11:44:10.513942+00:00",
+  "script_sha256": "3742bdeab9ffaf02ec05032c7ef25f786f57bd8acb1b1f13fb9179a10205a9bd",
+  "script_snapshot": "analysis/revision3/code_snapshots/statistical_revision3_3742bdeab9ffaf02ec05032c7ef25f786f57bd8acb1b1f13fb9179a10205a9bd.py",
+  "plan_sha256": "67022e98d0b6f6a1e69cac261930c8f982bf55d8659a9945c69f32c4b0e84c95",
+  "primary_preserved_before": true,
+  "figure1_connecting_lines": false,
+  "figure2_original_coordinates_unchanged": true,
+  "figure2_method_count": 6,
+  "exploratory_ablation_latency_present": false,
+  "finished_utc": "2026-12-01T11:44:12.072251+00:00",
+  "primary_preserved_after": true,
+  "outputs_sha256": {
+    "analysis/revision3/figure2_coordinates.csv": "50eba6bed47eb6250bf3a5ef8845808dbce3498463e3787d381d323bb96dc468",
+    "analysis/revision3/figures/effectiveness.pdf": "6f29112533c92dff43559f84c4cd0de04c4ca6910fa8ff5d28492d02c52dfbc8",
+    "analysis/revision3/figures/effectiveness.png": "ae89365a5850ac45068c139f5d16d81898baf031ed687c9a63b3808c575452e1",
+    "analysis/revision3/figures/effectiveness.svg": "66b0c1874a5d4a5ee47507f97354bc27953c6aac04723f3861d3a9c3e40f8c67",
+    "analysis/revision3/figures/latency_tradeoff.pdf": "79a4acfffb80c5ea69bfa31fc7f891d15fe2d025e133d556b570f24a36d1b199",
+    "analysis/revision3/figures/latency_tradeoff.png": "011bfb15760fd47dfa9467f0b386a5443168eab6b64726ae5d60506c5606cd60",
+    "analysis/revision3/figures/latency_tradeoff.svg": "8a0480f2c0529c6baa5c5c745d34ce6f43114ed0ee15e18f205ae8571200d18d"
+  }
+}

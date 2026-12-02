@@ -1,0 +1,260 @@
+{
+  "seed": 20261201,
+  "config_sha256": "d2814e03dff4d4ba162e752c72adf71d09504aa02ee94db97d1023674651be43",
+  "protocol_sha256": "efed767cf53d487dda71b1861e366eab91a4564073dff597c76104957a872cde",
+  "protocol_amendment_sha256": {
+    "configs\\PROTOCOL_AMENDMENT_1.md": "0fd3839e80c9c45a68b8ad9e667117c911d60fd0174e05bc48c54ed01171d5b1",
+    "configs\\PROTOCOL_AMENDMENT_2.md": "c480ef48f7fc75a042bc0177ad08f40566067e9a6ba444764a0de94bf897f49e"
+  },
+  "data_sha256": {
+    "corpus": "02b5ccd5b368236b4eeb8fbce540f5466caa8c9d3dda6736fc0b99efed37b9ed",
+    "queries": "6062da77e9421bc13ca7970f13f6ca49a13bbe06f3f64141dba408e5baae4dde",
+    "qrels": "f700e0160fcb98f393e4296e71b0d37f1dba81393f60a9e9ccd866801e63ea08"
+  },
+  "corpus_order_hash": "3c5ce79fa7937d9defbc2848a63ea155a873dff5f69ca321929b47ef70095257",
+  "query_order_hash": "2364ca8fc99eda8c2135679da1b76db48429d3a600bf54c8459ad49f493211cb",
+  "environment": {
+    "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+    "python_executable": "C:\\Users\\beken\\Documents\\ChatGPT\\CASJ\\.venv\\Scripts\\python.exe",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "logical_cpu_count": 12,
+    "packages": {
+      "torch": "2.6.0+cu124",
+      "transformers": "4.51.3",
+      "numpy": "2.3.5",
+      "scipy": "1.15.2",
+      "pandas": "3.0.1",
+      "scikit-learn": "1.6.1",
+      "huggingface-hub": "0.30.2",
+      "PyYAML": "6.0.2",
+      "safetensors": "0.5.3",
+      "sentencepiece": "0.2.0"
+    },
+    "thread_environment": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "TOKENIZERS_PARALLELISM": "false",
+      "CUBLAS_WORKSPACE_CONFIG": ":4096:8"
+    },
+    "torch_cuda_version": "12.4",
+    "cuda_available": true,
+    "gpu": {
+      "name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+      "memory_bytes": 6438780928,
+      "capability": [
+        8,
+        9
+      ]
+    }
+  },
+  "code_sha256": {
+    "src\\retrievers\\__init__.py": "b7bf4b26c9878a54db439b87963d200f841af3e92bc9ed627d96ed3dd83b5708",
+    "src\\retrievers\\common.py": "6d362c6432244f3cda6a7f50fa60b31f4d6eafde0a79d163eb3c6fc11b9675d7",
+    "src\\retrievers\\dense.py": "c7207d987e7dcaa191068632abe049351014c91a9241896251f2f7ad81c3300e",
+    "src\\retrievers\\hybrid.py": "8905ad670ccdc439f6e41bdd0317b3f02727764ea2de72cd968db59ca3fd5206",
+    "src\\retrievers\\lexical.py": "f64a61486cfc961ccd769832f1755e840d12d858526fc0cad9921dee61960711",
+    "src\\run_experiments.py": "23a01d86000f3ffb6d562d044181bbae4371fbb833dfccfeea3e65ddd4ad9445",
+    "src\\evaluate.py": "2ce42612c987994f955f96c87320801f0e82b45df78cc5a662b2807f0bbc1d8f"
+  },
+  "model": "e5_small",
+  "run_id": "20261202T053057870584Z",
+  "started_utc": "2026-12-02T05:31:57.731592+00:00",
+  "status": "complete",
+  "device": "cuda",
+  "precision": "float32",
+  "model_load_s": 11.450299100004486,
+  "index_time_s": 2.2960548999981256,
+  "setup_total_s": 37.167941400002746,
+  "implementation": {
+    "repository": "intfloat/multilingual-e5-small",
+    "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "license": "MIT",
+    "pooling": "attention_mask_mean",
+    "local_download_manifest": {
+      "repository": "intfloat/multilingual-e5-small",
+      "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+      "license": "MIT",
+      "finished_utc": "2026-12-01T06:32:39.002432+00:00",
+      "download_wall_s": 676.8375425999984,
+      "files": [
+        {
+          "path": "config.json",
+          "size": 655,
+          "sha256": "69137736cab8b8903a07fe8afaafdda25aac55415a12a55d1bffa9f581abf959",
+          "expected_lfs_sha256": null,
+          "url": "https://huggingface.co/intfloat/multilingual-e5-small/resolve/614241f622f53c4eeff9890bdc4f31cfecc418b3/config.json"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size": 443,
+          "sha256": "a1d6bc8734a6f635dc158508bef000f8e2e5a759c7d92f984b2c86e5ff53425b",
+          "expected_lfs_sha256": null,
+          "url": "https://huggingface.co/intfloat/multilingual-e5-small/resolve/614241f622f53c4eeff9890bdc4f31cfecc418b3/tokenizer_config.json"
+        },
+        {
+          "path": "special_tokens_map.json",
+          "size": 167,
+          "sha256": "d05497f1da52c5e09554c0cd874037a083e1dc1b9cfd48034d1c717f1afc07a7",
+          "expected_lfs_sha256": null,
+          "url": "https://huggingface.co/intfloat/multilingual-e5-small/resolve/614241f622f53c4eeff9890bdc4f31cfecc418b3/special_tokens_map.json"
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 17082730,
+          "sha256": "0b44a9d7b51c3c62626640cda0e2c2f70fdacdc25bbbd68038369d14ebdf4c39",
+          "expected_lfs_sha256": "0b44a9d7b51c3c62626640cda0e2c2f70fdacdc25bbbd68038369d14ebdf4c39",
+          "url": "https://huggingface.co/intfloat/multilingual-e5-small/resolve/614241f622f53c4eeff9890bdc4f31cfecc418b3/tokenizer.json"
+        },
+        {
+          "path": "sentencepiece.bpe.model",
+          "size": 5069051,
+          "sha256": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+          "expected_lfs_sha256": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+          "url": "https://huggingface.co/intfloat/multilingual-e5-small/resolve/614241f622f53c4eeff9890bdc4f31cfecc418b3/sentencepiece.bpe.model"
+        },
+        {
+          "path": "sentence_bert_config.json",
+          "size": 57,
+          "sha256": "948201d8329907aae938fa62f9ceeed53f5694dacc2b87b9f3b78b37ee986529",
+          "expected_lfs_sha256": null,
+          "url": "https://huggingface.co/intfloat/multilingual-e5-small/resolve/614241f622f53c4eeff9890bdc4f31cfecc418b3/sentence_bert_config.json"
+        },
+        {
+          "path": "1_Pooling/config.json",
+          "size": 200,
+          "sha256": "987f7a67a38fa564c849bb5d277c52ab9088a84368fc0be31a354125aebb12a0",
+          "expected_lfs_sha256": null,
+          "url": "https://huggingface.co/intfloat/multilingual-e5-small/resolve/614241f622f53c4eeff9890bdc4f31cfecc418b3/1_Pooling/config.json"
+        },
+        {
+          "path": "modules.json",
+          "size": 387,
+          "sha256": "c6e29747481e8b5dd2b58401966aeac910de39092f90cda9a704b1545f902b04",
+          "expected_lfs_sha256": null,
+          "url": "https://huggingface.co/intfloat/multilingual-e5-small/resolve/614241f622f53c4eeff9890bdc4f31cfecc418b3/modules.json"
+        },
+        {
+          "path": "README.md",
+          "size": 497538,
+          "sha256": "0038de97aee16258cecbad7ffda4b4febd6953e747a00e0ddbc8e6ed241e9c1c",
+          "expected_lfs_sha256": null,
+          "url": "https://huggingface.co/intfloat/multilingual-e5-small/resolve/614241f622f53c4eeff9890bdc4f31cfecc418b3/README.md"
+        },
+        {
+          "path": "model.safetensors",
+          "size": 470641600,
+          "sha256": "1a55775f53449dac10a2bcbc312469fac40b96d53198c407081a831f81c98477",
+          "expected_lfs_sha256": "1a55775f53449dac10a2bcbc312469fac40b96d53198c407081a831f81c98477",
+          "url": "https://huggingface.co/intfloat/multilingual-e5-small/resolve/614241f622f53c4eeff9890bdc4f31cfecc418b3/model.safetensors"
+        }
+      ]
+    },
+    "query_prefix": "query: ",
+    "document_prefix": "passage: ",
+    "max_length": 512,
+    "index_batch_size": 16,
+    "embedding_dimension": 384,
+    "embedding_sha256": "d92eb2abaccc77e720a9616d326fbe249e6a5d8664ddf609333bd0b7bf189d0f",
+    "cache_key": "34539fd06ff8e1a5e8f37f6f23d3b67f5ab1aec8fc9f44b80ea19cdfe8ba636b",
+    "embedding_path": "results\\revision4\\inference_replay\\cache\\34539fd06ff8e1a5e8f37f6f23d3b67f5ab1aec8fc9f44b80ea19cdfe8ba636b_documents.npy",
+    "cache_hit": false,
+    "index_time_kind": "full_build_including_length_audit_and_cache_write",
+    "truncation": {
+      "documents": {
+        "count": 405,
+        "maximum_tokens": 64,
+        "truncated_count": 0,
+        "limit": 512
+      },
+      "code_switched": {
+        "count": 405,
+        "maximum_tokens": 28,
+        "truncated_count": 0,
+        "limit": 512
+      },
+      "kk": {
+        "count": 405,
+        "maximum_tokens": 28,
+        "truncated_count": 0,
+        "limit": 512
+      },
+      "letter_fold": {
+        "count": 405,
+        "maximum_tokens": 30,
+        "truncated_count": 0,
+        "limit": 512
+      },
+      "ru": {
+        "count": 405,
+        "maximum_tokens": 26,
+        "truncated_count": 0,
+        "limit": 512
+      },
+      "typo": {
+        "count": 405,
+        "maximum_tokens": 28,
+        "truncated_count": 0,
+        "limit": 512
+      }
+    },
+    "similarity": "cosine_exact_exhaustive_cpu_float32",
+    "normalized": true
+  },
+  "passes": 1,
+  "warmup_queries": 10,
+  "query_count": 2025,
+  "source_count": 405,
+  "document_count": 405,
+  "timing_context": "revision4_verification_only",
+  "latency_valid_for_publication": false,
+  "model_loading_includes_network": false,
+  "latency_includes": "tokenization, query encoding, exact full-corpus cosine/BM25 scoring, full stable sort; hybrid recomputes both branches and fusion",
+  "latency_excludes": "model loading, corpus indexing, file I/O and metric calculation",
+  "finished_utc": "2026-12-02T05:33:25.078222+00:00",
+  "ranking_change_count_across_repeated_calls": 0,
+  "truncation": {
+    "documents": {
+      "count": 405,
+      "maximum_tokens": 64,
+      "truncated_count": 0,
+      "limit": 512
+    },
+    "code_switched": {
+      "count": 405,
+      "maximum_tokens": 28,
+      "truncated_count": 0,
+      "limit": 512
+    },
+    "kk": {
+      "count": 405,
+      "maximum_tokens": 28,
+      "truncated_count": 0,
+      "limit": 512
+    },
+    "letter_fold": {
+      "count": 405,
+      "maximum_tokens": 30,
+      "truncated_count": 0,
+      "limit": 512
+    },
+    "ru": {
+      "count": 405,
+      "maximum_tokens": 26,
+      "truncated_count": 0,
+      "limit": 512
+    },
+    "typo": {
+      "count": 405,
+      "maximum_tokens": 28,
+      "truncated_count": 0,
+      "limit": 512
+    }
+  },
+  "raw_sha256": {
+    "e5_small_latency.csv": "9e6b97ba06e72bc2bf6c869f45c9f09e48abc974f75d1745f49ef8479f5a3fe1",
+    "e5_small_rankings.csv": "35fc4d45f37d625456eb0b74baf58431592f04738ef5f8a58d5bb7f39b3bc2f9",
+    "e5_small_scores.npz": "a6d89dca933758e2f47ae3ac7c5cd9ea0fe9ee0b76c8ed8df296b323ff3780bc"
+  }
+}

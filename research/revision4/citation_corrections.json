@@ -1,0 +1,26 @@
+{
+  "audit_date_client": "2026-12-02",
+  "kazswitch2026": {
+    "printed_author_name": "Assan Ramazan",
+    "recommended_reference_author_text": "Assan Ramazan",
+    "unverified_previous_abbreviation": "Ramazan A.",
+    "reason": "No labelled given/family-name metadata or ORCID found in the printed article; retain literal full name.",
+    "printed_pages": "65-72",
+    "pdf_pages": "66-73",
+    "verified_fulltext_url": "https://cajournal.kz/vol/2026/2%2830%29_3.pdf#page=66",
+    "doi_status": "not verified"
+  },
+  "komekova2026": {
+    "retain_exact_published_title": true,
+    "actual_register_description": "naturally written online-review text",
+    "title_page_printed": 50,
+    "data_section_page_printed": 53,
+    "human_linguistic_validation_of_our_queries": "not performed"
+  },
+  "human_author_fields": {
+    "UDC": "human confirmation required",
+    "author_block": "human names, roles/programmes, organizations, city/country; ORCID when available; supervisor if applicable",
+    "funding": "human-author declaration required; do not assume none",
+    "conflicts_of_interest": "human-author declaration required; do not assume none"
+  }
+}

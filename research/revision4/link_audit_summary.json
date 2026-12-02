@@ -1,0 +1,16 @@
+{
+  "audit_date_client": "2026-12-02",
+  "client_timezone": "Asia/Qyzylorda",
+  "reference_rows": 23,
+  "request_count": 38,
+  "cited_http200": 19,
+  "cited_readable_primary_content": 18,
+  "cited_redirect_stubs": 1,
+  "cited_http403": 4,
+  "at_least_primary_metadata_opened": 23,
+  "full_text_reading_of_all_references_claimed": false,
+  "human_reference_review_claimed": false,
+  "recommended_author_correction": "Literal Assan Ramazan; do not infer surname fields",
+  "all_cited_rows_have_timestamp": true,
+  "all_content_snapshots_exist": true
+}

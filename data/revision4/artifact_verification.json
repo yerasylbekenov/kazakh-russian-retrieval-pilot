@@ -1,0 +1,12 @@
+{
+  "artifact_checks": "PASS",
+  "linguistic_correctness_independently_validated": false,
+  "human_validation": false,
+  "rows": 810,
+  "unique_source_groups": 405,
+  "flagged_or_uncertain_rows": 250,
+  "batch_count": 6,
+  "frozen_queries_sha256": "6062da77e9421bc13ca7970f13f6ca49a13bbe06f3f64141dba408e5baae4dde",
+  "review_sha256": "759e5b31223f04fb85c1e48907c57b0c00ada51eb255788fa0605b3f7ecf31ad",
+  "checked_at_utc": "2026-12-02T05:41:59.512690+00:00"
+}

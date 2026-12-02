@@ -1,0 +1,783 @@
+[
+  {
+    "reference_id": "kazqad2024",
+    "kind": "cited_url",
+    "requested_url": "https://aclanthology.org/2024.lrec-main.843/",
+    "started_utc": "2026-12-02T05:30:13.898391+00:00",
+    "redirects": [],
+    "http_status": 200,
+    "final_url": "https://aclanthology.org/2024.lrec-main.843/",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 46251,
+    "sha256": "faf480996e64d87b5487daf92f250e79bf5b2f9b22af61c10f1374a589d62bb7",
+    "snapshot": "research\\revision4\\source_snapshots\\kazqad2024_cited_url.html",
+    "text_snapshot": "research\\revision4\\source_snapshots\\kazqad2024_cited_url_text.txt",
+    "excerpt": "KazQAD: Kazakh Open-Domain Question Answering Dataset - ACL Anthology ACL Anthology About Announcements Communication channels Related work Copyright Credits Volunteer Development Feedback Using Author directory Citing papers Links in the Anthology Data access All FAQs Details Anthology identifiers Names ORCID iDs DOIs Verified authors Contributions Submissions Corrections Maintain author pages Attachments GitHub K az QAD : K azakh Open-Domain Qu",
+    "finished_utc": "2026-12-02T05:30:15.352772+00:00",
+    "challenge_detected": false
+  },
+  {
+    "reference_id": "kazswitch2026",
+    "kind": "cited_url",
+    "requested_url": "https://cajournal.kz/vol/2026/2%2830%29_3.pdf#page=66",
+    "started_utc": "2026-12-02T05:30:13.899363+00:00",
+    "redirects": [],
+    "http_status": 200,
+    "final_url": "https://cajournal.kz/vol/2026/2%2830%29_3.pdf",
+    "content_type": "application/pdf",
+    "bytes": 6798461,
+    "sha256": "107b40357b68a591321c02bcfdbf887c4b38253c896a98893150e5fdd6b785b5",
+    "snapshot": "research\\revision4\\source_snapshots\\kazswitch2026_cited_url.pdf",
+    "text_snapshot": "research\\revision4\\source_snapshots\\kazswitch2026_cited_url_text.txt",
+    "excerpt": "PDF PAGE 66 «Central Asian Scientific Journal» №2 (30), Том 3, Июнь 2026 65 УДК 004.85:81'322 Assan Ramazan 11th-grade student Nazarbayev Intellectual school (Shymkent, Kazakhstan) KAZSWITCH: A CONTROLLED BENCHMARK FOR KAZAKH–RUSSIAN CODE- SWITCHING IN MULTILINGUAL LANGUAGE MODELS Abstract: Large language models are usually tested on clean, single -language text, but hundreds of millions of bilingual speakers mix two languages inside a single sen",
+    "finished_utc": "2026-12-02T05:30:21.010909+00:00",
+    "challenge_detected": false
+  },
+  {
+    "reference_id": "komekova2026",
+    "kind": "cited_url",
+    "requested_url": "https://cajournal.kz/vol/2026/2%2830%29_3.pdf#page=51",
+    "started_utc": "2026-12-02T05:30:13.900364+00:00",
+    "redirects": [],
+    "http_status": 200,
+    "final_url": "https://cajournal.kz/vol/2026/2%2830%29_3.pdf",
+    "content_type": "application/pdf",
+    "bytes": 6798461,
+    "sha256": "107b40357b68a591321c02bcfdbf887c4b38253c896a98893150e5fdd6b785b5",
+    "snapshot": "research\\revision4\\source_snapshots\\komekova2026_cited_url.pdf",
+    "text_snapshot": "research\\revision4\\source_snapshots\\komekova2026_cited_url_text.txt",
+    "excerpt": "PDF PAGE 51 «Central Asian Scientific Journal» №2 (30), Том 3, Июнь 2026 50 UDC 81'27 Komekova Saida Grade 10 student Scientific supervisor: Zhunusova Lida Seilbekqyzy Binom School named after Qanysh Satbayev (Astana, Kazakhstan) TESTING CLASSIC CODE-SWITCHING CONSTRAINTS ON KAZAKH–RUSSIAN SOCIAL-MEDIA TEXT: AN INSERTIONAL CORPUS STUDY Abstract: Classic structural accounts of intra-sentential code-switching, Poplack's Free- Morpheme Constraint (F",
+    "finished_utc": "2026-12-02T05:30:20.493117+00:00",
+    "challenge_detected": false
+  },
+  {
+    "reference_id": "borisov2025",
+    "kind": "cited_url",
+    "requested_url": "https://aclanthology.org/2025.naacl-srw.7/",
+    "started_utc": "2026-12-02T05:30:13.900364+00:00",
+    "redirects": [],
+    "http_status": 200,
+    "final_url": "https://aclanthology.org/2025.naacl-srw.7/",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 40997,
+    "sha256": "bae3f2a4f39be53bbe80a96df4e2b57e930e195533d25addfbb3049cbced290c",
+    "snapshot": "research\\revision4\\source_snapshots\\borisov2025_cited_url.html",
+    "text_snapshot": "research\\revision4\\source_snapshots\\borisov2025_cited_url_text.txt",
+    "excerpt": "Low-resource Machine Translation for Code-switched Kazakh-Russian Language Pair - ACL Anthology ACL Anthology About Announcements Communication channels Related work Copyright Credits Volunteer Development Feedback Using Author directory Citing papers Links in the Anthology Data access All FAQs Details Anthology identifiers Names ORCID iDs DOIs Verified authors Contributions Submissions Corrections Maintain author pages Attachments GitHub Low-res",
+    "finished_utc": "2026-12-02T05:30:15.201271+00:00",
+    "challenge_detected": false
+  },
+  {
+    "reference_id": "borisov2025",
+    "kind": "doi",
+    "requested_url": "https://doi.org/10.18653/v1/2025.naacl-srw.7",
+    "started_utc": "2026-12-02T05:30:15.201271+00:00",
+    "redirects": [
+      {
+        "status": 302,
+        "from": "https://doi.org/10.18653/v1/2025.naacl-srw.7",
+        "to": "https://aclanthology.org/2025.naacl-srw.7"
+      },
+      {
+        "status": 301,
+        "from": "https://aclanthology.org/2025.naacl-srw.7",
+        "to": "https://aclanthology.org/2025.naacl-srw.7/"
+      }
+    ],
+    "http_status": 200,
+    "final_url": "https://aclanthology.org/2025.naacl-srw.7/",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 40997,
+    "sha256": "bae3f2a4f39be53bbe80a96df4e2b57e930e195533d25addfbb3049cbced290c",
+    "snapshot": "research\\revision4\\source_snapshots\\borisov2025_doi.html",
+    "text_snapshot": "research\\revision4\\source_snapshots\\borisov2025_doi_text.txt",
+    "excerpt": "Low-resource Machine Translation for Code-switched Kazakh-Russian Language Pair - ACL Anthology ACL Anthology About Announcements Communication channels Related work Copyright Credits Volunteer Development Feedback Using Author directory Citing papers Links in the Anthology Data access All FAQs Details Anthology identifiers Names ORCID iDs DOIs Verified authors Contributions Submissions Corrections Maintain author pages Attachments GitHub Low-res",
+    "finished_utc": "2026-12-02T05:30:17.670365+00:00",
+    "challenge_detected": false
+  },
+  {
+    "reference_id": "bm252009",
+    "kind": "cited_url",
+    "requested_url": "https://doi.org/10.1561/1500000019",
+    "started_utc": "2026-12-02T05:30:15.352772+00:00",
+    "redirects": [
+      {
+        "status": 302,
+        "from": "https://doi.org/10.1561/1500000019",
+        "to": "https://www.emerald.com/ftinr/article/4/1-2/1/1326508/The-Probabilistic-Relevance-Framework-BM25-and"
+      }
+    ],
+    "http_status": 403,
+    "final_url": "https://www.emerald.com/ftinr/article/4/1-2/1/1326508/The-Probabilistic-Relevance-Framework-BM25-and",
+    "content_type": "text/html; charset=UTF-8",
+    "error": "HTTP Error 403: Forbidden",
+    "bytes": 5730,
+    "sha256": "5d376c387fd530403856e0119ffa46439bf9a5f7ab7fca7c6f45a8b81de35461",
+    "snapshot": "research\\revision4\\source_snapshots\\bm252009_cited_url.html",
+    "text_snapshot": "research\\revision4\\source_snapshots\\bm252009_cited_url_text.txt",
+    "excerpt": "Just a moment... Enable JavaScript and cookies to continue",
+    "finished_utc": "2026-12-02T05:30:16.515388+00:00",
+    "challenge_detected": true
+  },
+  {
+    "reference_id": "bm252009",
+    "kind": "primary_fallback",
+    "requested_url": "https://www.staff.city.ac.uk/~sbrp622/papers/foundations_bm25_review.pdf",
+    "started_utc": "2026-12-02T05:30:16.515388+00:00",
+    "redirects": [],
+    "http_status": 200,
+    "final_url": "https://www.staff.city.ac.uk/~sbrp622/papers/foundations_bm25_review.pdf",
+    "content_type": "application/pdf",
+    "bytes": 423997,
+    "sha256": "11a9ef825dfd3fe50c8621273d02ea26b6f502b60379db9519d6c5c10de4fd25",
+    "snapshot": "research\\revision4\\source_snapshots\\bm252009_primary_fallback.pdf",
+    "text_snapshot": "research\\revision4\\source_snapshots\\bm252009_primary_fallback_text.txt",
+    "excerpt": "PDF PAGE 1 Foundations and TrendsR© in Information Retrieval Vol. 3, No. 4 (2009) 333–389 c© 2009 S. Robertson and H. Zaragoza DOI: 10.1561/1500000019 The Probabilistic Relevance Framework: BM25 and Beyond By Stephen Robertson and Hugo Zaragoza Contents 1 Introduction 334 2 Development of the Basic Model 336 2.1 Information Needs and Queries 336 2.2 Binary Relevance 337 2.3 The Probability Ranking Principle 337 2.4 Some Notation 338 2.5 A Note on",
+    "finished_utc": "2026-12-02T05:30:18.309919+00:00",
+    "challenge_detected": false
+  },
+  {
+    "reference_id": "tfidf1988",
+    "kind": "cited_url",
+    "requested_url": "https://doi.org/10.1016/0306-4573(88)90021-0",
+    "started_utc": "2026-12-02T05:30:17.670365+00:00",
+    "redirects": [
+      {
+        "status": 302,
+        "from": "https://doi.org/10.1016/0306-4573(88)90021-0",
+        "to": "https://linkinghub.elsevier.com/retrieve/pii/0306457388900210"
+      }
+    ],
+    "http_status": 200,
+    "final_url": "https://linkinghub.elsevier.com/retrieve/pii/0306457388900210",
+    "content_type": "text/html;charset=UTF-8",
+    "bytes": 2662,
+    "sha256": "df38323186c060c0f966184a21d240fdbf3133d4564c7b301c756cd39e80fb32",
+    "snapshot": "research\\revision4\\source_snapshots\\tfidf1988_cited_url.html",
+    "text_snapshot": "research\\revision4\\source_snapshots\\tfidf1988_cited_url_text.txt",
+    "excerpt": "Redirecting",
+    "finished_utc": "2026-12-02T05:30:19.044650+00:00",
+    "challenge_detected": false
+  },
+  {
+    "reference_id": "tfidf1988",
+    "kind": "primary_fallback",
+    "requested_url": "https://api.crossref.org/works/10.1016%2F0306-4573%2888%2990021-0",
+    "started_utc": "2026-12-02T05:30:19.044650+00:00",
+    "redirects": [],
+    "http_status": 200,
+    "final_url": "https://api.crossref.org/works/10.1016%2F0306-4573%2888%2990021-0",
+    "content_type": "application/json",
+    "bytes": 16368,
+    "sha256": "8b578dff2fd75bec3d99146cae687e7895b976c883d0d63fa574c0b4fb9a2d28",
+    "snapshot": "research\\revision4\\source_snapshots\\tfidf1988_primary_fallback.json",
+    "text_snapshot": "research\\revision4\\source_snapshots\\tfidf1988_primary_fallback_text.txt",
+    "excerpt": "{ \"title\": [ \"Term-weighting approaches in automatic text retrieval\" ], \"author\": [ { \"given\": \"Gerard\", \"family\": \"Salton\", \"sequence\": \"first\", \"affiliation\": [], \"role\": [ { \"vocabulary\": \"crossref\", \"role\": \"author\" } ] }, { \"given\": \"Christopher\", \"family\": \"Buckley\", \"sequence\": \"additional\", \"affiliation\": [], \"role\": [ { \"vocabulary\": \"crossref\", \"role\": \"author\" } ] } ], \"published\": { \"date-parts\": [ [ 1988, 1 ] ] }, \"container-title\": ",
+    "finished_utc": "2026-12-02T05:30:20.263502+00:00",
+    "challenge_detected": false
+  },
+  {
+    "reference_id": "sbert2019",
+    "kind": "cited_url",
+    "requested_url": "https://aclanthology.org/D19-1410/",
+    "started_utc": "2026-12-02T05:30:18.309919+00:00",
+    "redirects": [],
+    "http_status": 200,
+    "final_url": "https://aclanthology.org/D19-1410/",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 41859,
+    "sha256": "c95ba0be9c8c040b233511ae20502ec10d91a93daa9d411082ea84936d15d0ba",
+    "snapshot": "research\\revision4\\source_snapshots\\sbert2019_cited_url.html",
+    "text_snapshot": "research\\revision4\\source_snapshots\\sbert2019_cited_url_text.txt",
+    "excerpt": "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks - ACL Anthology ACL Anthology About Announcements Communication channels Related work Copyright Credits Volunteer Development Feedback Using Author directory Citing papers Links in the Anthology Data access All FAQs Details Anthology identifiers Names ORCID iDs DOIs Verified authors Contributions Submissions Corrections Maintain author pages Attachments GitHub Sentence- BERT : Sentenc",
+    "finished_utc": "2026-12-02T05:30:19.597365+00:00",
+    "challenge_detected": false
+  },
+  {
+    "reference_id": "sbert2019",
+    "kind": "doi",
+    "requested_url": "https://doi.org/10.18653/v1/D19-1410",
+    "started_utc": "2026-12-02T05:30:19.598394+00:00",
+    "redirects": [
+      {
+        "status": 302,
+        "from": "https://doi.org/10.18653/v1/D19-1410",
+        "to": "https://www.aclweb.org/anthology/D19-1410"
+      },
+      {
+        "status": 301,
+        "from": "https://www.aclweb.org/anthology/D19-1410",
+        "to": "https://aclanthology.org/D19-1410"
+      },
+      {
+        "status": 301,
+        "from": "https://aclanthology.org/D19-1410",
+        "to": "https://aclanthology.org/D19-1410/"
+      }
+    ],
+    "http_status": 200,
+    "final_url": "https://aclanthology.org/D19-1410/",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 41859,
+    "sha256": "c95ba0be9c8c040b233511ae20502ec10d91a93daa9d411082ea84936d15d0ba",
+    "snapshot": "research\\revision4\\source_snapshots\\sbert2019_doi.html",
+    "text_snapshot": "research\\revision4\\source_snapshots\\sbert2019_doi_text.txt",
+    "excerpt": "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks - ACL Anthology ACL Anthology About Announcements Communication channels Related work Copyright Credits Volunteer Development Feedback Using Author directory Citing papers Links in the Anthology Data access All FAQs Details Anthology identifiers Names ORCID iDs DOIs Verified authors Contributions Submissions Corrections Maintain author pages Attachments GitHub Sentence- BERT : Sentenc",
+    "finished_utc": "2026-12-02T05:30:22.752666+00:00",
+    "challenge_detected": false
+  },
+  {
+    "reference_id": "reimers2020",
+    "kind": "cited_url",
+    "requested_url": "https://aclanthology.org/2020.emnlp-main.365/",
+    "started_utc": "2026-12-02T05:30:20.263502+00:00",
+    "redirects": [],
+    "http_status": 200,
+    "final_url": "https://aclanthology.org/2020.emnlp-main.365/",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 41414,
+    "sha256": "1518f35cc3eda075378fd1516f818d560914c3a8d4017811e8689dd4fd6700c2",
+    "snapshot": "research\\revision4\\source_snapshots\\reimers2020_cited_url.html",
+    "text_snapshot": "research\\revision4\\source_snapshots\\reimers2020_cited_url_text.txt",
+    "excerpt": "Making Monolingual Sentence Embeddings Multilingual using Knowledge Distillation - ACL Anthology ACL Anthology About Announcements Communication channels Related work Copyright Credits Volunteer Development Feedback Using Author directory Citing papers Links in the Anthology Data access All FAQs Details Anthology identifiers Names ORCID iDs DOIs Verified authors Contributions Submissions Corrections Maintain author pages Attachments GitHub Making",
+    "finished_utc": "2026-12-02T05:30:21.616531+00:00",
+    "challenge_detected": false
+  },
+  {
+    "reference_id": "reimers2020",
+    "kind": "doi",
+    "requested_url": "https://doi.org/10.18653/v1/2020.emnlp-main.365",
+    "started_utc": "2026-12-02T05:30:21.617518+00:00",
+    "redirects": [
+      {
+        "status": 302,
+        "from": "https://doi.org/10.18653/v1/2020.emnlp-main.365",
+        "to": "https://aclanthology.org/2020.emnlp-main.365"
+      },
+      {
+        "status": 301,
+        "from": "https://aclanthology.org/2020.emnlp-main.365",
+        "to": "https://aclanthology.org/2020.emnlp-main.365/"
+      }
+    ],
+    "http_status": 200,
+    "final_url": "https://aclanthology.org/2020.emnlp-main.365/",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 41414,
+    "sha256": "1518f35cc3eda075378fd1516f818d560914c3a8d4017811e8689dd4fd6700c2",
+    "snapshot": "research\\revision4\\source_snapshots\\reimers2020_doi.html",
+    "text_snapshot": "research\\revision4\\source_snapshots\\reimers2020_doi_text.txt",
+    "excerpt": "Making Monolingual Sentence Embeddings Multilingual using Knowledge Distillation - ACL Anthology ACL Anthology About Announcements Communication channels Related work Copyright Credits Volunteer Development Feedback Using Author directory Citing papers Links in the Anthology Data access All FAQs Details Anthology identifiers Names ORCID iDs DOIs Verified authors Contributions Submissions Corrections Maintain author pages Attachments GitHub Making",
+    "finished_utc": "2026-12-02T05:30:23.713591+00:00",
+    "challenge_detected": false
+  },
+  {
+    "reference_id": "mrtydi2021",
+    "kind": "cited_url",
+    "requested_url": "https://aclanthology.org/2021.mrl-1.12/",
+    "started_utc": "2026-12-02T05:30:20.493117+00:00",
+    "redirects": [],
+    "http_status": 200,
+    "final_url": "https://aclanthology.org/2021.mrl-1.12/",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 42949,
+    "sha256": "ac7d9698b85be84de0382c7958d7482798be3728d01e648dc585e1652e4ade8f",
+    "snapshot": "research\\revision4\\source_snapshots\\mrtydi2021_cited_url.html",
+    "text_snapshot": "research\\revision4\\source_snapshots\\mrtydi2021_cited_url_text.txt",
+    "excerpt": "Mr. TyDi: A Multi-lingual Benchmark for Dense Retrieval - ACL Anthology ACL Anthology About Announcements Communication channels Related work Copyright Credits Volunteer Development Feedback Using Author directory Citing papers Links in the Anthology Data access All FAQs Details Anthology identifiers Names ORCID iDs DOIs Verified authors Contributions Submissions Corrections Maintain author pages Attachments GitHub Mr. T y D i: A Multi-lingual Be",
+    "finished_utc": "2026-12-02T05:30:21.565388+00:00",
+    "challenge_detected": false
+  },
+  {
+    "reference_id": "mrtydi2021",
+    "kind": "doi",
+    "requested_url": "https://doi.org/10.18653/v1/2021.mrl-1.12",
+    "started_utc": "2026-12-02T05:30:21.566141+00:00",
+    "redirects": [
+      {
+        "status": 302,
+        "from": "https://doi.org/10.18653/v1/2021.mrl-1.12",
+        "to": "https://aclanthology.org/2021.mrl-1.12"
+      },
+      {
+        "status": 301,
+        "from": "https://aclanthology.org/2021.mrl-1.12",
+        "to": "https://aclanthology.org/2021.mrl-1.12/"
+      }
+    ],
+    "http_status": 200,
+    "final_url": "https://aclanthology.org/2021.mrl-1.12/",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 42949,
+    "sha256": "ac7d9698b85be84de0382c7958d7482798be3728d01e648dc585e1652e4ade8f",
+    "snapshot": "research\\revision4\\source_snapshots\\mrtydi2021_doi.html",
+    "text_snapshot": "research\\revision4\\source_snapshots\\mrtydi2021_doi_text.txt",
+    "excerpt": "Mr. TyDi: A Multi-lingual Benchmark for Dense Retrieval - ACL Anthology ACL Anthology About Announcements Communication channels Related work Copyright Credits Volunteer Development Feedback Using Author directory Citing papers Links in the Anthology Data access All FAQs Details Anthology identifiers Names ORCID iDs DOIs Verified authors Contributions Submissions Corrections Maintain author pages Attachments GitHub Mr. T y D i: A Multi-lingual Be",
+    "finished_utc": "2026-12-02T05:30:23.590035+00:00",
+    "challenge_detected": false
+  },
+  {
+    "reference_id": "miracl2023",
+    "kind": "cited_url",
+    "requested_url": "https://aclanthology.org/2023.tacl-1.63/",
+    "started_utc": "2026-12-02T05:30:21.011326+00:00",
+    "redirects": [],
+    "http_status": 200,
+    "final_url": "https://aclanthology.org/2023.tacl-1.63/",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 44126,
+    "sha256": "90cc616b1fa8942765c50d2201249fb0b21d09b14d6c5f421b26e38affe4c96d",
+    "snapshot": "research\\revision4\\source_snapshots\\miracl2023_cited_url.html",
+    "text_snapshot": "research\\revision4\\source_snapshots\\miracl2023_cited_url_text.txt",
+    "excerpt": "MIRACL: A Multilingual Retrieval Dataset Covering 18 Diverse Languages - ACL Anthology ACL Anthology About Announcements Communication channels Related work Copyright Credits Volunteer Development Feedback Using Author directory Citing papers Links in the Anthology Data access All FAQs Details Anthology identifiers Names ORCID iDs DOIs Verified authors Contributions Submissions Corrections Maintain author pages Attachments GitHub MIRACL : A Multi",
+    "finished_utc": "2026-12-02T05:30:22.156022+00:00",
+    "challenge_detected": false
+  },
+  {
+    "reference_id": "miracl2023",
+    "kind": "doi",
+    "requested_url": "https://doi.org/10.1162/tacl_a_00595",
+    "started_utc": "2026-12-02T05:30:22.156022+00:00",
+    "redirects": [
+      {
+        "status": 302,
+        "from": "https://doi.org/10.1162/tacl_a_00595",
+        "to": "https://direct.mit.edu/tacl/article/doi/10.1162/tacl_a_00595/117438/MIRACL-A-Multilingual-Retrieval-Dataset-Covering"
+      }
+    ],
+    "http_status": 403,
+    "final_url": "https://direct.mit.edu/tacl/article/doi/10.1162/tacl_a_00595/117438/MIRACL-A-Multilingual-Retrieval-Dataset-Covering",
+    "content_type": "text/html; charset=UTF-8",
+    "error": "HTTP Error 403: Forbidden",
+    "bytes": 5779,
+    "sha256": "cce1ae3ea3f5728155d27faa7bcc4a0641e1ab52cb280070bc7a3c0967d6226e",
+    "snapshot": "research\\revision4\\source_snapshots\\miracl2023_doi.html",
+    "text_snapshot": "research\\revision4\\source_snapshots\\miracl2023_doi_text.txt",
+    "excerpt": "Just a moment... Enable JavaScript and cookies to continue",
+    "finished_utc": "2026-12-02T05:30:23.230212+00:00",
+    "challenge_detected": true
+  },
+  {
+    "reference_id": "beir2021",
+    "kind": "cited_url",
+    "requested_url": "https://datasets-benchmarks-proceedings.neurips.cc/paper_files/paper/2021/hash/65b9eea6e1cc6bb9f0cd2a47751a186f-Abstract-round2.html",
+    "started_utc": "2026-12-02T05:30:22.753581+00:00",
+    "redirects": [],
+    "http_status": 200,
+    "final_url": "https://datasets-benchmarks-proceedings.neurips.cc/paper_files/paper/2021/hash/65b9eea6e1cc6bb9f0cd2a47751a186f-Abstract-round2.html",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 9221,
+    "sha256": "e885b4e4fe6861b9baf68eda79ced93b2e9d71e34a814e049773d8ef9af36b44",
+    "snapshot": "research\\revision4\\source_snapshots\\beir2021_cited_url.html",
+    "text_snapshot": "research\\revision4\\source_snapshots\\beir2021_cited_url_text.txt",
+    "excerpt": "BEIR: A Heterogeneous Benchmark for Zero-shot Evaluation of Information Retrieval Models Datasets and Benchmarks Proceedings Search BEIR: A Heterogeneous Benchmark for Zero-shot Evaluation of Information Retrieval Models Part of Proceedings of the Neural Information Processing Systems Track on Datasets and Benchmarks 1 (NeurIPS Datasets and Benchmarks 2021) round2 Bibtex Paper Reviews And Public Comment » Supplemental Authors Nandan Thakur, Nils ",
+    "finished_utc": "2026-12-02T05:30:24.037606+00:00",
+    "challenge_detected": false
+  },
+  {
+    "reference_id": "mteb2023",
+    "kind": "cited_url",
+    "requested_url": "https://aclanthology.org/2023.eacl-main.148/",
+    "started_utc": "2026-12-02T05:30:23.230212+00:00",
+    "redirects": [],
+    "http_status": 200,
+    "final_url": "https://aclanthology.org/2023.eacl-main.148/",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 41609,
+    "sha256": "05a87fa35a3f0fd1bbfdbe041ae2ca2086455bc58d71b1f2420b986a2e5a77c8",
+    "snapshot": "research\\revision4\\source_snapshots\\mteb2023_cited_url.html",
+    "text_snapshot": "research\\revision4\\source_snapshots\\mteb2023_cited_url_text.txt",
+    "excerpt": "MTEB: Massive Text Embedding Benchmark - ACL Anthology ACL Anthology About Announcements Communication channels Related work Copyright Credits Volunteer Development Feedback Using Author directory Citing papers Links in the Anthology Data access All FAQs Details Anthology identifiers Names ORCID iDs DOIs Verified authors Contributions Submissions Corrections Maintain author pages Attachments GitHub MTEB : Massive Text Embedding Benchmark Niklas M",
+    "finished_utc": "2026-12-02T05:30:24.273825+00:00",
+    "challenge_detected": false
+  },
+  {
+    "reference_id": "mteb2023",
+    "kind": "doi",
+    "requested_url": "https://doi.org/10.18653/v1/2023.eacl-main.148",
+    "started_utc": "2026-12-02T05:30:24.273825+00:00",
+    "redirects": [
+      {
+        "status": 302,
+        "from": "https://doi.org/10.18653/v1/2023.eacl-main.148",
+        "to": "https://aclanthology.org/2023.eacl-main.148"
+      },
+      {
+        "status": 301,
+        "from": "https://aclanthology.org/2023.eacl-main.148",
+        "to": "https://aclanthology.org/2023.eacl-main.148/"
+      }
+    ],
+    "http_status": 200,
+    "final_url": "https://aclanthology.org/2023.eacl-main.148/",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 41609,
+    "sha256": "05a87fa35a3f0fd1bbfdbe041ae2ca2086455bc58d71b1f2420b986a2e5a77c8",
+    "snapshot": "research\\revision4\\source_snapshots\\mteb2023_doi.html",
+    "text_snapshot": "research\\revision4\\source_snapshots\\mteb2023_doi_text.txt",
+    "excerpt": "MTEB: Massive Text Embedding Benchmark - ACL Anthology ACL Anthology About Announcements Communication channels Related work Copyright Credits Volunteer Development Feedback Using Author directory Citing papers Links in the Anthology Data access All FAQs Details Anthology identifiers Names ORCID iDs DOIs Verified authors Contributions Submissions Corrections Maintain author pages Attachments GitHub MTEB : Massive Text Embedding Benchmark Niklas M",
+    "finished_utc": "2026-12-02T05:30:26.528702+00:00",
+    "challenge_detected": false
+  },
+  {
+    "reference_id": "lince2020",
+    "kind": "cited_url",
+    "requested_url": "https://aclanthology.org/2020.lrec-1.223/",
+    "started_utc": "2026-12-02T05:30:23.590035+00:00",
+    "redirects": [],
+    "http_status": 200,
+    "final_url": "https://aclanthology.org/2020.lrec-1.223/",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 48122,
+    "sha256": "6a15001e770a499ce400b01327640f660589feda04bddf038c7436813f117138",
+    "snapshot": "research\\revision4\\source_snapshots\\lince2020_cited_url.html",
+    "text_snapshot": "research\\revision4\\source_snapshots\\lince2020_cited_url_text.txt",
+    "excerpt": "LinCE: A Centralized Benchmark for Linguistic Code-switching Evaluation - ACL Anthology ACL Anthology About Announcements Communication channels Related work Copyright Credits Volunteer Development Feedback Using Author directory Citing papers Links in the Anthology Data access All FAQs Details Anthology identifiers Names ORCID iDs DOIs Verified authors Contributions Submissions Corrections Maintain author pages Attachments GitHub L in CE : A Cen",
+    "finished_utc": "2026-12-02T05:30:24.839587+00:00",
+    "challenge_detected": false
+  },
+  {
+    "reference_id": "mmarco2021",
+    "kind": "cited_url",
+    "requested_url": "https://arxiv.org/abs/2108.13897",
+    "started_utc": "2026-12-02T05:30:23.713591+00:00",
+    "redirects": [],
+    "http_status": 200,
+    "final_url": "https://arxiv.org/abs/2108.13897",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 43438,
+    "sha256": "bf09283098cda51eeae98939830c7a9cd67bce15cc640f4e92f8750cf6ce934b",
+    "snapshot": "research\\revision4\\source_snapshots\\mmarco2021_cited_url.html",
+    "text_snapshot": "research\\revision4\\source_snapshots\\mmarco2021_cited_url_text.txt",
+    "excerpt": "[2108.13897] mMARCO: A Multilingual Version of the MS MARCO Passage Ranking Dataset Skip to main content Search Submit Donate Log in Search arXiv Press Enter to search · Advanced search --> Computer Science > Computation and Language arXiv:2108.13897 (cs) [Submitted on 31 Aug 2021 ( v1 ), last revised 17 Aug 2022 (this version, v5)] Title: mMARCO: A Multilingual Version of the MS MARCO Passage Ranking Dataset Authors: Luiz Bonifacio , Vitor Jeron",
+    "finished_utc": "2026-12-02T05:30:24.352667+00:00",
+    "challenge_detected": false
+  },
+  {
+    "reference_id": "mmarco2021",
+    "kind": "doi",
+    "requested_url": "https://doi.org/10.48550/arXiv.2108.13897",
+    "started_utc": "2026-12-02T05:30:24.352667+00:00",
+    "redirects": [
+      {
+        "status": 302,
+        "from": "https://doi.org/10.48550/arXiv.2108.13897",
+        "to": "https://arxiv.org/abs/2108.13897"
+      }
+    ],
+    "http_status": 200,
+    "final_url": "https://arxiv.org/abs/2108.13897",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 43438,
+    "sha256": "bf09283098cda51eeae98939830c7a9cd67bce15cc640f4e92f8750cf6ce934b",
+    "snapshot": "research\\revision4\\source_snapshots\\mmarco2021_doi.html",
+    "text_snapshot": "research\\revision4\\source_snapshots\\mmarco2021_doi_text.txt",
+    "excerpt": "[2108.13897] mMARCO: A Multilingual Version of the MS MARCO Passage Ranking Dataset Skip to main content Search Submit Donate Log in Search arXiv Press Enter to search · Advanced search --> Computer Science > Computation and Language arXiv:2108.13897 (cs) [Submitted on 31 Aug 2021 ( v1 ), last revised 17 Aug 2022 (this version, v5)] Title: mMARCO: A Multilingual Version of the MS MARCO Passage Ranking Dataset Authors: Luiz Bonifacio , Vitor Jeron",
+    "finished_utc": "2026-12-02T05:30:25.288891+00:00",
+    "challenge_detected": false
+  },
+  {
+    "reference_id": "robust2022",
+    "kind": "cited_url",
+    "requested_url": "https://doi.org/10.1145/3477495.3531818",
+    "started_utc": "2026-12-02T05:30:24.038309+00:00",
+    "redirects": [
+      {
+        "status": 302,
+        "from": "https://doi.org/10.1145/3477495.3531818",
+        "to": "https://dl.acm.org/doi/10.1145/3477495.3531818"
+      }
+    ],
+    "http_status": 403,
+    "final_url": "https://dl.acm.org/doi/10.1145/3477495.3531818",
+    "content_type": "text/html; charset=UTF-8",
+    "error": "HTTP Error 403: Forbidden",
+    "bytes": 5513,
+    "sha256": "a805184bcc8fd7948e4597a62d1c691be076380bfceb6c6d9acd203471dc8935",
+    "snapshot": "research\\revision4\\source_snapshots\\robust2022_cited_url.html",
+    "text_snapshot": "research\\revision4\\source_snapshots\\robust2022_cited_url_text.txt",
+    "excerpt": "Just a moment... Enable JavaScript and cookies to continue",
+    "finished_utc": "2026-12-02T05:30:25.209357+00:00",
+    "challenge_detected": true
+  },
+  {
+    "reference_id": "robust2022",
+    "kind": "primary_fallback",
+    "requested_url": "https://arxiv.org/abs/2205.02303",
+    "started_utc": "2026-12-02T05:30:25.209357+00:00",
+    "redirects": [],
+    "http_status": 200,
+    "final_url": "https://arxiv.org/abs/2205.02303",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 42146,
+    "sha256": "4c0a9a01c64f12f99c97251eeaf808ba23256ff2d9ec58cbc9bdf032a1ea5966",
+    "snapshot": "research\\revision4\\source_snapshots\\robust2022_primary_fallback.html",
+    "text_snapshot": "research\\revision4\\source_snapshots\\robust2022_primary_fallback_text.txt",
+    "excerpt": "[2205.02303] Analysing the Robustness of Dual Encoders for Dense Retrieval Against Misspellings Skip to main content Search Submit Donate Log in Search arXiv Press Enter to search · Advanced search --> Computer Science > Information Retrieval arXiv:2205.02303 (cs) [Submitted on 4 May 2022] Title: Analysing the Robustness of Dual Encoders for Dense Retrieval Against Misspellings Authors: Georgios Sidiropoulos , Evangelos Kanoulas View a PDF of the",
+    "finished_utc": "2026-12-02T05:30:25.631932+00:00",
+    "challenge_detected": false
+  },
+  {
+    "reference_id": "e52024",
+    "kind": "cited_url",
+    "requested_url": "https://arxiv.org/abs/2402.05672",
+    "started_utc": "2026-12-02T05:30:24.839587+00:00",
+    "redirects": [],
+    "http_status": 200,
+    "final_url": "https://arxiv.org/abs/2402.05672",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 39839,
+    "sha256": "88c2e93b4d0c34359a19e719a42dfb4a5f3c8409272690fa0c9f49c32dd0dd20",
+    "snapshot": "research\\revision4\\source_snapshots\\e52024_cited_url.html",
+    "text_snapshot": "research\\revision4\\source_snapshots\\e52024_cited_url_text.txt",
+    "excerpt": "[2402.05672] Multilingual E5 Text Embeddings: A Technical Report Skip to main content Search Submit Donate Log in Search arXiv Press Enter to search · Advanced search --> Computer Science > Computation and Language arXiv:2402.05672 (cs) [Submitted on 8 Feb 2024] Title: Multilingual E5 Text Embeddings: A Technical Report Authors: Liang Wang , Nan Yang , Xiaolong Huang , Linjun Yang , Rangan Majumder , Furu Wei View a PDF of the paper titled Multil",
+    "finished_utc": "2026-12-02T05:30:25.354721+00:00",
+    "challenge_detected": false
+  },
+  {
+    "reference_id": "e52024",
+    "kind": "doi",
+    "requested_url": "https://doi.org/10.48550/arXiv.2402.05672",
+    "started_utc": "2026-12-02T05:30:25.355735+00:00",
+    "redirects": [
+      {
+        "status": 302,
+        "from": "https://doi.org/10.48550/arXiv.2402.05672",
+        "to": "https://arxiv.org/abs/2402.05672"
+      }
+    ],
+    "http_status": 200,
+    "final_url": "https://arxiv.org/abs/2402.05672",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 39839,
+    "sha256": "88c2e93b4d0c34359a19e719a42dfb4a5f3c8409272690fa0c9f49c32dd0dd20",
+    "snapshot": "research\\revision4\\source_snapshots\\e52024_doi.html",
+    "text_snapshot": "research\\revision4\\source_snapshots\\e52024_doi_text.txt",
+    "excerpt": "[2402.05672] Multilingual E5 Text Embeddings: A Technical Report Skip to main content Search Submit Donate Log in Search arXiv Press Enter to search · Advanced search --> Computer Science > Computation and Language arXiv:2402.05672 (cs) [Submitted on 8 Feb 2024] Title: Multilingual E5 Text Embeddings: A Technical Report Authors: Liang Wang , Nan Yang , Xiaolong Huang , Linjun Yang , Rangan Majumder , Furu Wei View a PDF of the paper titled Multil",
+    "finished_utc": "2026-12-02T05:30:26.253617+00:00",
+    "challenge_detected": false
+  },
+  {
+    "reference_id": "m3_2024",
+    "kind": "cited_url",
+    "requested_url": "https://aclanthology.org/2024.findings-acl.137/",
+    "started_utc": "2026-12-02T05:30:25.288891+00:00",
+    "redirects": [],
+    "http_status": 200,
+    "final_url": "https://aclanthology.org/2024.findings-acl.137/",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 43973,
+    "sha256": "2a39c567ed0dbfc9816bbc80d61e58d5aa4482c95fa7399efd56316a98cf3d5d",
+    "snapshot": "research\\revision4\\source_snapshots\\m3_2024_cited_url.html",
+    "text_snapshot": "research\\revision4\\source_snapshots\\m3_2024_cited_url_text.txt",
+    "excerpt": "M3-Embedding: Multi-Linguality, Multi-Functionality, Multi-Granularity Text Embeddings Through Self-Knowledge Distillation - ACL Anthology ACL Anthology About Announcements Communication channels Related work Copyright Credits Volunteer Development Feedback Using Author directory Citing papers Links in the Anthology Data access All FAQs Details Anthology identifiers Names ORCID iDs DOIs Verified authors Contributions Submissions Corrections Maint",
+    "finished_utc": "2026-12-02T05:30:26.530765+00:00",
+    "challenge_detected": false
+  },
+  {
+    "reference_id": "m3_2024",
+    "kind": "doi",
+    "requested_url": "https://doi.org/10.18653/v1/2024.findings-acl.137",
+    "started_utc": "2026-12-02T05:30:26.531819+00:00",
+    "redirects": [
+      {
+        "status": 302,
+        "from": "https://doi.org/10.18653/v1/2024.findings-acl.137",
+        "to": "https://aclanthology.org/2024.findings-acl.137"
+      },
+      {
+        "status": 301,
+        "from": "https://aclanthology.org/2024.findings-acl.137",
+        "to": "https://aclanthology.org/2024.findings-acl.137/"
+      }
+    ],
+    "http_status": 200,
+    "final_url": "https://aclanthology.org/2024.findings-acl.137/",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 43973,
+    "sha256": "2a39c567ed0dbfc9816bbc80d61e58d5aa4482c95fa7399efd56316a98cf3d5d",
+    "snapshot": "research\\revision4\\source_snapshots\\m3_2024_doi.html",
+    "text_snapshot": "research\\revision4\\source_snapshots\\m3_2024_doi_text.txt",
+    "excerpt": "M3-Embedding: Multi-Linguality, Multi-Functionality, Multi-Granularity Text Embeddings Through Self-Knowledge Distillation - ACL Anthology ACL Anthology About Announcements Communication channels Related work Copyright Credits Volunteer Development Feedback Using Author directory Citing papers Links in the Anthology Data access All FAQs Details Anthology identifiers Names ORCID iDs DOIs Verified authors Contributions Submissions Corrections Maint",
+    "finished_utc": "2026-12-02T05:30:28.942460+00:00",
+    "challenge_detected": false
+  },
+  {
+    "reference_id": "rrf2009",
+    "kind": "cited_url",
+    "requested_url": "https://doi.org/10.1145/1571941.1572114",
+    "started_utc": "2026-12-02T05:30:25.632910+00:00",
+    "redirects": [
+      {
+        "status": 302,
+        "from": "https://doi.org/10.1145/1571941.1572114",
+        "to": "https://dl.acm.org/doi/10.1145/1571941.1572114"
+      }
+    ],
+    "http_status": 403,
+    "final_url": "https://dl.acm.org/doi/10.1145/1571941.1572114",
+    "content_type": "text/html; charset=UTF-8",
+    "error": "HTTP Error 403: Forbidden",
+    "bytes": 5513,
+    "sha256": "74709628394d3bc97ecc4410c8e18af130ad030b26bfb118746830903c976941",
+    "snapshot": "research\\revision4\\source_snapshots\\rrf2009_cited_url.html",
+    "text_snapshot": "research\\revision4\\source_snapshots\\rrf2009_cited_url_text.txt",
+    "excerpt": "Just a moment... Enable JavaScript and cookies to continue",
+    "finished_utc": "2026-12-02T05:30:26.532307+00:00",
+    "challenge_detected": true
+  },
+  {
+    "reference_id": "rrf2009",
+    "kind": "primary_fallback",
+    "requested_url": "https://cormack.uwaterloo.ca/cormacksigir09-rrf.pdf",
+    "started_utc": "2026-12-02T05:30:26.532307+00:00",
+    "redirects": [],
+    "http_status": 200,
+    "final_url": "https://cormack.uwaterloo.ca/cormacksigir09-rrf.pdf",
+    "content_type": "application/pdf",
+    "bytes": 66196,
+    "sha256": "5c1f9f1fe0d80f67d82041bbe151ea17437bc7a7d9a920564cf122d1b09eafb5",
+    "snapshot": "research\\revision4\\source_snapshots\\rrf2009_primary_fallback.pdf",
+    "text_snapshot": "research\\revision4\\source_snapshots\\rrf2009_primary_fallback_text.txt",
+    "excerpt": "PDF PAGE 1 Reciprocal Rank Fusion outperforms Condorcet and individual Rank Learning Methods G. V. Cormack University of Waterloo Waterloo, Ontario, Canada C. L. A. Clarke University of Waterloo Waterloo, Ontario, Canada Stefan B¨ uttcher Google Redmond, WA, USA ABSTRACT Reciprocal Rank Fusion (RRF), a simple method for com- bining the document rankings from multiple IR systems, consistently yields better results than any individual sys - tem, an",
+    "finished_utc": "2026-12-02T05:30:28.622043+00:00",
+    "challenge_detected": false
+  },
+  {
+    "reference_id": "supportcard",
+    "kind": "cited_url",
+    "requested_url": "https://huggingface.co/datasets/mangi-llm/kazakh-customer-support-qa",
+    "started_utc": "2026-12-02T05:30:26.254218+00:00",
+    "redirects": [],
+    "http_status": 200,
+    "final_url": "https://huggingface.co/datasets/mangi-llm/kazakh-customer-support-qa",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 926877,
+    "sha256": "05f4df4a4a7b4305bb6aeadae488e8ba76df9245164f473d0b2dbb8d272ffa9e",
+    "snapshot": "research\\revision4\\source_snapshots\\supportcard_cited_url.html",
+    "text_snapshot": "research\\revision4\\source_snapshots\\supportcard_cited_url_text.txt",
+    "excerpt": "mangi-llm/kazakh-customer-support-qa · Datasets at Hugging Face Hugging Face Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Collections Languages Organizations Community Blog Posts Daily Papers Hardware Learn Discord Forum GitHub Solutions Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Datas",
+    "finished_utc": "2026-12-02T05:30:28.469694+00:00",
+    "challenge_detected": false
+  },
+  {
+    "reference_id": "e5card",
+    "kind": "cited_url",
+    "requested_url": "https://huggingface.co/intfloat/multilingual-e5-small",
+    "started_utc": "2026-12-02T05:30:26.528702+00:00",
+    "redirects": [],
+    "http_status": 200,
+    "final_url": "https://huggingface.co/intfloat/multilingual-e5-small",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 7237826,
+    "sha256": "44c40a9fd34e19a4c8882bc61c598ffcfdd8be3b1f361aca7601b7eb967ace43",
+    "snapshot": "research\\revision4\\source_snapshots\\e5card_cited_url.html",
+    "text_snapshot": "research\\revision4\\source_snapshots\\e5card_cited_url_text.txt",
+    "excerpt": "intfloat/multilingual-e5-small · Hugging Face Hugging Face Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Collections Languages Organizations Community Blog Posts Daily Papers Hardware Learn Discord Forum GitHub Solutions Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up \",\"cls_token\":\"<s>\",\"eo",
+    "finished_utc": "2026-12-02T05:30:29.736445+00:00",
+    "challenge_detected": false
+  },
+  {
+    "reference_id": "bgecard",
+    "kind": "cited_url",
+    "requested_url": "https://huggingface.co/BAAI/bge-m3",
+    "started_utc": "2026-12-02T05:30:28.476262+00:00",
+    "redirects": [],
+    "http_status": 200,
+    "final_url": "https://huggingface.co/BAAI/bge-m3",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 407115,
+    "sha256": "15c99b3ce08cdd3218823e04a3af39a798c275041a5e635cebb5f70e37243cda",
+    "snapshot": "research\\revision4\\source_snapshots\\bgecard_cited_url.html",
+    "text_snapshot": "research\\revision4\\source_snapshots\\bgecard_cited_url_text.txt",
+    "excerpt": "BAAI/bge-m3 · Hugging Face Hugging Face Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Collections Languages Organizations Community Blog Posts Daily Papers Hardware Learn Discord Forum GitHub Solutions Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up \",\"eos_token\":\"</s>\",\"unk_token\":\"<unk>\",\"",
+    "finished_utc": "2026-12-02T05:30:29.888743+00:00",
+    "challenge_detected": false
+  },
+  {
+    "reference_id": "ndcg2002",
+    "kind": "cited_url",
+    "requested_url": "https://doi.org/10.1145/582415.582418",
+    "started_utc": "2026-12-02T05:30:28.622043+00:00",
+    "redirects": [
+      {
+        "status": 302,
+        "from": "https://doi.org/10.1145/582415.582418",
+        "to": "https://dl.acm.org/doi/10.1145/582415.582418"
+      }
+    ],
+    "http_status": 403,
+    "final_url": "https://dl.acm.org/doi/10.1145/582415.582418",
+    "content_type": "text/html; charset=UTF-8",
+    "error": "HTTP Error 403: Forbidden",
+    "bytes": 5507,
+    "sha256": "0575363a1a2c382953d667f7f9e9ea1682540fd641062dba9ac642367965e780",
+    "snapshot": "research\\revision4\\source_snapshots\\ndcg2002_cited_url.html",
+    "text_snapshot": "research\\revision4\\source_snapshots\\ndcg2002_cited_url_text.txt",
+    "excerpt": "Just a moment... Enable JavaScript and cookies to continue",
+    "finished_utc": "2026-12-02T05:30:29.746973+00:00",
+    "challenge_detected": true
+  },
+  {
+    "reference_id": "ndcg2002",
+    "kind": "primary_fallback",
+    "requested_url": "https://api.crossref.org/works/10.1145%2F582415.582418",
+    "started_utc": "2026-12-02T05:30:29.746973+00:00",
+    "redirects": [],
+    "http_status": 200,
+    "final_url": "https://api.crossref.org/works/10.1145%2F582415.582418",
+    "content_type": "application/json",
+    "bytes": 14333,
+    "sha256": "b4c72251bffa51806a5ed2120f2fd47dfa2fe04dc59d997b760e821355abd15c",
+    "snapshot": "research\\revision4\\source_snapshots\\ndcg2002_primary_fallback.json",
+    "text_snapshot": "research\\revision4\\source_snapshots\\ndcg2002_primary_fallback_text.txt",
+    "excerpt": "{ \"title\": [ \"Cumulated gain-based evaluation of IR techniques\" ], \"author\": [ { \"given\": \"Kalervo\", \"family\": \"Järvelin\", \"sequence\": \"first\", \"affiliation\": [ { \"name\": \"University of Tampere, Finland\" } ], \"role\": [ { \"vocabulary\": \"crossref\", \"role\": \"author\" } ] }, { \"given\": \"Jaana\", \"family\": \"Kekäläinen\", \"sequence\": \"additional\", \"affiliation\": [ { \"name\": \"University of Tampere, Finland\" } ], \"role\": [ { \"vocabulary\": \"crossref\", \"role\"",
+    "finished_utc": "2026-12-02T05:30:30.595742+00:00",
+    "challenge_detected": false
+  },
+  {
+    "reference_id": "sakai2007",
+    "kind": "cited_url",
+    "requested_url": "https://doi.org/10.2197/ipsjdc.3.625",
+    "started_utc": "2026-12-02T05:30:28.943053+00:00",
+    "redirects": [
+      {
+        "status": 302,
+        "from": "https://doi.org/10.2197/ipsjdc.3.625",
+        "to": "http://www.jstage.jst.go.jp/article/ipsjdc/3/0/3_0_625/_article"
+      },
+      {
+        "status": 302,
+        "from": "http://www.jstage.jst.go.jp/article/ipsjdc/3/0/3_0_625/_article",
+        "to": "https://www.jstage.jst.go.jp/article/ipsjdc/3/0/3_0_625/_article"
+      }
+    ],
+    "http_status": 200,
+    "final_url": "https://www.jstage.jst.go.jp/article/ipsjdc/3/0/3_0_625/_article",
+    "content_type": "text/html;charset=utf-8",
+    "bytes": 71067,
+    "sha256": "67a68ddc6f8faa861e16ee5c7b7592a94669ef5755b2f5085e40e5f0b30bdcc8",
+    "snapshot": "research\\revision4\\source_snapshots\\sakai2007_cited_url.html",
+    "text_snapshot": "research\\revision4\\source_snapshots\\sakai2007_cited_url_text.txt",
+    "excerpt": "Evaluating Information Retrieval Metrics Based on Bootstrap Hypothesis Tests Toggle navigation J-STAGE home Browse All titles All subject areas All publishers Search articles Search J-STAGE Data About J-STAGE Overview Services and features Public data Terms and Policy News and PR News Maintenance information Special contents Media resources Support User manuals Browser compatibility FAQ Contact Sitemap Sign in Cart EN English 日本語 Browse All title",
+    "finished_utc": "2026-12-02T05:30:33.247223+00:00",
+    "challenge_detected": false
+  },
+  {
+    "reference_id": "sakai2007",
+    "kind": "primary_fallback",
+    "requested_url": "https://www.jstage.jst.go.jp/article/ipsjdc/3/0/3_0_625/_article/-char/en",
+    "started_utc": "2026-12-02T05:30:33.253166+00:00",
+    "redirects": [],
+    "http_status": 200,
+    "final_url": "https://www.jstage.jst.go.jp/article/ipsjdc/3/0/3_0_625/_article/-char/en",
+    "content_type": "text/html;charset=utf-8",
+    "bytes": 71076,
+    "sha256": "dc9eb54ea691cb224271e32a50c0257849a3d9d99abf3e6da31ac2d71aceb500",
+    "snapshot": "research\\revision4\\source_snapshots\\sakai2007_primary_fallback.html",
+    "text_snapshot": "research\\revision4\\source_snapshots\\sakai2007_primary_fallback_text.txt",
+    "excerpt": "Evaluating Information Retrieval Metrics Based on Bootstrap Hypothesis Tests Toggle navigation J-STAGE home Browse All titles All subject areas All publishers Search articles Search J-STAGE Data About J-STAGE Overview Services and features Public data Terms and Policy News and PR News Maintenance information Special contents Media resources Support User manuals Browser compatibility FAQ Contact Sitemap Sign in Cart EN English 日本語 Browse All title",
+    "finished_utc": "2026-12-02T05:30:36.110322+00:00",
+    "challenge_detected": false
+  }
+]

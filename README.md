@@ -88,3 +88,47 @@ Model licenses
 are declared MIT by their respective repositories; weights are not bundled.
 This is a research-artifact release, not journal acceptance or human linguistic
 validation. Real author/declaration metadata and a Zenodo deposit remain separate.
+
+
+## Revision4 verification evidence
+
+The retained primary data/results are unchanged. New analysis/revision4/
+recomputes all primary effectiveness values, Table 3 differences/intervals,
+Figure 2 means and domain-weighted BGE MRR from saved scores and qrels. The
+Russian filtered-fusion deficit is decomposed into 269 empty and 136 nonempty
+lexical branches, with exact matched-token examples. These are exploratory
+computational checks, not human/manual validation.
+
+All six retrievers were also rerun with fresh document indexing and one pass
+over every query. All 4,920,750 scores and all top10 rankings matched the original
+run exactly. results/revision4/inference_replay/ retains the fresh evidence;
+its one-pass timings are verification-only and do not replace the reported
+three-pass timings. The original 43 primary byte identities remain required.
+
+On an unchanged archived checkout, recompute the subgroup analysis using:
+
+```text
+python src/statistical_revision4.py --public-audit
+python agents/statistics/revision4/write_report.py
+```
+
+The public audit flag permits only the omitted private article_v3.md to be
+absent; it does not bypass primary-data/result or other saved-artifact guards.
+The public release excludes the unpublished manuscript and private review
+conversations. A fresh inference replay belongs in a separate copy, using:
+
+```text
+python src/run_experiments.py --config agents/lead/revision4/replay_config.yaml --timing-context revision4_verification_only
+python agents/lead/revision4/verify_inference_replay.py
+```
+
+See data/revision4/ for the 810-row AI linguistic self-review, proposed changes
+and uncertainty. The reviewer is an AI that also drafted the original variants;
+it is not independent human validation. No proposed language correction was
+silently applied to the frozen benchmark. research/revision4/ records fresh
+attempts to open all 23 references, publisher access restrictions and the literal
+printed KazSwitch author name. Full reading of every paper is not asserted.
+
+Code remains MIT and attributed research data remain CC BY 4.0. No Zenodo
+deposit, project DOI, human linguistic validation or journal submission is
+asserted by this release.

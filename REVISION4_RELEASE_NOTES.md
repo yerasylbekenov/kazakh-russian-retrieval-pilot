@@ -1,0 +1,1 @@
+Revision4 research-artifact release,2026-12-02. Primary results preserved; fresh inference and score/qrel checks reproduced them. Added exploratory136-query subgroup/token evidence and a clearly AI-only810-query review. No human validation is claimed. Source fulltexts, private manuscript, conversations, model weights and environments are excluded.

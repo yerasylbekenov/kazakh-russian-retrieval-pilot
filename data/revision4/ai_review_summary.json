@@ -1,0 +1,46 @@
+{
+  "coverage_source_groups": 405,
+  "expected_source_groups": 405,
+  "reviewed_variant_rows": 810,
+  "expected_variant_rows": 810,
+  "complete": true,
+  "reviewer_type": "AI",
+  "independent_of_generator": false,
+  "human_validation": false,
+  "frozen_queries_sha256": "6062da77e9421bc13ca7970f13f6ca49a13bbe06f3f64141dba408e5baae4dde",
+  "review_sha256": "759e5b31223f04fb85c1e48907c57b0c00ada51eb255788fa0605b3f7ecf31ad",
+  "status_counts": {
+    "AI_no_clear_issue": 560,
+    "AI_uncertain": 123,
+    "AI_flag_for_human_review": 127
+  },
+  "meaning_counts_by_condition": {
+    "ru": {
+      "intent_preserved_ai_assessment": 388,
+      "source_context_ambiguous": 11,
+      "meaning_uncertain": 2,
+      "minor_meaning_shift": 4
+    },
+    "code_switched": {
+      "intent_preserved_ai_assessment": 380,
+      "source_context_ambiguous": 12,
+      "minor_meaning_shift": 13
+    }
+  },
+  "form_counts_by_condition": {
+    "ru": {
+      "ordinary_russian": 392,
+      "awkward_formulation": 13
+    },
+    "code_switched": {
+      "plausible_controlled_mix": 201,
+      "mixed_naturalness_uncertain": 99,
+      "awkward_controlled_mix": 47,
+      "awkward_formulation": 38,
+      "discourse_only_switch": 20
+    }
+  },
+  "proposed_corrections": 107,
+  "not_reviewed_source_ids": [],
+  "created_at_utc": "2026-12-02T05:41:30.149191+00:00"
+}

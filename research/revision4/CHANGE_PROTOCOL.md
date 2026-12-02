@@ -1,0 +1,14 @@
+# Revision4: author-facing cleanup and exploratory subgroup audit
+
+Recorded 2026-12-02 before the new revision4 analyses are finalized. This is an explicitly posthoc extension following review of the published primary and exploratory results, not a preregistration or a new confirmatory test family.
+
+1. Preserve the 43 original primary artifacts, all revision3 analyses, article_v3 and its accepted documents. Use separate revision4 paths and archive current output before replacement.
+2. Actually rerun numerical evaluation from the saved full score matrices and qrels; recheck the five primary RRF–E5 differences, six condition-mean Figure2 coordinates and the domain-weighted Kazakh BGE MRR. Label the checks computational/AI-assisted, never human/manual verification.
+3. Decompose the Russian positive-only RRF–E5 MRR difference by the fixed BM25 lexical-list status:269empty and136nonempty branches. Report all counts, subgroup means and the arithmetic weighted decomposition, without a new p-test. Extract exact tokenizer overlaps for transparently chosen examples and avoid claiming that token categories causally explain the loss.
+4. Open all23cited primary-source links and inspect the two CASJ article first pages and relevant body passages. Record failures and redirects; do not treat an HTTP success alone as source-content verification. Verify journal policies, authorship/declaration blocks and visible repository URLs.
+5. An AI-only linguistic audit may review frozen810Russian/mixed variants and suggest corrections in a separate file. It is not human validation. No frozen query is silently altered and no human reviewer identity, approval or completed-human-review count is invented.
+6. Remove manual-human checking claims because the latest user comment says the earlier checking was also not human. Disclose Claude for critique as reported by the user, alongside OpenAI Codex; do not invent product/model versions. Describe only checks actually executed.
+7. Restore clearly marked fillable author/UDC/supervisor/affiliation and funding/conflict fields as requested; do not infer a UDC, identity, funding status or absence of conflicts from the user's journal example.
+8. Add a short abstract statement that Russian/mixed queries are AI-generated and lack bilingual human validation. Remove version-history prose, author-requested wording, load-time-removal explanation and review-form kitchen details. Use lowercase condition words in running prose and Table A1 for the in-article appendix.
+9. Print the immutable GitHub URL explicitly in article text and retain it as a real DOCX/PDF hyperlink. No Zenodo record/DOI exists; no one is invented.
+10. Preserve source hashes, commands, timestamps, errors and real independent reviews. Regenerate DOCX/PDF only from the frozen revision4 manuscript, render and inspect every page. Readiness cannot exceed READY FOR HUMAN REVIEW; no submission or payment.

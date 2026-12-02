@@ -1,0 +1,21 @@
+{
+  "decision": "PASS",
+  "client_date": "2026-12-02",
+  "finalized_utc": "2026-12-02T05:35:26.052037+00:00",
+  "actual_automated_rechecks": true,
+  "human_manual_validation": false,
+  "table3_reproduced_from_full_scores_and_fresh_bootstrap": true,
+  "figure2_means_reproduced_from_full_scores": true,
+  "domain_weighted_bge_reproduced_from_full_scores": true,
+  "positive_Russian_queries": 136,
+  "empty_Russian_queries": 269,
+  "positive_filtered_minus_e5": -0.1135562558356676,
+  "example_ids": [
+    "kk-000275__ru",
+    "kk-000216__ru"
+  ],
+  "query_text_roundtrip_verified": true,
+  "all97_original_v3_files_preserved": true,
+  "code_sha256": "0ccc842500d6c2c5f2da52dc76c1c538d26dab9e0b53bfd7556516b6c794cfcc",
+  "report_script_sha256": "639118e12ffd7f5eb86ee8188fb0ad489084d49aa550423e37ef269ba4c858f0"
+}

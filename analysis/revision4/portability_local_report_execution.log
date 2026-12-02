@@ -1,0 +1,26 @@
+{
+  "decision": "PASS",
+  "client_date": "2026-12-02",
+  "finalized_utc": "2026-12-02T05:48:39.254717+00:00",
+  "actual_automated_rechecks": true,
+  "human_manual_validation": false,
+  "table3_reproduced_from_full_scores_and_fresh_bootstrap": true,
+  "figure2_means_reproduced_from_full_scores": true,
+  "domain_weighted_bge_reproduced_from_full_scores": true,
+  "positive_Russian_queries": 136,
+  "empty_Russian_queries": 269,
+  "positive_filtered_minus_e5": -0.1135562558356676,
+  "example_ids": [
+    "kk-000275__ru",
+    "kk-000216__ru"
+  ],
+  "query_text_roundtrip_verified": true,
+  "public_audit": false,
+  "protected_manifest_file_count": 97,
+  "present_preserved_path_count": 97,
+  "allowed_absent_private_files": [],
+  "all_required_present_files_preserved": true,
+  "all97_original_v3_files_preserved": true,
+  "code_sha256": "52d99f44c431b471adfa1feaa95a996689cc79f03876f7065a6736cea46eaec7",
+  "report_script_sha256": "e92b5881e3c6682b49d72d4b0359f4e7fec1cdebfa3263ca494297efa6d81625"
+}

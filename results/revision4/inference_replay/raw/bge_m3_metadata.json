@@ -1,0 +1,260 @@
+{
+  "seed": 20261201,
+  "config_sha256": "d2814e03dff4d4ba162e752c72adf71d09504aa02ee94db97d1023674651be43",
+  "protocol_sha256": "efed767cf53d487dda71b1861e366eab91a4564073dff597c76104957a872cde",
+  "protocol_amendment_sha256": {
+    "configs\\PROTOCOL_AMENDMENT_1.md": "0fd3839e80c9c45a68b8ad9e667117c911d60fd0174e05bc48c54ed01171d5b1",
+    "configs\\PROTOCOL_AMENDMENT_2.md": "c480ef48f7fc75a042bc0177ad08f40566067e9a6ba444764a0de94bf897f49e"
+  },
+  "data_sha256": {
+    "corpus": "02b5ccd5b368236b4eeb8fbce540f5466caa8c9d3dda6736fc0b99efed37b9ed",
+    "queries": "6062da77e9421bc13ca7970f13f6ca49a13bbe06f3f64141dba408e5baae4dde",
+    "qrels": "f700e0160fcb98f393e4296e71b0d37f1dba81393f60a9e9ccd866801e63ea08"
+  },
+  "corpus_order_hash": "3c5ce79fa7937d9defbc2848a63ea155a873dff5f69ca321929b47ef70095257",
+  "query_order_hash": "2364ca8fc99eda8c2135679da1b76db48429d3a600bf54c8459ad49f493211cb",
+  "environment": {
+    "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+    "python_executable": "C:\\Users\\beken\\Documents\\ChatGPT\\CASJ\\.venv\\Scripts\\python.exe",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "logical_cpu_count": 12,
+    "packages": {
+      "torch": "2.6.0+cu124",
+      "transformers": "4.51.3",
+      "numpy": "2.3.5",
+      "scipy": "1.15.2",
+      "pandas": "3.0.1",
+      "scikit-learn": "1.6.1",
+      "huggingface-hub": "0.30.2",
+      "PyYAML": "6.0.2",
+      "safetensors": "0.5.3",
+      "sentencepiece": "0.2.0"
+    },
+    "thread_environment": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "TOKENIZERS_PARALLELISM": "false",
+      "CUBLAS_WORKSPACE_CONFIG": ":4096:8"
+    },
+    "torch_cuda_version": "12.4",
+    "cuda_available": true,
+    "gpu": {
+      "name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+      "memory_bytes": 6438780928,
+      "capability": [
+        8,
+        9
+      ]
+    }
+  },
+  "code_sha256": {
+    "src\\retrievers\\__init__.py": "b7bf4b26c9878a54db439b87963d200f841af3e92bc9ed627d96ed3dd83b5708",
+    "src\\retrievers\\common.py": "6d362c6432244f3cda6a7f50fa60b31f4d6eafde0a79d163eb3c6fc11b9675d7",
+    "src\\retrievers\\dense.py": "c7207d987e7dcaa191068632abe049351014c91a9241896251f2f7ad81c3300e",
+    "src\\retrievers\\hybrid.py": "8905ad670ccdc439f6e41bdd0317b3f02727764ea2de72cd968db59ca3fd5206",
+    "src\\retrievers\\lexical.py": "f64a61486cfc961ccd769832f1755e840d12d858526fc0cad9921dee61960711",
+    "src\\run_experiments.py": "23a01d86000f3ffb6d562d044181bbae4371fbb833dfccfeea3e65ddd4ad9445",
+    "src\\evaluate.py": "2ce42612c987994f955f96c87320801f0e82b45df78cc5a662b2807f0bbc1d8f"
+  },
+  "model": "bge_m3",
+  "run_id": "20261202T053057870584Z",
+  "started_utc": "2026-12-02T05:33:50.464825+00:00",
+  "status": "complete",
+  "device": "cuda",
+  "precision": "float32",
+  "model_load_s": 20.77449499999784,
+  "index_time_s": 4.005485399997269,
+  "setup_total_s": 24.818109099993308,
+  "implementation": {
+    "repository": "BAAI/bge-m3",
+    "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+    "license": "MIT",
+    "pooling": "cls",
+    "local_download_manifest": {
+      "repository": "BAAI/bge-m3",
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "license": "MIT",
+      "finished_utc": "2026-12-01T06:46:24.807584+00:00",
+      "download_wall_s": 917.3990598000819,
+      "files": [
+        {
+          "path": "config.json",
+          "size": 687,
+          "sha256": "26159e7ad065073448460117eb24b7a4572f6f4e78eadff65dc0a11c052449fa",
+          "expected_lfs_sha256": null,
+          "url": "https://huggingface.co/BAAI/bge-m3/resolve/5617a9f61b028005a4858fdac845db406aefb181/config.json"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size": 444,
+          "sha256": "a62b2b6784f990259fddef5f16388693a8043be4f69179e6a5257eeb3f9abac4",
+          "expected_lfs_sha256": null,
+          "url": "https://huggingface.co/BAAI/bge-m3/resolve/5617a9f61b028005a4858fdac845db406aefb181/tokenizer_config.json"
+        },
+        {
+          "path": "special_tokens_map.json",
+          "size": 964,
+          "sha256": "8c785abebea9ae3257b61681b4e6fd8365ceafde980c21970d001e834cf10835",
+          "expected_lfs_sha256": null,
+          "url": "https://huggingface.co/BAAI/bge-m3/resolve/5617a9f61b028005a4858fdac845db406aefb181/special_tokens_map.json"
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 17098108,
+          "sha256": "21106b6d7dab2952c1d496fb21d5dc9db75c28ed361a05f5020bbba27810dd08",
+          "expected_lfs_sha256": "21106b6d7dab2952c1d496fb21d5dc9db75c28ed361a05f5020bbba27810dd08",
+          "url": "https://huggingface.co/BAAI/bge-m3/resolve/5617a9f61b028005a4858fdac845db406aefb181/tokenizer.json"
+        },
+        {
+          "path": "sentencepiece.bpe.model",
+          "size": 5069051,
+          "sha256": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+          "expected_lfs_sha256": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+          "url": "https://huggingface.co/BAAI/bge-m3/resolve/5617a9f61b028005a4858fdac845db406aefb181/sentencepiece.bpe.model"
+        },
+        {
+          "path": "sentence_bert_config.json",
+          "size": 54,
+          "sha256": "eb9b44b13c0f52a3b3685c3b1cbdea1ba8b04bea123b98f61610048940776eb1",
+          "expected_lfs_sha256": null,
+          "url": "https://huggingface.co/BAAI/bge-m3/resolve/5617a9f61b028005a4858fdac845db406aefb181/sentence_bert_config.json"
+        },
+        {
+          "path": "1_Pooling/config.json",
+          "size": 191,
+          "sha256": "e54c164a07274f2eb45bb724f54a79d1efcc90c41573887cd9a29aeee0597352",
+          "expected_lfs_sha256": null,
+          "url": "https://huggingface.co/BAAI/bge-m3/resolve/5617a9f61b028005a4858fdac845db406aefb181/1_Pooling/config.json"
+        },
+        {
+          "path": "modules.json",
+          "size": 349,
+          "sha256": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf",
+          "expected_lfs_sha256": null,
+          "url": "https://huggingface.co/BAAI/bge-m3/resolve/5617a9f61b028005a4858fdac845db406aefb181/modules.json"
+        },
+        {
+          "path": "README.md",
+          "size": 15822,
+          "sha256": "0b81ccf9134e5874d620a86e6905062ea999e779c34eb1a7e65eaeb7fe00e450",
+          "expected_lfs_sha256": null,
+          "url": "https://huggingface.co/BAAI/bge-m3/resolve/5617a9f61b028005a4858fdac845db406aefb181/README.md"
+        },
+        {
+          "path": "pytorch_model.bin",
+          "size": 2271145830,
+          "sha256": "b5e0ce3470abf5ef3831aa1bd5553b486803e83251590ab7ff35a117cf6aad38",
+          "expected_lfs_sha256": "b5e0ce3470abf5ef3831aa1bd5553b486803e83251590ab7ff35a117cf6aad38",
+          "url": "https://huggingface.co/BAAI/bge-m3/resolve/5617a9f61b028005a4858fdac845db406aefb181/pytorch_model.bin"
+        }
+      ]
+    },
+    "query_prefix": "",
+    "document_prefix": "",
+    "max_length": 512,
+    "index_batch_size": 16,
+    "embedding_dimension": 1024,
+    "embedding_sha256": "795e2f61078fe611a4c9adfdc3105b0ee6c3389af02c2dfc14ccf5a7bf4e8472",
+    "cache_key": "be8a6399dede7fd7ca002931d80123d02a01a00a0b3444b59efebb1f8433fd76",
+    "embedding_path": "results\\revision4\\inference_replay\\cache\\be8a6399dede7fd7ca002931d80123d02a01a00a0b3444b59efebb1f8433fd76_documents.npy",
+    "cache_hit": false,
+    "index_time_kind": "full_build_including_length_audit_and_cache_write",
+    "truncation": {
+      "documents": {
+        "count": 405,
+        "maximum_tokens": 62,
+        "truncated_count": 0,
+        "limit": 512
+      },
+      "code_switched": {
+        "count": 405,
+        "maximum_tokens": 25,
+        "truncated_count": 0,
+        "limit": 512
+      },
+      "kk": {
+        "count": 405,
+        "maximum_tokens": 25,
+        "truncated_count": 0,
+        "limit": 512
+      },
+      "letter_fold": {
+        "count": 405,
+        "maximum_tokens": 27,
+        "truncated_count": 0,
+        "limit": 512
+      },
+      "ru": {
+        "count": 405,
+        "maximum_tokens": 23,
+        "truncated_count": 0,
+        "limit": 512
+      },
+      "typo": {
+        "count": 405,
+        "maximum_tokens": 25,
+        "truncated_count": 0,
+        "limit": 512
+      }
+    },
+    "similarity": "cosine_exact_exhaustive_cpu_float32",
+    "normalized": true
+  },
+  "passes": 1,
+  "warmup_queries": 10,
+  "query_count": 2025,
+  "source_count": 405,
+  "document_count": 405,
+  "timing_context": "revision4_verification_only",
+  "latency_valid_for_publication": false,
+  "model_loading_includes_network": false,
+  "latency_includes": "tokenization, query encoding, exact full-corpus cosine/BM25 scoring, full stable sort; hybrid recomputes both branches and fusion",
+  "latency_excludes": "model loading, corpus indexing, file I/O and metric calculation",
+  "finished_utc": "2026-12-02T05:36:43.032512+00:00",
+  "ranking_change_count_across_repeated_calls": 0,
+  "truncation": {
+    "documents": {
+      "count": 405,
+      "maximum_tokens": 62,
+      "truncated_count": 0,
+      "limit": 512
+    },
+    "code_switched": {
+      "count": 405,
+      "maximum_tokens": 25,
+      "truncated_count": 0,
+      "limit": 512
+    },
+    "kk": {
+      "count": 405,
+      "maximum_tokens": 25,
+      "truncated_count": 0,
+      "limit": 512
+    },
+    "letter_fold": {
+      "count": 405,
+      "maximum_tokens": 27,
+      "truncated_count": 0,
+      "limit": 512
+    },
+    "ru": {
+      "count": 405,
+      "maximum_tokens": 23,
+      "truncated_count": 0,
+      "limit": 512
+    },
+    "typo": {
+      "count": 405,
+      "maximum_tokens": 25,
+      "truncated_count": 0,
+      "limit": 512
+    }
+  },
+  "raw_sha256": {
+    "bge_m3_latency.csv": "986294489b97cb6a984548927f1321d86cc4bce836b5827b29a01fc9051f31ff",
+    "bge_m3_rankings.csv": "a3e712c0a01b91a6422ba0e7ea0201d50a92d5233a32aee2a09a3c545ef48c60",
+    "bge_m3_scores.npz": "8d079b19764c9bc22335d1a656c9cae1718735865d2a341cb80c19a956b53f18"
+  }
+}
