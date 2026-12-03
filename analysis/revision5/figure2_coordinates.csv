@@ -1,0 +1,7 @@
+model,display_label,latency_median_ms,equal_condition_mrr_at_10,source
+bm25,BM25,0.0528,0.2197650401724476,unchanged_original_six_system_benchmark
+word_tfidf,Word TF-IDF,1.3318,0.2175663335292965,unchanged_original_six_system_benchmark
+char_tfidf,Character TF-IDF,2.4759,0.3449696257103664,unchanged_original_six_system_benchmark
+e5_small,E5-small,42.926,0.36133940819126004,unchanged_original_six_system_benchmark
+bge_m3,BGE-M3 dense,83.9293,0.6563570448755633,unchanged_original_six_system_benchmark
+hybrid_rrf,Full-rank BM25 + E5 RRF,45.5037,0.31992024299431704,unchanged_original_six_system_benchmark

@@ -1,0 +1,12 @@
+{
+  "client_date": "2026-12-03",
+  "reference_count": 23,
+  "all23_original_identity_and_source_fields_preserved": true,
+  "display_author_override": "Ramazan A.",
+  "surname_field_newly_verified": false,
+  "page_display_uses_en_dash": true,
+  "prior_input_sha256": {
+    "research\\revision4\\references_metadata.json": "94298b343c69902b7d61d0e8c6bfa31be6fca80556194dd6f29102c423586b65",
+    "research\\revision4\\references.bib": "06ce51768afc53f5cd8104250b230c5ebb001a83112655418a88c258ca2dcc14"
+  }
+}

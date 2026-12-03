@@ -1,0 +1,18 @@
+{
+  "decision": "PASS",
+  "actual_reviewer": "Agent4 /root/statistics",
+  "inspected_utc": "2026-12-03T06:04:15.546061+00:00",
+  "method": "Both final PNGs opened through view_image at full resolution and visually inspected; PDF/SVG share the same Matplotlib canvas.",
+  "checks": [
+    "Full-rank BM25 + E5 RRF appears consistently on both figures",
+    "Figure1 has point estimates/vertical intervals and no connecting lines",
+    "Source groups note is readable",
+    "Figure2 uses Warm batch size 1 end-to-end median query latency (ms, log scale)",
+    "The complete long RRF annotation is inside the canvas, with no clipped or overlapping labels",
+    "Exactly six original Figure2 coordinates; no invented ablation latency"
+  ],
+  "image_sha256": {
+    "analysis/revision5/figures/effectiveness.png": "805b6390408e0406365a76c41f3269564249ca291d7bb2c6bb9cc335aeef699b",
+    "analysis/revision5/figures/latency_tradeoff.png": "905b441ed4fc823c2b3cc5bd15768e87e76337971e6b74a52504b2d4806cff75"
+  }
+}

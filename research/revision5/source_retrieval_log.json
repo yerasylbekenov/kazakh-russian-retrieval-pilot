@@ -1,0 +1,41 @@
+[
+  {
+    "key": "casj_issue",
+    "requested_url": "https://cajournal.kz/vol/2026/2%2830%29_3.pdf",
+    "started_utc": "2026-12-03T05:50:27.045110+00:00",
+    "error": "URLError(TimeoutError(10060, '\u041f\u043e\u043f\u044b\u0442\u043a\u0430 \u0443\u0441\u0442\u0430\u043d\u043e\u0432\u0438\u0442\u044c \u0441\u043e\u0435\u0434\u0438\u043d\u0435\u043d\u0438\u0435 \u0431\u044b\u043b\u0430 \u0431\u0435\u0437\u0443\u0441\u043f\u0435\u0448\u043d\u043e\u0439, \u0442.\u043a. \u043e\u0442 \u0434\u0440\u0443\u0433\u043e\u0433\u043e \u043a\u043e\u043c\u043f\u044c\u044e\u0442\u0435\u0440\u0430 \u0437\u0430 \u0442\u0440\u0435\u0431\u0443\u0435\u043c\u043e\u0435 \u0432\u0440\u0435\u043c\u044f \u043d\u0435 \u043f\u043e\u043b\u0443\u0447\u0435\u043d \u043d\u0443\u0436\u043d\u044b\u0439 \u043e\u0442\u043a\u043b\u0438\u043a, \u0438\u043b\u0438 \u0431\u044b\u043b\u043e \u0440\u0430\u0437\u043e\u0440\u0432\u0430\u043d\u043e \u0443\u0436\u0435 \u0443\u0441\u0442\u0430\u043d\u043e\u0432\u043b\u0435\u043d\u043d\u043e\u0435 \u0441\u043e\u0435\u0434\u0438\u043d\u0435\u043d\u0438\u0435 \u0438\u0437-\u0437\u0430 \u043d\u0435\u0432\u0435\u0440\u043d\u043e\u0433\u043e \u043e\u0442\u043a\u043b\u0438\u043a\u0430 \u0443\u0436\u0435 \u043f\u043e\u0434\u043a\u043b\u044e\u0447\u0435\u043d\u043d\u043e\u0433\u043e \u043a\u043e\u043c\u043f\u044c\u044e\u0442\u0435\u0440\u0430', None, 10060, None))",
+    "http_status": "ERROR",
+    "finished_utc": "2026-12-03T05:50:48.330516+00:00"
+  },
+  {
+    "key": "dataset_card",
+    "requested_url": "https://huggingface.co/datasets/mangi-llm/kazakh-customer-support-qa",
+    "started_utc": "2026-12-03T05:50:27.047976+00:00",
+    "http_status": 200,
+    "resolved_url": "https://huggingface.co/datasets/mangi-llm/kazakh-customer-support-qa",
+    "content_type": "text/html; charset=utf-8",
+    "snapshot": "research\\revision5\\source_snapshots\\dataset_card.html",
+    "bytes": 926877,
+    "sha256": "2b6f0415bf98cf3ad8929ceb7a70498a6eb1c88ebffc0a3f40db97f504650476",
+    "finished_utc": "2026-12-03T05:50:28.485746+00:00"
+  },
+  {
+    "key": "dataset_card_raw",
+    "requested_url": "https://huggingface.co/datasets/mangi-llm/kazakh-customer-support-qa/raw/main/README.md",
+    "started_utc": "2026-12-03T05:50:27.047976+00:00",
+    "http_status": 200,
+    "resolved_url": "https://huggingface.co/datasets/mangi-llm/kazakh-customer-support-qa/raw/main/README.md",
+    "content_type": "text/plain; charset=utf-8",
+    "snapshot": "research\\revision5\\source_snapshots\\dataset_card_raw.md",
+    "bytes": 35451,
+    "sha256": "083ad8f5b417abc785c09f5d692ab42189a210d72b25303600e3bb2730e0e7d3",
+    "finished_utc": "2026-12-03T05:50:28.121863+00:00"
+  },
+  {
+    "key": "casj_issue_cache_fallback",
+    "original_verified_source": "research\\revision4\\source_snapshots\\kazswitch2026_cited_url.pdf",
+    "snapshot": "research\\revision5\\source_snapshots\\casj_issue.pdf",
+    "sha256": "107b40357b68a591321c02bcfdbf887c4b38253c896a98893150e5fdd6b785b5",
+    "reason": "Fresh retrieval failed; prior official snapshot used explicitly."
+  }
+]

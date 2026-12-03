@@ -1,0 +1,38 @@
+[
+  {
+    "line": 43,
+    "text": "`kazakh-customer-support-qa` is a small, hand-curated **question–answer dataset in the Kazakh language**, built to represent realistic customer-support conversations across several industries (banking, telecom, retail/service centers, sales, and general support). Each record pairs a short customer **question** with a concise, policy-safe **answer**, and many answers include **placeholder slots** (e.g. `{{ORG}}`, `{{TARIFF}}`) that a downstream system is expected to fill in with organization-specific values at inference time."
+  },
+  {
+    "line": 186,
+    "text": "## Dataset Creation"
+  },
+  {
+    "line": 188,
+    "text": "### Curation Rationale"
+  },
+  {
+    "line": 190,
+    "text": "The dataset was assembled to fill a gap in openly available **Kazakh-language, domain-specific conversational data**, which is scarce compared to English or Russian. It focuses on customer-support scenarios because these are high-value, well-bounded use cases for deploying Kazakh-speaking assistants in real businesses (banks, telecom operators, retail service centers), while remaining safe to release publicly (no real personal or organizational data — sensitive fields are abstracted into `{{PLACEHOLDER}}` slots)."
+  },
+  {
+    "line": 192,
+    "text": "### Source Data"
+  },
+  {
+    "line": 194,
+    "text": "Answers appear to be manually written/templated by the curators (short, generic, policy-safe phrasing; consistent register; no verbatim scraped web content), rather than scraped from real support transcripts."
+  },
+  {
+    "line": 196,
+    "text": "### Personal and Sensitive Information"
+  },
+  {
+    "line": 198,
+    "text": "The dataset does not appear to contain real personal data. Organization names, exact tariffs, dates, amounts, and contact details are deliberately abstracted into placeholder tokens (`{{ORG}}`, `{{TARIFF}}`, etc.) rather than referencing real entities."
+  },
+  {
+    "line": 236,
+    "text": "## About the Curating Organization"
+  }
+]

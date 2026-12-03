@@ -1,0 +1,7 @@
+condition,AI_status,queries,human_validation
+ru,AI_no_clear_issue,377,False
+ru,AI_uncertain,13,False
+ru,AI_flag_for_human_review,15,False
+code_switched,AI_no_clear_issue,183,False
+code_switched,AI_uncertain,110,False
+code_switched,AI_flag_for_human_review,112,False

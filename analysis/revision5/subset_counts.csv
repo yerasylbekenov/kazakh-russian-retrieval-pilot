@@ -1,0 +1,16 @@
+subset,condition,included_queries,excluded_queries,answer_documents
+full,kk,405,0,405
+full,ru,405,0,405
+full,code_switched,405,0,405
+full,letter_fold,405,0,405
+full,typo,405,0,405
+exclude_flagged,kk,405,0,405
+exclude_flagged,ru,390,15,405
+exclude_flagged,code_switched,293,112,405
+exclude_flagged,letter_fold,405,0,405
+exclude_flagged,typo,405,0,405
+exclude_flagged_uncertain,kk,405,0,405
+exclude_flagged_uncertain,ru,377,28,405
+exclude_flagged_uncertain,code_switched,183,222,405
+exclude_flagged_uncertain,letter_fold,405,0,405
+exclude_flagged_uncertain,typo,405,0,405

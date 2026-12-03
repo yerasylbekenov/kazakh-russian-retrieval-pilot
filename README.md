@@ -132,3 +132,32 @@ printed KazSwitch author name. Full reading of every paper is not asserted.
 Code remains MIT and attributed research data remain CC BY 4.0. No Zenodo
 deposit, project DOI, human linguistic validation or journal submission is
 asserted by this release.
+
+
+## Revision5 sensitivity diagnostics and figures
+
+The original query strings, 405-answer corpus and all 43 primary artifacts remain
+unchanged. analysis/revision5/ records two fixed posthoc diagnostics from the
+frozen AI self-screen: exclude 127 flagged variants, then exclude all 250 flagged
+or uncertain variants. Query exclusions are paired identically across methods
+within each condition; answer documents are never removed. Russian/mixed
+retained counts are 390/293 and 377/183 respectively; the other three conditions
+retain 405 queries each. These exclusions do not correct the inputs or establish
+human linguistic validation. All conditions and unfavorable outcomes are saved.
+
+Reproduction uses the unchanged archived results and the new script:
+
+```text
+python src/statistical_revision5.py
+```
+
+See the script's --help and analysis/revision5/ execution records for optional
+stage controls. This is a score/qrel analysis and plot regeneration, not fresh
+model inference or latency measurement. Revised primary figures retain every
+original point/interval, use consistent Full-rank BM25 + E5 RRF labels, and label
+the measured batch size 1. Prior figures are preserved. Updated source audit and
+bibliography display choices are recorded under research/revision5/.
+
+Code MIT; attributed data CC BY 4.0. The unpublished manuscript, personal author
+metadata, model weights, environments and internal conversations are excluded.
+No human validation, journal submission or Zenodo DOI is asserted.

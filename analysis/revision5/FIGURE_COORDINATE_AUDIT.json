@@ -1,0 +1,82 @@
+{
+  "decision": "PASS",
+  "figure1_primary_coordinates_intervals_unchanged": true,
+  "figure1_connecting_lines": false,
+  "source_group_term": "source groups",
+  "full_rank_rrf_display_label": "Full-rank BM25 + E5 RRF",
+  "figure2_six_original_coordinates_unchanged": true,
+  "figure2_ablation_latency_point": false,
+  "figure2_axis_label": "Warm batch size 1 end-to-end median query latency (ms, log scale)",
+  "figure2_annotation_bounds": [
+    {
+      "model": "bm25",
+      "annotation_inside_canvas": true,
+      "bbox_pixels": [
+        83.19540688487727,
+        128.29356309652275,
+        31.375,
+        10.0
+      ]
+    },
+    {
+      "model": "word_tfidf",
+      "annotation_inside_canvas": true,
+      "bbox_pixels": [
+        359.9685903812702,
+        99.78628035042568,
+        67.375,
+        10.0
+      ]
+    },
+    {
+      "model": "char_tfidf",
+      "annotation_inside_canvas": true,
+      "bbox_pixels": [
+        413.1381665381369,
+        172.61274772399673,
+        94.0,
+        10.0
+      ]
+    },
+    {
+      "model": "e5_small",
+      "annotation_inside_canvas": true,
+      "bbox_pixels": [
+        594.7367410163043,
+        180.82182652927472,
+        47.75,
+        10.0
+      ]
+    },
+    {
+      "model": "bge_m3",
+      "annotation_inside_canvas": true,
+      "bbox_pixels": [
+        616.3273081076607,
+        278.7052037289612,
+        80.875,
+        10.0
+      ]
+    },
+    {
+      "model": "hybrid_rrf",
+      "annotation_inside_canvas": true,
+      "bbox_pixels": [
+        505.8344002011138,
+        129.57943534265246,
+        138.875,
+        10.0
+      ]
+    }
+  ],
+  "figure_files_sha256": {
+    "analysis/revision5/figures/effectiveness.pdf": "978cf52952988c6e94134720a89d95e3477e1787970fbe83ea969b7599fa8526",
+    "analysis/revision5/figures/effectiveness.png": "805b6390408e0406365a76c41f3269564249ca291d7bb2c6bb9cc335aeef699b",
+    "analysis/revision5/figures/effectiveness.svg": "c1e04c42180ed40f978a673da6c838daef8487d0c1a577f9d8029f7e67a7ec6b",
+    "analysis/revision5/figures/latency_tradeoff.pdf": "90f41b1ddd1259e8df7c3c3636ebe12870634b6eafc49a2919d1e80abe88fe58",
+    "analysis/revision5/figures/latency_tradeoff.png": "905b441ed4fc823c2b3cc5bd15768e87e76337971e6b74a52504b2d4806cff75",
+    "analysis/revision5/figures/latency_tradeoff.svg": "65f7991307ac44851ef9d4df399c9fb0e912eda3519a97ca25006e5d331da319"
+  },
+  "figure_generation_code_sha256": "0cb209c47c6128accf4470147b286de01a524f4a65bfee97b82928b5125cf745",
+  "generated_utc": "2026-12-03T06:01:34.573227+00:00"
+}

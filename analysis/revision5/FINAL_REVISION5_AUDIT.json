@@ -1,0 +1,67 @@
+{
+  "decision": "PASS",
+  "generated_utc": "2026-12-03T06:01:34.945048+00:00",
+  "private_manuscript_dependencies": false,
+  "primary_guard_count": 43,
+  "protected_files_unchanged": 122,
+  "subset_numerics_verified": true,
+  "bge_best_all_conditions_all_subsets": true,
+  "pairwise_MRR_order_reversals": [
+    {
+      "subset": "exclude_flagged",
+      "condition": "code_switched",
+      "left": "bm25",
+      "right": "word_tfidf",
+      "full_left_minus_right": 0.003724279835390948,
+      "subset_left_minus_right": -0.001967874749444737,
+      "status": "DESCRIPTIVE_STRICT_MRR_ORDER_REVERSAL; no_p_test"
+    },
+    {
+      "subset": "exclude_flagged",
+      "condition": "code_switched",
+      "left": "hybrid_rrf",
+      "right": "hybrid_rrf_positive_only_exploratory",
+      "full_left_minus_right": 0.0009817754262199108,
+      "subset_left_minus_right": -0.0004780865702367354,
+      "status": "DESCRIPTIVE_STRICT_MRR_ORDER_REVERSAL; no_p_test"
+    },
+    {
+      "subset": "exclude_flagged_uncertain",
+      "condition": "code_switched",
+      "left": "bm25",
+      "right": "word_tfidf",
+      "full_left_minus_right": 0.003724279835390948,
+      "subset_left_minus_right": -0.009231069476971138,
+      "status": "DESCRIPTIVE_STRICT_MRR_ORDER_REVERSAL; no_p_test"
+    },
+    {
+      "subset": "exclude_flagged_uncertain",
+      "condition": "code_switched",
+      "left": "hybrid_rrf",
+      "right": "hybrid_rrf_positive_only_exploratory",
+      "full_left_minus_right": 0.0009817754262199108,
+      "subset_left_minus_right": -0.0006982392228293555,
+      "status": "DESCRIPTIVE_STRICT_MRR_ORDER_REVERSAL; no_p_test"
+    }
+  ],
+  "figure_coordinate_checks": "PASS",
+  "visual_inspection_status": "PASS_ACTUAL_FULL_IMAGE_VIEW",
+  "current_code_sha256": "0cb209c47c6128accf4470147b286de01a524f4a65bfee97b82928b5125cf745",
+  "executed_numeric_code_sha256": "0cb209c47c6128accf4470147b286de01a524f4a65bfee97b82928b5125cf745",
+  "outputs_sha256": {
+    "analysis/revision5/sensitivity_metrics.csv": "7b828c2288f72160b5bc23a91a42ca7f80a6745dfeee50a17a3be94ea2fe5e93",
+    "analysis/revision5/key_condition_comparisons.csv": "d7ec5d7836ea8e911a7991efea7777b40aa63660ce2b1dbe5b0617cacd0d988b",
+    "analysis/revision5/method_order_reversals.csv": "550b8fb9468991e5216813f1d39e547aa23dcbfb537cc4c8434cc96be7c8c16f",
+    "analysis/revision5/SENSITIVITY_REPORT.md": "8ff662740389cc5b6f00b955e246319830d8b13e4656f56c73cbf39d5d183b76",
+    "analysis/revision5/FIGURE_COORDINATE_AUDIT.json": "cf4f2904aa68c1a4490260280a2ad2083845749842b6b60362dd39b994605177",
+    "analysis/revision5/VISUAL_INSPECTION.json": "ff6ba773b5786615cc0447896c4ef1a4b64ede15933667bfb97f3e71457a614b",
+    "analysis/revision5/NUMERIC_AUDIT_MANIFEST.json": "41d3465ba4cb5763ffcf8fd8d7420d8dd83ed9eaccb0aba8c8f056045ae7ea9f"
+  },
+  "finalized_utc": "2026-12-03T06:04:15.547030+00:00",
+  "independent_fact_checker_metric_cells_compared": 420,
+  "independent_fact_checker_max_absolute_metric_difference": 4.440892098500626e-16,
+  "default_public_reproduction_command": "python src/statistical_revision5.py",
+  "required_public_scientific_guard_manifest": "analysis/revision5/preservation_before.json",
+  "new_human_validation": false,
+  "new_hypothesis_tests": false
+}
